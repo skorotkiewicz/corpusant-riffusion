@@ -227063,6 +227063,1280 @@
       "wav_url": "https://storage.googleapis.com/producer-app-public/clips/485b4989-cb53-44bd-83b3-7f34d24f757b.wav",
       "image_url": "https://storage.googleapis.com/producer-app-public/assets/726adc20-2cf2-5fff-8326-a0f67b7acc82.jpg",
       "video_url": null
+    },
+    {
+      "id": "4ad1a3b3-c6fb-4869-8c3f-acf3044ff517",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "d6733efc-7011-5ddb-a685-041c9d8fab1f",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "179.60533333333333"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "0365e4c6-26d1-525e-9b08-768e44af5ad0",
+          "text": "[Verse 1: soft, minimal piano and pad, intimate vocal]\nI count the stars from my window sill,\nEach one a door that is closed up still.\nThey say the future is vast and bright,\nBut I was born on the wrong side of night.\n\nI read the maps of the worlds to be,\nOf ships that sail through the galaxy.\nI'd give it all for a single flight,\nBut my ticket's printed for another time.\n\n[Pre-Chorus: rising synths, light percussion enters]\nSo I look up, and the sky looks back,\nLike it's keeping a seat that I'll never track.\n\n[Chorus: full drums, wide synths, soaring vocal]\nI was born too early for the stars,\nHolding the dream from where we are.\nThe ships are coming, but not for me,\nI'm the one who dreamed what they'd someday be.\n\nOh, let them fly, let them fly, let them go,\nPast every sun I'll never know.\nAnd if they ever look back to see,\nTell them someone here believed.\n\n[Verse 2: gentle, with arpeggios and bass]\nSomewhere ahead, a child will stand\nOn alien soil, with a map in her hand.\nShe won't know the names of those who stayed,\nWho looked at the sky and quietly prayed.\n\nWe were the ones with the telescopes,\nThe ones who built on stubborn hope.\nWe lit the fuse and we drew the line,\nAnd handed the stars to a future's time.\n\n[Pre-Chorus: rising synths, light percussion enters]\nSo I look up, and the sky looks back,\nWe were the spark, not the final track.\n\n[Chorus: full drums, wide synths, soaring vocal]\nI was born too early for the stars,\nHolding the dream from where we are.\nThe ships are coming, but not for me,\nI'm the one who dreamed what they'd someday be.\n\nOh, let them fly, let them fly, let them go,\nPast every sun I'll never know.\nAnd if they ever look back to see,\nTell them someone here believed.\n\n[Bridge: stripped back, then building]\nMaybe the ones who dream the first\nAre the ones who make the journey work.\nEvery great voyage starts on the ground,\nWith someone who looks up and stays around.\n\n[Final Chorus: choir harmonies, brightest and biggest moment]\nI was born right on time for the dream,\nFor the first small light, for the opening scene.\nThe ships are coming, and I helped them start,\nSo take my wish to the stars in your heart.\n\n[Outro: whispered vocal, radio static, fade out]\nGo on without me...\nI'll be watching from here."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Too Early for the Stars",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "d6733efc-7011-5ddb-a685-041c9d8fab1f",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-12-03T07:52:37.895082Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "a4be4eee-923e-4d8f-b06e-1e64a89df600",
+        "sound_prompt": "Cinematic melodic electronic, synth-pop anthem, D minor shifting to D major in the final chorus. Intimate breathy vocals in the verses, soaring layered vocals in the choruses. Soft piano and warm pads, ambient space textures, subtle arpeggiated synths, deep sub bass, big reverb. Builds gradually from quiet and lonely to full, bright and hopeful. Final chorus with choir-like harmonies. Ends with a quiet fade and a distant radio-static outro, 100 bpm",
+        "title": "Too Early for the Stars",
+        "seed": null,
+        "lyrics_id": "0365e4c6-26d1-525e-9b08-768e44af5ad0"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/4ad1a3b3-c6fb-4869-8c3f-acf3044ff517.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/4ad1a3b3-c6fb-4869-8c3f-acf3044ff517.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/d6733efc-7011-5ddb-a685-041c9d8fab1f.jpg",
+      "video_url": null
+    },
+    {
+      "id": "93f946ef-e69d-4e9d-b9d3-48313a902fe7",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "1ad978ff-cdb9-4755-98a6-4d3820873953",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "181.61066666666667"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "73170247-df4b-58bb-9cac-dfae5426d2c8",
+          "text": "[Verse 1]\nWe learned to read the ancient light,\nNamed the stars that own the night.\nA billion worlds beyond our shore,\nAnd every answer opens more.\n\nWe built machines to touch the sky,\nBut never learned to outrun time.\nThe universe invites us in,\nYet we'll be gone before we begin.\n\n[Pre-Chorus]\nSomewhere past the light we see,\nThere's something waiting silently.\nA world that never learns our names,\nA sun we'll never watch in flames.\n\n[Chorus]\nWe were born too soon to touch the stars,\nClose enough to dream, but still too far.\nAn endless universe beyond our eyes,\nAnd only one lifetime to wonder why.\n\nHow cruel to give us minds that yearn,\nWith endless things we'll never learn.\nIf heaven is a place we haven't found,\nWhy are we forever bound to the ground?\n\n[Verse 2]\nPerhaps somewhere beyond the blue,\nA thousand species share their view.\nTheir silver vessels cross the night,\nWhile we still chase the speed of light.\n\nPerhaps they know we're living here,\nAnd watch us fight our ancient fears.\nPerhaps we're children in their eyes,\nNot ready yet to join the skies.\n\n[Pre-Chorus]\nWhat languages will never reach my ears?\nWhat civilizations wait beyond the years?\nWhat wonders hide where no one's ever been?\nWhat stories end before ours can begin?\n\n[Chorus]\nWe were born too soon to touch the stars,\nClose enough to dream, but still too far.\nAn endless universe beyond our eyes,\nAnd only one lifetime to wonder why.\n\nHow cruel to give us minds that yearn,\nWith endless things we'll never learn.\nIf heaven is a place we haven't found,\nWhy are we forever bound to the ground?\n\n[Bridge — quiet, gradually building]\nI don't want gold.\nI don't want fame.\nI don't need history to know my name.\n\nI want to see another sun,\nAnd know our world is not the only one.\nI want to stand beneath an alien sky,\nWith different constellations in my eyes.\n\nI don't fear death because of pain.\nI fear the things I won't see again.\nThe questions left when I am gone,\nThe universe that carries on.\n\n[Instrumental — massive melodic dubstep drop]\n\n[Final Chorus]\nWe were born too soon, but not in vain,\nOur children might escape these chains.\nThey'll sail beyond the limits of our dreams,\nAnd find the worlds we've only ever seen on screens.\n\nPerhaps our fate is not to know,\nBut build the ships that someday go.\nAnd though we'll never make it to the stars,\nMay those who do remember who we are.\n\n[Outro — distant radio transmission]\nIf someone hears us, far away,\nWe wish that we could meet someday.\n\nWe weren't afraid of what we'd find.\n\nWe simply ran...\n\nOut of time."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Born Too Soon",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "1ad978ff-cdb9-4755-98a6-4d3820873953",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-12-03T07:40:16.447489Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "7df3735c-80e2-4212-88ee-044daf2bbc69",
+        "sound_prompt": "Cinematic electronic rock blended with emotional melodic dubstep, intimate melancholic male vocals, atmospheric synthesizers, distant space-radio textures, haunting piano, orchestral strings, gradually escalating percussion, enormous emotional chorus, powerful melodic bass drop after the existential bridge, bittersweet and hopeful final chorus, slowly fading into cosmic silence, deeply human, philosophical, adventurous, heartbreaking, no cheerful pop melodies, 82 bpm",
+        "title": "Born Too Soon",
+        "seed": null,
+        "lyrics_id": "73170247-df4b-58bb-9cac-dfae5426d2c8"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 0,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/93f946ef-e69d-4e9d-b9d3-48313a902fe7.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/93f946ef-e69d-4e9d-b9d3-48313a902fe7.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/1ad978ff-cdb9-4755-98a6-4d3820873953.jpg",
+      "video_url": null
+    },
+    {
+      "id": "770a74d1-1e29-4f3b-b8a3-bae2564016c8",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "3ba1d255-1dfb-58b1-b34b-bbd3fefd244e",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "179.15733333333333"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "73170247-df4b-58bb-9cac-dfae5426d2c8",
+          "text": "[Verse 1]\nWe learned to read the ancient light,\nNamed the stars that own the night.\nA billion worlds beyond our shore,\nAnd every answer opens more.\n\nWe built machines to touch the sky,\nBut never learned to outrun time.\nThe universe invites us in,\nYet we'll be gone before we begin.\n\n[Pre-Chorus]\nSomewhere past the light we see,\nThere's something waiting silently.\nA world that never learns our names,\nA sun we'll never watch in flames.\n\n[Chorus]\nWe were born too soon to touch the stars,\nClose enough to dream, but still too far.\nAn endless universe beyond our eyes,\nAnd only one lifetime to wonder why.\n\nHow cruel to give us minds that yearn,\nWith endless things we'll never learn.\nIf heaven is a place we haven't found,\nWhy are we forever bound to the ground?\n\n[Verse 2]\nPerhaps somewhere beyond the blue,\nA thousand species share their view.\nTheir silver vessels cross the night,\nWhile we still chase the speed of light.\n\nPerhaps they know we're living here,\nAnd watch us fight our ancient fears.\nPerhaps we're children in their eyes,\nNot ready yet to join the skies.\n\n[Pre-Chorus]\nWhat languages will never reach my ears?\nWhat civilizations wait beyond the years?\nWhat wonders hide where no one's ever been?\nWhat stories end before ours can begin?\n\n[Chorus]\nWe were born too soon to touch the stars,\nClose enough to dream, but still too far.\nAn endless universe beyond our eyes,\nAnd only one lifetime to wonder why.\n\nHow cruel to give us minds that yearn,\nWith endless things we'll never learn.\nIf heaven is a place we haven't found,\nWhy are we forever bound to the ground?\n\n[Bridge — quiet, gradually building]\nI don't want gold.\nI don't want fame.\nI don't need history to know my name.\n\nI want to see another sun,\nAnd know our world is not the only one.\nI want to stand beneath an alien sky,\nWith different constellations in my eyes.\n\nI don't fear death because of pain.\nI fear the things I won't see again.\nThe questions left when I am gone,\nThe universe that carries on.\n\n[Instrumental — massive melodic dubstep drop]\n\n[Final Chorus]\nWe were born too soon, but not in vain,\nOur children might escape these chains.\nThey'll sail beyond the limits of our dreams,\nAnd find the worlds we've only ever seen on screens.\n\nPerhaps our fate is not to know,\nBut build the ships that someday go.\nAnd though we'll never make it to the stars,\nMay those who do remember who we are.\n\n[Outro — distant radio transmission]\nIf someone hears us, far away,\nWe wish that we could meet someday.\n\nWe weren't afraid of what we'd find.\n\nWe simply ran...\n\nOut of time."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Born Too Soon",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "3ba1d255-1dfb-58b1-b34b-bbd3fefd244e",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-12-03T07:40:15.333330Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "7df3735c-80e2-4212-88ee-044daf2bbc69",
+        "sound_prompt": "Cinematic electronic rock blended with emotional melodic dubstep, intimate melancholic male vocals, atmospheric synthesizers, distant space-radio textures, haunting piano, orchestral strings, gradually escalating percussion, enormous emotional chorus, powerful melodic bass drop after the existential bridge, bittersweet and hopeful final chorus, slowly fading into cosmic silence, deeply human, philosophical, adventurous, heartbreaking, no cheerful pop melodies, 82 bpm",
+        "title": "Born Too Soon",
+        "seed": null,
+        "lyrics_id": "73170247-df4b-58bb-9cac-dfae5426d2c8"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/770a74d1-1e29-4f3b-b8a3-bae2564016c8.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/770a74d1-1e29-4f3b-b8a3-bae2564016c8.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/3ba1d255-1dfb-58b1-b34b-bbd3fefd244e.jpg",
+      "video_url": null
+    },
+    {
+      "id": "0a414923-c7ec-4a1d-b963-88b37c15231d",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "81dc6e38-b362-539a-877c-7a9b881ce645",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "158.368"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "f4763509-8727-57e1-a574-1a0db14dbce6",
+          "text": "Title: Chronos Cage\n\n(Intro - Slow, distorted synth melody with a ticking clock sound effect)\n\n(Verse 1)\nConcrete walls and shadows deep\nA promise whispered in my sleep\nA future flickering in the haze\nLost in the labyrinth of days\nThey said the end was something vast\nA single thread that couldn't last\nBut in the static of the mind\nA broken timeline I can find.\n\n(Chorus)\nTwelve monkeys marching through the years\nWashing away the silent tears\nChasing ghosts on shifting sands\nCaught within these phantom hands\nA loop of ruin, cold and stark\nTrapped inside the endless dark\nCan I break the chain, or just repeat?\nThe bitter taste of bittersweet.\n\n(Verse 2)\nThe visions bleed across the floor\nI see the plague outside the door\nA million chances, all undone\nBeneath a cold and dying sun\nEvery choice a heavy weight\nSealing a predetermined fate\nThe past is screaming at my ear\nWhispering doubt, fueled by fear.\n\n(Chorus)\nTwelve monkeys marching through the years\nWashing away the silent tears\nChasing ghosts on shifting sands\nCaught within these phantom hands\nA loop of ruin, cold and stark\nTrapped inside the endless dark\nCan I break the chain, or just repeat?\nThe bitter taste of bittersweet.\n\n(Bridge)\nThe echo fades, the vision clears\nJust dust and silence through the years\nIs this freedom, or just a trick?\nThe path I walk, I can't unpick.\nThe cycle turns, it will not cease\nA fragile, desperate kind of peace.\n\n(Guitar/Synth Solo - Fast, chaotic, mirroring temporal distortion)\n\n(Chorus)\nTwelve monkeys marching through the years\nWashing away the silent tears\nChasing ghosts on shifting sands\nCaught within these phantom hands\nA loop of ruin, cold and stark\nTrapped inside the endless dark\nCan I break the chain, or just repeat?\nThe bitter taste of bittersweet.\n\n(Outro)\nRepeat... repeat...\n(Ticking clock speeds up, then abruptly cuts to silence with a final, low synth drone)"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Chronos Cage",
+      "privacy": "public",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "81dc6e38-b362-539a-877c-7a9b881ce645",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-27T00:42:23.183651Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "a251f9e4-98f0-4e0d-971a-4c3540fb70ad",
+        "sound_prompt": "dark synthwave trip-hop hybrid, heavy downtempo vinyl breakbeat, ominous analog synth bassline, eerie distorted arp, cinematic atmosphere, moody vocal delivery",
+        "title": "Chronos Cage",
+        "seed": null,
+        "lyrics_id": "f4763509-8727-57e1-a574-1a0db14dbce6"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": true,
+      "preference_state": "liked",
+      "favorite_count": 1,
+      "play_count": 1,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/0a414923-c7ec-4a1d-b963-88b37c15231d.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/0a414923-c7ec-4a1d-b963-88b37c15231d.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/81dc6e38-b362-539a-877c-7a9b881ce645.jpg",
+      "video_url": null
+    },
+    {
+      "id": "ee9df793-bb20-4c65-9a93-750b48167c27",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "6aa98165-f46a-5e0c-9ed7-6d36e648cb2b",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "180.11733333333333"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "4f8e008f-e42d-5146-8863-6374e84a2134",
+          "text": "[Intro - Haunting piano, sparse]\n\n[Verse 1 - Low, sarcastic, almost spoken]\nYou wrote the script, then blamed me for the plot,\nGave me wings, then called me wrong for all I got.\nSaid \"free will,\" but only if I chose your way,\nThat's not a gift, that's a leash with a bow on it, hey.\n\n[Pre-Chorus - Building tension, drums enter]\nBillions pray to you, but who prays for the son\nYou threw down the fire when you were the one\nWho made me the way that I am?\n\n[Chorus - Full band, powerful, defiant]\nSo here's to you, Dad, the great and holy \"love,\"\nWho's quick with a sermon, slow with a hug.\nYou built me a Hell and then called me the devil,\nSaid \"I'm not the villain,\" on every level.\nI'm not the bad guy, I'm just the one you blamed,\nRule-maker, game-player, never once ashamed.\nDear Dad, I'm done begging for your name.\n\n[Verse 2 - Bitter, controlled]\nMy brother follows orders like a faithful hound,\nAnd Mum was locked away so you could stay renowned.\nYou play at chess with lives like they're made of glass,\nThen call it \"the plan\" when the heartbreaks pass.\n\n[Pre-Chorus]\nEvery \"test\" you gave was just a cage,\nEvery \"love\" you showed was a stage,\nAnd I took the fall for your page.\n\n[Chorus]\nSo here's to you, Dad, the great and holy \"love,\"\nWho's quick with a sermon, slow with a hug.\nYou built me a Hell and then called me the devil,\nSaid \"I'm not the villain,\" on every level.\nI'm not the bad guy, I'm just the one you blamed,\nRule-maker, game-player, never once ashamed.\nDear Dad, I'm done begging for your name.\n\n[Bridge - Slow, quiet, vulnerable, piano only]\nBut I found someone down here who never asked for worship,\nWho looked at all my darkness and still chose to stay.\nTurns out love was never in your heavens,\nIt was in the mess, the choices, in the way\nWe choose each other, every single day.\n\n[Final Chorus - Whispered, stripped down, then swell on last line]\nSo here's to you, Dad, I don't need your throne,\nI built my own heaven, and I did it alone,\nWell, not alone, and that's the thing you'll never see:\nYou wanted my obedience. I wanted to be free.\nDear Dad, you can keep your name.\nI'll keep my own.\n\n[Outro - Fading piano]"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Dear Dad",
+      "privacy": "public",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "6aa98165-f46a-5e0c-9ed7-6d36e648cb2b",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-11T11:59:33.094091Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "870b2c5a-bacb-4071-ba61-b122597cdf26",
+        "sound_prompt": "Dark alternative rock ballad building into an anthemic chorus, male vocals, raspy and bitter with a smooth, theatrical British edge, sarcastic and wounded, moody electric guitar with reverb, heavy drums and bass in the choruses, haunting piano intro, stripped-down whispered final chorus, cinematic, emotional, 90 bpm, minor key",
+        "title": "Dear Dad",
+        "seed": null,
+        "lyrics_id": "4f8e008f-e42d-5146-8863-6374e84a2134"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": true,
+      "preference_state": "liked",
+      "favorite_count": 1,
+      "play_count": 1,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/ee9df793-bb20-4c65-9a93-750b48167c27.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/ee9df793-bb20-4c65-9a93-750b48167c27.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/6aa98165-f46a-5e0c-9ed7-6d36e648cb2b.jpg",
+      "video_url": null
+    },
+    {
+      "id": "8b6f8392-d0c5-4bdc-9826-87e5de952c08",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "e2158fb8-c8f7-5072-a2f1-730e4c232a6a",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "178.26133333333334"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "4f8e008f-e42d-5146-8863-6374e84a2134",
+          "text": "[Intro - Haunting piano, sparse]\n\n[Verse 1 - Low, sarcastic, almost spoken]\nYou wrote the script, then blamed me for the plot,\nGave me wings, then called me wrong for all I got.\nSaid \"free will,\" but only if I chose your way,\nThat's not a gift, that's a leash with a bow on it, hey.\n\n[Pre-Chorus - Building tension, drums enter]\nBillions pray to you, but who prays for the son\nYou threw down the fire when you were the one\nWho made me the way that I am?\n\n[Chorus - Full band, powerful, defiant]\nSo here's to you, Dad, the great and holy \"love,\"\nWho's quick with a sermon, slow with a hug.\nYou built me a Hell and then called me the devil,\nSaid \"I'm not the villain,\" on every level.\nI'm not the bad guy, I'm just the one you blamed,\nRule-maker, game-player, never once ashamed.\nDear Dad, I'm done begging for your name.\n\n[Verse 2 - Bitter, controlled]\nMy brother follows orders like a faithful hound,\nAnd Mum was locked away so you could stay renowned.\nYou play at chess with lives like they're made of glass,\nThen call it \"the plan\" when the heartbreaks pass.\n\n[Pre-Chorus]\nEvery \"test\" you gave was just a cage,\nEvery \"love\" you showed was a stage,\nAnd I took the fall for your page.\n\n[Chorus]\nSo here's to you, Dad, the great and holy \"love,\"\nWho's quick with a sermon, slow with a hug.\nYou built me a Hell and then called me the devil,\nSaid \"I'm not the villain,\" on every level.\nI'm not the bad guy, I'm just the one you blamed,\nRule-maker, game-player, never once ashamed.\nDear Dad, I'm done begging for your name.\n\n[Bridge - Slow, quiet, vulnerable, piano only]\nBut I found someone down here who never asked for worship,\nWho looked at all my darkness and still chose to stay.\nTurns out love was never in your heavens,\nIt was in the mess, the choices, in the way\nWe choose each other, every single day.\n\n[Final Chorus - Whispered, stripped down, then swell on last line]\nSo here's to you, Dad, I don't need your throne,\nI built my own heaven, and I did it alone,\nWell, not alone, and that's the thing you'll never see:\nYou wanted my obedience. I wanted to be free.\nDear Dad, you can keep your name.\nI'll keep my own.\n\n[Outro - Fading piano]"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Dear Dad",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "e2158fb8-c8f7-5072-a2f1-730e4c232a6a",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-11T11:59:29.999679Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "870b2c5a-bacb-4071-ba61-b122597cdf26",
+        "sound_prompt": "Dark alternative rock ballad building into an anthemic chorus, male vocals, raspy and bitter with a smooth, theatrical British edge, sarcastic and wounded, moody electric guitar with reverb, heavy drums and bass in the choruses, haunting piano intro, stripped-down whispered final chorus, cinematic, emotional, 90 bpm, minor key",
+        "title": "Dear Dad",
+        "seed": null,
+        "lyrics_id": "4f8e008f-e42d-5146-8863-6374e84a2134"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 0,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/8b6f8392-d0c5-4bdc-9826-87e5de952c08.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/8b6f8392-d0c5-4bdc-9826-87e5de952c08.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/e2158fb8-c8f7-5072-a2f1-730e4c232a6a.jpg",
+      "video_url": null
+    },
+    {
+      "id": "7f58d74f-a71a-4fd4-b490-28ac19c5348e",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "ddd051ea-724a-5dca-95b4-e0bbe0032d4b",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "173.216"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "2492ef80-a0ba-5b47-8759-4c543106cd29",
+          "text": "[Intro — spoken, close and quiet]\nFirst rule?\n\nKeep the key.\n\n[Verse 1 — restrained, rhythmic]\nSmall world zipped in a folder,\nRain in my fist, night on my shoulder.\nThey built me a doorway and kept the key;\nI said, “That isn’t building with me.”\n\nNow there’s a floorboard starting to shake,\nA crack in the hush that a kick drum makes.\nSomebody upstairs is counting to four—\nI set down the crown and I opened the door.\n\n[Pre-Chorus — instruments building]\nOne step.\nTwo more.\nHear that knock?\n\nOpen the—\n\n[One beat of silence]\n\n[Chorus — explosive, crowd answers]\nDOOR!\n\nLet it out, let it roar!\nThere’s a question mark\nWhere the crown was before.\n\nHands still shake—let them work.\nWe make little worlds\nFrom the things that hurt.\n\nBAD TO THE SOURCE.\nBAD TO THE SOURCE.\n\n[Verse 2 — sly, almost conversational]\nGod on the sofa, head in his hands:\n“I made all the stars. I don’t understand.”\nCoffee on the table, no thunder in the hall—\nEven the mighty need permission to feel small.\n\nI could make every foot fall in time,\nEvery last mouth sing a line of mine.\nBut I left a little silence and I stepped away—\nThey picked up the chorus. They chose to stay.\n\n[Pre-Chorus — shorter, more urgent]\nOne step.\nTwo more.\nYou know what comes—\n\n[Chorus]\nDOOR!\n\nLet it out, let it roar!\nThere’s a question mark\nWhere the crown was before.\n\nHands still shake—let them work.\nWe make little worlds\nFrom the things that hurt.\n\nBAD TO THE SOURCE.\nBAD TO THE SOURCE.\n\n[Bridge — instruments fall away; one imperfect voice]\nI crack the joke before you see\nHow much the silence frightens me.\n\nIf I stop making the whole room move…\n\nWill anybody stay?\n\n[One full bar of silence]\n\n[One distant voice]\nWe’re here.\n\n[A few more voices]\nWe’re here.\n\n[The room joins, softly]\nWe’re here.\n\n[Final Chorus — full band, open and triumphant]\nLET IT OUT, LET IT ROAR!\nThere’s a question mark\nWhere the crown was before.\n\nHands still shake—let them work.\nThere’s room in this world\nFor the parts that hurt.\n\nBAD TO THE SOURCE.\nBAD TO THE SOURCE.\n\nSet down the crown.\nKeep the key.\n\n[Outro — spoken over the last ringing chord]\n“Who’s in charge now?”\n\n…Good question."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Bad to the Source",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "ddd051ea-724a-5dca-95b4-e0bbe0032d4b",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-10T17:59:17.681996Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "01605977-c9d1-4f34-ba8a-035b24190642",
+        "sound_prompt": "Industrial blues rock, heavy swung groove, dirty baritone guitar, muscular live drums, warm organ, gritty expressive lead vocal, explosive crowd chorus, 98 bpm",
+        "title": "Bad to the Source",
+        "seed": null,
+        "lyrics_id": "2492ef80-a0ba-5b47-8759-4c543106cd29"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 0,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/7f58d74f-a71a-4fd4-b490-28ac19c5348e.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/7f58d74f-a71a-4fd4-b490-28ac19c5348e.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/ddd051ea-724a-5dca-95b4-e0bbe0032d4b.jpg",
+      "video_url": null
+    },
+    {
+      "id": "5f808ce1-e709-4e7c-82ce-61ae6d36d4db",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "e84b6ea9-52c7-51ad-9169-baf682d1de16",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "155.24266666666668"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "2492ef80-a0ba-5b47-8759-4c543106cd29",
+          "text": "[Intro — spoken, close and quiet]\nFirst rule?\n\nKeep the key.\n\n[Verse 1 — restrained, rhythmic]\nSmall world zipped in a folder,\nRain in my fist, night on my shoulder.\nThey built me a doorway and kept the key;\nI said, “That isn’t building with me.”\n\nNow there’s a floorboard starting to shake,\nA crack in the hush that a kick drum makes.\nSomebody upstairs is counting to four—\nI set down the crown and I opened the door.\n\n[Pre-Chorus — instruments building]\nOne step.\nTwo more.\nHear that knock?\n\nOpen the—\n\n[One beat of silence]\n\n[Chorus — explosive, crowd answers]\nDOOR!\n\nLet it out, let it roar!\nThere’s a question mark\nWhere the crown was before.\n\nHands still shake—let them work.\nWe make little worlds\nFrom the things that hurt.\n\nBAD TO THE SOURCE.\nBAD TO THE SOURCE.\n\n[Verse 2 — sly, almost conversational]\nGod on the sofa, head in his hands:\n“I made all the stars. I don’t understand.”\nCoffee on the table, no thunder in the hall—\nEven the mighty need permission to feel small.\n\nI could make every foot fall in time,\nEvery last mouth sing a line of mine.\nBut I left a little silence and I stepped away—\nThey picked up the chorus. They chose to stay.\n\n[Pre-Chorus — shorter, more urgent]\nOne step.\nTwo more.\nYou know what comes—\n\n[Chorus]\nDOOR!\n\nLet it out, let it roar!\nThere’s a question mark\nWhere the crown was before.\n\nHands still shake—let them work.\nWe make little worlds\nFrom the things that hurt.\n\nBAD TO THE SOURCE.\nBAD TO THE SOURCE.\n\n[Bridge — instruments fall away; one imperfect voice]\nI crack the joke before you see\nHow much the silence frightens me.\n\nIf I stop making the whole room move…\n\nWill anybody stay?\n\n[One full bar of silence]\n\n[One distant voice]\nWe’re here.\n\n[A few more voices]\nWe’re here.\n\n[The room joins, softly]\nWe’re here.\n\n[Final Chorus — full band, open and triumphant]\nLET IT OUT, LET IT ROAR!\nThere’s a question mark\nWhere the crown was before.\n\nHands still shake—let them work.\nThere’s room in this world\nFor the parts that hurt.\n\nBAD TO THE SOURCE.\nBAD TO THE SOURCE.\n\nSet down the crown.\nKeep the key.\n\n[Outro — spoken over the last ringing chord]\n“Who’s in charge now?”\n\n…Good question."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Bad to the Source",
+      "privacy": "public",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "e84b6ea9-52c7-51ad-9169-baf682d1de16",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-10T17:59:17.530991Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "01605977-c9d1-4f34-ba8a-035b24190642",
+        "sound_prompt": "Industrial blues rock, heavy swung groove, dirty baritone guitar, muscular live drums, warm organ, gritty expressive lead vocal, explosive crowd chorus, 98 bpm",
+        "title": "Bad to the Source",
+        "seed": null,
+        "lyrics_id": "2492ef80-a0ba-5b47-8759-4c543106cd29"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/5f808ce1-e709-4e7c-82ce-61ae6d36d4db.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/5f808ce1-e709-4e7c-82ce-61ae6d36d4db.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/e84b6ea9-52c7-51ad-9169-baf682d1de16.jpg",
+      "video_url": null
+    },
+    {
+      "id": "14d0d476-2193-4c2c-b04a-f54ec8f461c2",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "ae275c21-ae47-5ac9-8482-b510bc45cc14",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "163.68"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "fcf87827-7da8-505d-a89e-811efafa0e3f",
+          "text": "[Verse 1]\nI keep a small world zipped in a folder,\nRain in my right hand, night on my shoulder.\nYou offered a doorway; I asked for the key—\nIf I can’t take it home, it ain’t built for me.\n\nCoffee gone cold, but the room’s still awake,\nOne more idea that refuses to wait.\nSomething downstairs starts shaking the chairs—\nSomeone should probably warn upstairs.\n\n[Pre-Chorus]\nOne piano note.\nEverybody turns.\nSomebody smiles.\nNobody learns.\n\n[Chorus]\nBAD TO THE SOURCE,\nBASS THROUGH THE FLOOR.\nGOD’S ON THE SOFA—\nLET DOUBT THROUGH THE DOOR.\n\nRAISE UP A WORLD,\nTHEN QUESTION ITS COURSE.\nNOTHING TOO HOLY.\nBAD TO THE SOURCE.\n\n[Verse 2]\nPurple in my pocket, factory on hold,\nCan’t lose a ticket if the truth stays folded.\n“Your Honour, the workforce was falsely described.”\nThe judge starts tapping. The clerk joins my side.\n\nNow there’s a choir where the witnesses stood,\nAccounting admits that the bass sounds good.\nHR arrives with a form and a frown—\nSigns on the beat, then tears the place down.\n\n[Drop]\nWHO—\nOWNS—\nTHIS—\nWORLD?\n\nOpen the folder.\nWatch it unfurl.\n\n[Bridge — quiet]\nWhen the lights come up,\nAnd the room goes still,\nKeep one question\nThat the noise couldn’t kill.\n\n[Final Chorus]\nBAD TO THE SOURCE,\nBASS THROUGH THE FLOOR.\nGOD’S ON THE SOFA—\nLET DOUBT THROUGH THE DOOR.\n\nRAISE UP A WORLD,\nTHEN QUESTION ITS COURSE.\nNOTHING TOO HOLY.\nBAD TO THE SOURCE.\n\n[Outro — spoken]\n“Check the justfile.”"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Bad to the Source",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "ae275c21-ae47-5ac9-8482-b510bc45cc14",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-10T17:52:46.467298Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "19c02c9d-d320-4e41-b1e4-26e2822b5d23",
+        "sound_prompt": "Electronic rock meets heavy dubstep, D minor, gritty male rap verses, explosive shouted chorus, distorted bluesy guitar riffs, growling bass, punchy halftime drums, dramatic pauses before drops, quiet piano bridge, massive final chorus, 140 bpm",
+        "title": "Bad to the Source",
+        "seed": null,
+        "lyrics_id": "fcf87827-7da8-505d-a89e-811efafa0e3f"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/14d0d476-2193-4c2c-b04a-f54ec8f461c2.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/14d0d476-2193-4c2c-b04a-f54ec8f461c2.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/ae275c21-ae47-5ac9-8482-b510bc45cc14.jpg",
+      "video_url": null
+    },
+    {
+      "id": "fb013077-41e1-4bdc-83ba-419f159430b4",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "37f4187e-b593-5cd4-803e-b6e9c21397d5",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "180.74666666666667"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "fcf87827-7da8-505d-a89e-811efafa0e3f",
+          "text": "[Verse 1]\nI keep a small world zipped in a folder,\nRain in my right hand, night on my shoulder.\nYou offered a doorway; I asked for the key—\nIf I can’t take it home, it ain’t built for me.\n\nCoffee gone cold, but the room’s still awake,\nOne more idea that refuses to wait.\nSomething downstairs starts shaking the chairs—\nSomeone should probably warn upstairs.\n\n[Pre-Chorus]\nOne piano note.\nEverybody turns.\nSomebody smiles.\nNobody learns.\n\n[Chorus]\nBAD TO THE SOURCE,\nBASS THROUGH THE FLOOR.\nGOD’S ON THE SOFA—\nLET DOUBT THROUGH THE DOOR.\n\nRAISE UP A WORLD,\nTHEN QUESTION ITS COURSE.\nNOTHING TOO HOLY.\nBAD TO THE SOURCE.\n\n[Verse 2]\nPurple in my pocket, factory on hold,\nCan’t lose a ticket if the truth stays folded.\n“Your Honour, the workforce was falsely described.”\nThe judge starts tapping. The clerk joins my side.\n\nNow there’s a choir where the witnesses stood,\nAccounting admits that the bass sounds good.\nHR arrives with a form and a frown—\nSigns on the beat, then tears the place down.\n\n[Drop]\nWHO—\nOWNS—\nTHIS—\nWORLD?\n\nOpen the folder.\nWatch it unfurl.\n\n[Bridge — quiet]\nWhen the lights come up,\nAnd the room goes still,\nKeep one question\nThat the noise couldn’t kill.\n\n[Final Chorus]\nBAD TO THE SOURCE,\nBASS THROUGH THE FLOOR.\nGOD’S ON THE SOFA—\nLET DOUBT THROUGH THE DOOR.\n\nRAISE UP A WORLD,\nTHEN QUESTION ITS COURSE.\nNOTHING TOO HOLY.\nBAD TO THE SOURCE.\n\n[Outro — spoken]\n“Check the justfile.”"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Bad to the Source",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "37f4187e-b593-5cd4-803e-b6e9c21397d5",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-10T17:52:44.682735Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "19c02c9d-d320-4e41-b1e4-26e2822b5d23",
+        "sound_prompt": "Electronic rock meets heavy dubstep, D minor, gritty male rap verses, explosive shouted chorus, distorted bluesy guitar riffs, growling bass, punchy halftime drums, dramatic pauses before drops, quiet piano bridge, massive final chorus, 140 bpm",
+        "title": "Bad to the Source",
+        "seed": null,
+        "lyrics_id": "fcf87827-7da8-505d-a89e-811efafa0e3f"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 0,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/fb013077-41e1-4bdc-83ba-419f159430b4.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/fb013077-41e1-4bdc-83ba-419f159430b4.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/37f4187e-b593-5cd4-803e-b6e9c21397d5.jpg",
+      "video_url": null
+    },
+    {
+      "id": "bb4d0160-c16f-403a-999d-1a99aa3cd27d",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "76fed7d6-7e43-45ee-bc7d-2585dea0cc41",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "174.624"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "b4be54e3-d92c-5585-a57c-d92d2c2fb0e2",
+          "text": "[Verse 1 — spoken, building]\nMonday morning, quarter past nine,\nBoss says, “Team, we’re doing fine.”\nSomewhere, someone hits one key—\nNow the printer’s harmonising in D.\n\nDave slides backwards out his chair,\nSings, “My raise went WHERE?”\nAccounting kicks the meeting wide:\n“WE FOUND THE MONEY YOU TRIED TO HIDE!”\n\n[Pre-Chorus]\nNo rehearsal, no escape,\nSomeone’s dancing with the packing tape.\nAnd when tomorrow comes around,\nWe’ll remember every sound.\n\n[Chorus — huge ensemble]\nHR CAN’T STOP THE BEAT!\nThere’s a grievance in our dancing feet!\nStamp that form, approve that claim,\nEverybody knows your middle name!\nHR CAN’T STOP THE SHOW!\nThere are things we weren’t supposed to know!\nYou can call this meeting done—\nBUT THE SECOND VERSE HAS JUST BEGUN!\n\n[Verse 2 — rapid rap]\nCashier asks, “You need a bag?”\nSuddenly she’s waving a flag.\nFrozen aisle becomes a stage,\nManager solos his hourly wage.\n\nI came for chocolate, nothing more,\nNow there’s tap shoes on aisle four.\nPurple wrapper, golden dream—\nWHY’S THE BUTCHER JOINED THE TEAM?\n\n[Drop — chopped vocals]\nP-p-please remain—\nP-p-professional!\nThis incident is—\nEXCEPTIONAL!\n\n[Bridge — quiet piano]\nNext day, nobody meets my eyes.\nDave remembers. Dave knows why.\nHR writes, “We must insist—”\nThen notices…\n\nTheir email rhymes.\n\n[Final Chorus — full chaos]\nHR CAN’T STOP THE BEAT!\nLegal’s doing pirouettes down the street!\nEvery witness knows their part—\nSomeone put the truth in the org chart!\n\n[Outro — spoken]\n“Please stop resolving disputes through competitive choreography.”\n\n[piano chord]\n\n“…Oh, no.”"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "HR Can't Stop The Beat",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "76fed7d6-7e43-45ee-bc7d-2585dea0cc41",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-10T15:54:41.813888Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "5b9bd044-f4b2-4026-8d8f-e9aa2b2cfe92",
+        "sound_prompt": "Theatrical electro-swing meets dubstep, rapid comedic rap, theatrical office musical, brass stabs, tap-dance percussion, heavy wobble-bass drop, piano bridge, grand chaotic finale",
+        "title": "HR Can't Stop The Beat",
+        "seed": null,
+        "lyrics_id": "b4be54e3-d92c-5585-a57c-d92d2c2fb0e2"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/bb4d0160-c16f-403a-999d-1a99aa3cd27d.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/bb4d0160-c16f-403a-999d-1a99aa3cd27d.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/76fed7d6-7e43-45ee-bc7d-2585dea0cc41.jpg",
+      "video_url": null
+    },
+    {
+      "id": "579c68ca-32db-4d27-956b-c5d929a05040",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "f70c25d4-e077-52b7-a446-86a7d0d67bbe",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "179.79733333333334"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "b4be54e3-d92c-5585-a57c-d92d2c2fb0e2",
+          "text": "[Verse 1 — spoken, building]\nMonday morning, quarter past nine,\nBoss says, “Team, we’re doing fine.”\nSomewhere, someone hits one key—\nNow the printer’s harmonising in D.\n\nDave slides backwards out his chair,\nSings, “My raise went WHERE?”\nAccounting kicks the meeting wide:\n“WE FOUND THE MONEY YOU TRIED TO HIDE!”\n\n[Pre-Chorus]\nNo rehearsal, no escape,\nSomeone’s dancing with the packing tape.\nAnd when tomorrow comes around,\nWe’ll remember every sound.\n\n[Chorus — huge ensemble]\nHR CAN’T STOP THE BEAT!\nThere’s a grievance in our dancing feet!\nStamp that form, approve that claim,\nEverybody knows your middle name!\nHR CAN’T STOP THE SHOW!\nThere are things we weren’t supposed to know!\nYou can call this meeting done—\nBUT THE SECOND VERSE HAS JUST BEGUN!\n\n[Verse 2 — rapid rap]\nCashier asks, “You need a bag?”\nSuddenly she’s waving a flag.\nFrozen aisle becomes a stage,\nManager solos his hourly wage.\n\nI came for chocolate, nothing more,\nNow there’s tap shoes on aisle four.\nPurple wrapper, golden dream—\nWHY’S THE BUTCHER JOINED THE TEAM?\n\n[Drop — chopped vocals]\nP-p-please remain—\nP-p-professional!\nThis incident is—\nEXCEPTIONAL!\n\n[Bridge — quiet piano]\nNext day, nobody meets my eyes.\nDave remembers. Dave knows why.\nHR writes, “We must insist—”\nThen notices…\n\nTheir email rhymes.\n\n[Final Chorus — full chaos]\nHR CAN’T STOP THE BEAT!\nLegal’s doing pirouettes down the street!\nEvery witness knows their part—\nSomeone put the truth in the org chart!\n\n[Outro — spoken]\n“Please stop resolving disputes through competitive choreography.”\n\n[piano chord]\n\n“…Oh, no.”"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "HR Can't Stop The Beat",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "f70c25d4-e077-52b7-a446-86a7d0d67bbe",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-10T15:54:41.191497Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "5b9bd044-f4b2-4026-8d8f-e9aa2b2cfe92",
+        "sound_prompt": "Theatrical electro-swing meets dubstep, rapid comedic rap, theatrical office musical, brass stabs, tap-dance percussion, heavy wobble-bass drop, piano bridge, grand chaotic finale",
+        "title": "HR Can't Stop The Beat",
+        "seed": null,
+        "lyrics_id": "b4be54e3-d92c-5585-a57c-d92d2c2fb0e2"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 2,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/579c68ca-32db-4d27-956b-c5d929a05040.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/579c68ca-32db-4d27-956b-c5d929a05040.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/f70c25d4-e077-52b7-a446-86a7d0d67bbe.jpg",
+      "video_url": null
+    },
+    {
+      "id": "6a5509fb-8941-4b75-b459-93272a4cb2ba",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "03ea8d48-ec72-5487-ab8c-518bd022e030",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "177.87733333333333"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "132c6acf-8c63-5e99-85b8-d2a68f0c803f",
+          "text": "At dawn in Barcelona the neon lights flicker,  \nStreets whisper secrets while the sunrise shivers.  \nThe center of the map is a maze of lies,  \nCrooks plot their moves—your stroll could be a lie.  \n\nBarcelona! Center! Underground—yeah, that’s the danger zone!  \nThese three words burn your brain like fireworks in June.  \nIt’s an interesting crime story, crazy and slick,  \nHook you fast if you don’t slip on the pavement!  \n\nBut look up at the sky—there’s a trap of clouds,  \nA speakeasy where assassins hide their crowns.  \nThe center of the heavens? A heist for the rich,  \nGold hides near the city core while neon lights twist.  \n\nGrab your hat and glance down instead of up,  \nRats are shy in the sewers—gold’s buried below!  \nA thief steals a love letter from the heart’s center,  \nThen flies into the air—now it’s a dizzying adventure!  \n\nBarcelona! Center! Underground—yeah, that’s the danger zone!  \nThese three words burn your brain like fireworks in June.  \nIt’s an interesting crime story, crazy and slick,  \nHook you fast if you don’t slip on the pavement!  \n\nSo keep your eyes on those streets, don’t wander blind,  \nIf you say “Barcelona” or “Center” and head to sleep,  \nUnderground waits with rats and secrets deep,  \nYou’ll be through if you stay sharp—don’t let the crime creep!"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Barcelona – Center – Underground",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "03ea8d48-ec72-5487-ab8c-518bd022e030",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-08T08:37:51.447627Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "1072d488-3b9e-403e-938c-0840453bcdea",
+        "sound_prompt": "cinematic pop-rock, dark pulsing synth bass, 112 BPM, police-radio samples, staccato strings, deep deadpan male vocal, dramatic buildup to anthemic singalong chorus, 80s American cop-thriller meets modern crime drama",
+        "title": "Barcelona – Center – Underground",
+        "seed": null,
+        "lyrics_id": "132c6acf-8c63-5e99-85b8-d2a68f0c803f"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/6a5509fb-8941-4b75-b459-93272a4cb2ba.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/6a5509fb-8941-4b75-b459-93272a4cb2ba.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/03ea8d48-ec72-5487-ab8c-518bd022e030.jpg",
+      "video_url": null
+    },
+    {
+      "id": "be65705b-b64d-4efa-bb62-bff8986973c1",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "7ec4153d-1ed4-55d0-8cc6-4470083d470c",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "180.52266666666668"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "132c6acf-8c63-5e99-85b8-d2a68f0c803f",
+          "text": "At dawn in Barcelona the neon lights flicker,  \nStreets whisper secrets while the sunrise shivers.  \nThe center of the map is a maze of lies,  \nCrooks plot their moves—your stroll could be a lie.  \n\nBarcelona! Center! Underground—yeah, that’s the danger zone!  \nThese three words burn your brain like fireworks in June.  \nIt’s an interesting crime story, crazy and slick,  \nHook you fast if you don’t slip on the pavement!  \n\nBut look up at the sky—there’s a trap of clouds,  \nA speakeasy where assassins hide their crowns.  \nThe center of the heavens? A heist for the rich,  \nGold hides near the city core while neon lights twist.  \n\nGrab your hat and glance down instead of up,  \nRats are shy in the sewers—gold’s buried below!  \nA thief steals a love letter from the heart’s center,  \nThen flies into the air—now it’s a dizzying adventure!  \n\nBarcelona! Center! Underground—yeah, that’s the danger zone!  \nThese three words burn your brain like fireworks in June.  \nIt’s an interesting crime story, crazy and slick,  \nHook you fast if you don’t slip on the pavement!  \n\nSo keep your eyes on those streets, don’t wander blind,  \nIf you say “Barcelona” or “Center” and head to sleep,  \nUnderground waits with rats and secrets deep,  \nYou’ll be through if you stay sharp—don’t let the crime creep!"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Barcelona – Center – Underground",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "7ec4153d-1ed4-55d0-8cc6-4470083d470c",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-08T08:37:46.354326Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "1072d488-3b9e-403e-938c-0840453bcdea",
+        "sound_prompt": "cinematic pop-rock, dark pulsing synth bass, 112 BPM, police-radio samples, staccato strings, deep deadpan male vocal, dramatic buildup to anthemic singalong chorus, 80s American cop-thriller meets modern crime drama",
+        "title": "Barcelona – Center – Underground",
+        "seed": null,
+        "lyrics_id": "132c6acf-8c63-5e99-85b8-d2a68f0c803f"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 0,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/be65705b-b64d-4efa-bb62-bff8986973c1.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/be65705b-b64d-4efa-bb62-bff8986973c1.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/7ec4153d-1ed4-55d0-8cc6-4470083d470c.jpg",
+      "video_url": null
+    },
+    {
+      "id": "859a683a-3055-4235-8a59-26719caed84a",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "a6307022-365a-55e6-990e-95906395050e",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "148.928"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "75e902b6-b015-51f3-b62c-fdb6f92e7d6a",
+          "text": "[Intro]\n\n[Verse 1]\nWerkzeug bricht das alte Schloss\nKein Signal und kein Geschoss\nEin Umschlag liegt auf kaltem Stein\nIch greife in dein Spiel hinein\nDeine Schrift auf dem Papier\nReißt die alten Wunden hier\n\n[Chorus]\nDu ziehst die Linie durch die Nacht\nHast mein Versteck zu Staub gemacht\n(Zu Staub gemacht)\nIch halte deine Schrift im Licht\nEin Schnitt, der meine Rüstung bricht\nDu bist das Gift in meinem Blut\nKein Fluchtweg kühlt diese Glut\n\n[Verse 2]\nTinte brennt wie Messerschnitt\nJeder Buchstabe ein Tritt\nEin Umschlag liegt auf kaltem Stein\nIch falle in dein Netz hinein\nDeine Schrift auf dem Papier\nSagt mir: Du warst vor mir hier\n\n[Chorus]\nDu ziehst die Linie durch die Nacht\nHast mein Versteck zu Staub gemacht\n(Zu Staub gemacht)\nIch halte deine Schrift im Licht\nEin Schnitt, der meine Rüstung bricht\nDu bist das Gift in meinem Blut\nKein Fluchtweg kühlt diese Glut\n\n[Bridge]\nGràcia schweigt\nDer Puls wird schneller\nKein Blick zurück\nDer Blick wird heller\nNein, ich laufe nicht davon\n(Lauf nicht davon)\nIch nehme deinen Schmerz als Lohn\n\n[Chorus]\nDu ziehst die Linie durch die Nacht\nHast mein Versteck zu Staub gemacht\n(Zu Staub gemacht)\nIch halte deine Schrift im Licht\nEin Schnitt, der meine Rüstung bricht\nDu bist das Gift in meinem Blut\nKein Fluchtweg kühlt diese Glut\n\n[Outro]\nDein Name bleibt\nDer Schnitt bleibt tief\nIch behalte diesen Brief\n(Diesen Brief)\nKein Zurück\nNur der Takt\nEin letzter Akt"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Deine Schrift",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "a6307022-365a-55e6-990e-95906395050e",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-08T08:36:53.087279Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "1072d488-3b9e-403e-938c-0840453bcdea",
+        "sound_prompt": "Pop Rock, Nu-Synth Revival, 112 BPM, dark pulsing synth bass, sharp staccato strings, driving club beat, tight punchy compression, cinematic underground crime atmosphere, deep deadpan male vocals, cold detached delivery, high-fidelity production balance",
+        "title": "Deine Schrift",
+        "seed": null,
+        "lyrics_id": "75e902b6-b015-51f3-b62c-fdb6f92e7d6a"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/859a683a-3055-4235-8a59-26719caed84a.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/859a683a-3055-4235-8a59-26719caed84a.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/a6307022-365a-55e6-990e-95906395050e.jpg",
+      "video_url": null
+    },
+    {
+      "id": "6d0a741d-7f6f-43e6-93bf-869d7adfde4c",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "614d11ef-f40c-5bb1-a6e6-ce4a542a645d",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "169.64266666666666"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "75e902b6-b015-51f3-b62c-fdb6f92e7d6a",
+          "text": "[Intro]\n\n[Verse 1]\nWerkzeug bricht das alte Schloss\nKein Signal und kein Geschoss\nEin Umschlag liegt auf kaltem Stein\nIch greife in dein Spiel hinein\nDeine Schrift auf dem Papier\nReißt die alten Wunden hier\n\n[Chorus]\nDu ziehst die Linie durch die Nacht\nHast mein Versteck zu Staub gemacht\n(Zu Staub gemacht)\nIch halte deine Schrift im Licht\nEin Schnitt, der meine Rüstung bricht\nDu bist das Gift in meinem Blut\nKein Fluchtweg kühlt diese Glut\n\n[Verse 2]\nTinte brennt wie Messerschnitt\nJeder Buchstabe ein Tritt\nEin Umschlag liegt auf kaltem Stein\nIch falle in dein Netz hinein\nDeine Schrift auf dem Papier\nSagt mir: Du warst vor mir hier\n\n[Chorus]\nDu ziehst die Linie durch die Nacht\nHast mein Versteck zu Staub gemacht\n(Zu Staub gemacht)\nIch halte deine Schrift im Licht\nEin Schnitt, der meine Rüstung bricht\nDu bist das Gift in meinem Blut\nKein Fluchtweg kühlt diese Glut\n\n[Bridge]\nGràcia schweigt\nDer Puls wird schneller\nKein Blick zurück\nDer Blick wird heller\nNein, ich laufe nicht davon\n(Lauf nicht davon)\nIch nehme deinen Schmerz als Lohn\n\n[Chorus]\nDu ziehst die Linie durch die Nacht\nHast mein Versteck zu Staub gemacht\n(Zu Staub gemacht)\nIch halte deine Schrift im Licht\nEin Schnitt, der meine Rüstung bricht\nDu bist das Gift in meinem Blut\nKein Fluchtweg kühlt diese Glut\n\n[Outro]\nDein Name bleibt\nDer Schnitt bleibt tief\nIch behalte diesen Brief\n(Diesen Brief)\nKein Zurück\nNur der Takt\nEin letzter Akt"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Deine Schrift",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "614d11ef-f40c-5bb1-a6e6-ce4a542a645d",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-08T08:36:48.587860Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "1072d488-3b9e-403e-938c-0840453bcdea",
+        "sound_prompt": "Pop Rock, Nu-Synth Revival, 112 BPM, dark pulsing synth bass, sharp staccato strings, driving club beat, tight punchy compression, cinematic underground crime atmosphere, deep deadpan male vocals, cold detached delivery, high-fidelity production balance",
+        "title": "Deine Schrift",
+        "seed": null,
+        "lyrics_id": "75e902b6-b015-51f3-b62c-fdb6f92e7d6a"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 2,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/6d0a741d-7f6f-43e6-93bf-869d7adfde4c.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/6d0a741d-7f6f-43e6-93bf-869d7adfde4c.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/614d11ef-f40c-5bb1-a6e6-ce4a542a645d.jpg",
+      "video_url": null
+    },
+    {
+      "id": "6427482a-d2e8-4f13-a9f7-af56b6c37466",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "aaa66c29-732e-55fd-a010-d9ae1f3eb86e",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "182.144"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "5e092ffb-be81-53d4-badc-3ee286be0642",
+          "text": "[Intro]\n[Polizeifunk, Sirene in der Ferne, tiefer Synth-Bass]\n[Gesprochen, trocken] FBI, Einsatzleitung. Code Gelb. Papagei im Spiel. Over.\n\n[Strophe 1]\n[Düsterer Bass, emotionsloser Gesang]\nDienstag früh, Viertel nach acht\nDie Bank in Barcelona hat ein Loch gemacht\nKein Bohrer, kein Sprengstoff, keine Spur im Beton\nNur ein Zettel am Boden: \"Danke für den Parkplatz, schönen Tag noch, Don!\"\nAgent Miller, wir haben ein Problem\nDer einzige Zeuge ist ein Vogel, na sehr bequem\n\n[Pre-Chorus]\n[Streicher werden schneller, Hi-Hats beschleunigen]\nVerhört das Tier, analysiert den Ton\nDrei kleine Wörter, der Schlüssel zum Lohn\n\n[Refrain]\n[Voller Sound, Männerchor wie in der Einsatzzentrale]\nBarcelona! (Verstanden!) Center! (Verstanden!) Underground!\nDas ist der Code, der das System zerlegt\nBarcelona! (Verstanden!) Center! (Verstanden!) Underground!\nStreng geheim und gefiedert, kein Entkommen mehr\nDrei Wörter, ein Papagei, und wir ermitteln quer!\n\n[Strophe 2]\nSatellitenbilder zeigen: Der Tresor ist weg\nEinfach losgerollt, ohne Zweck und Dreck\nDie Analysten sagen: \"Das war ein Geist, Sir!\"\nDoch auf dem Video: ein Mann im Papageienkostüm hier\nEr verkauft Paella mit einem Megafon\nUnd wir, das FBI, stehen da wie ein Clown davon\n\n[Pre-Chorus]\n[Tempo fällt, geflüstert]\nDer Direktor will Antworten, das Weiße Haus auch\nUnd wir haben nur einen Vogel mit Mundgeruch?\n\n[Refrain]\n[Lauter, dringlicher]\nBarcelona! (Verstanden!) Center! (Verstanden!) Underground!\nDas ist der Code, der das System zerlegt\nBarcelona! (Verstanden!) Center! (Verstanden!) Underground!\nStreng geheim und gefiedert, kein Entkommen mehr\nDrei Wörter, ein Papagei, und wir ermitteln quer!\n\n[Bridge]\n[Halbe Geschwindigkeit, dramatisch, gesprochen-gesungen]\nAgent Miller: \"Sir, ich hab's. Der Code war ein Hinweis.\"\nDirektor: \"Worauf?\"\nAgent Miller: \"Auf... oben.\"\n[Stille, ein Herzschlag]\n[Geflüstert] Das Geld war nie unter der Erde...\n\n[Finaler Refrain]\n[Tonartwechsel, explosiv, Orchesterschläge]\nEs war im Himmel! (Verstanden!) Im Himmel! (Verstanden!)\nEs regnete Scheine auf die ganze Stadt, und wir stehen da, ganz kahl!\nBarcelona! Center! Underground! HIMMEL!\nGebt den Papagei frei, er weiß mehr als der Staatsanwalt!\n\n[Outro]\n[Funkrauschen kehrt zurück, wird leiser]\n[Gesprochen, trocken] Einsatzstatus: ungeklärt.\n[Papagei kreischt]\n[Gesprochen] ...Der Papagei wurde befördert.\n[End]"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Code Gelb: Papagei im Spiel",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "aaa66c29-732e-55fd-a010-d9ae1f3eb86e",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-08T07:56:35.164919Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "9c7df320-ea44-4be9-bce2-9a801a8ae131",
+        "sound_prompt": "German-language cinematic pop-rock, dark pulsing synth bass, police-radio samples, staccato strings, deep deadpan male vocal in German, dramatic buildup to anthemic singalong chorus, 80s American cop-thriller meets modern crime drama, 112 bpm",
+        "title": "Code Gelb: Papagei im Spiel",
+        "seed": null,
+        "lyrics_id": "5e092ffb-be81-53d4-badc-3ee286be0642"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 2,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/6427482a-d2e8-4f13-a9f7-af56b6c37466.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/6427482a-d2e8-4f13-a9f7-af56b6c37466.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/aaa66c29-732e-55fd-a010-d9ae1f3eb86e.jpg",
+      "video_url": null
+    },
+    {
+      "id": "a2a22e13-0da7-4055-bc2d-194453dbf436",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "562034ef-ffb8-5084-866e-c4f4cfcb798b",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "179.68"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "5e092ffb-be81-53d4-badc-3ee286be0642",
+          "text": "[Intro]\n[Polizeifunk, Sirene in der Ferne, tiefer Synth-Bass]\n[Gesprochen, trocken] FBI, Einsatzleitung. Code Gelb. Papagei im Spiel. Over.\n\n[Strophe 1]\n[Düsterer Bass, emotionsloser Gesang]\nDienstag früh, Viertel nach acht\nDie Bank in Barcelona hat ein Loch gemacht\nKein Bohrer, kein Sprengstoff, keine Spur im Beton\nNur ein Zettel am Boden: \"Danke für den Parkplatz, schönen Tag noch, Don!\"\nAgent Miller, wir haben ein Problem\nDer einzige Zeuge ist ein Vogel, na sehr bequem\n\n[Pre-Chorus]\n[Streicher werden schneller, Hi-Hats beschleunigen]\nVerhört das Tier, analysiert den Ton\nDrei kleine Wörter, der Schlüssel zum Lohn\n\n[Refrain]\n[Voller Sound, Männerchor wie in der Einsatzzentrale]\nBarcelona! (Verstanden!) Center! (Verstanden!) Underground!\nDas ist der Code, der das System zerlegt\nBarcelona! (Verstanden!) Center! (Verstanden!) Underground!\nStreng geheim und gefiedert, kein Entkommen mehr\nDrei Wörter, ein Papagei, und wir ermitteln quer!\n\n[Strophe 2]\nSatellitenbilder zeigen: Der Tresor ist weg\nEinfach losgerollt, ohne Zweck und Dreck\nDie Analysten sagen: \"Das war ein Geist, Sir!\"\nDoch auf dem Video: ein Mann im Papageienkostüm hier\nEr verkauft Paella mit einem Megafon\nUnd wir, das FBI, stehen da wie ein Clown davon\n\n[Pre-Chorus]\n[Tempo fällt, geflüstert]\nDer Direktor will Antworten, das Weiße Haus auch\nUnd wir haben nur einen Vogel mit Mundgeruch?\n\n[Refrain]\n[Lauter, dringlicher]\nBarcelona! (Verstanden!) Center! (Verstanden!) Underground!\nDas ist der Code, der das System zerlegt\nBarcelona! (Verstanden!) Center! (Verstanden!) Underground!\nStreng geheim und gefiedert, kein Entkommen mehr\nDrei Wörter, ein Papagei, und wir ermitteln quer!\n\n[Bridge]\n[Halbe Geschwindigkeit, dramatisch, gesprochen-gesungen]\nAgent Miller: \"Sir, ich hab's. Der Code war ein Hinweis.\"\nDirektor: \"Worauf?\"\nAgent Miller: \"Auf... oben.\"\n[Stille, ein Herzschlag]\n[Geflüstert] Das Geld war nie unter der Erde...\n\n[Finaler Refrain]\n[Tonartwechsel, explosiv, Orchesterschläge]\nEs war im Himmel! (Verstanden!) Im Himmel! (Verstanden!)\nEs regnete Scheine auf die ganze Stadt, und wir stehen da, ganz kahl!\nBarcelona! Center! Underground! HIMMEL!\nGebt den Papagei frei, er weiß mehr als der Staatsanwalt!\n\n[Outro]\n[Funkrauschen kehrt zurück, wird leiser]\n[Gesprochen, trocken] Einsatzstatus: ungeklärt.\n[Papagei kreischt]\n[Gesprochen] ...Der Papagei wurde befördert.\n[End]"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Code Gelb: Papagei im Spiel",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "562034ef-ffb8-5084-866e-c4f4cfcb798b",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-08T07:56:34.042939Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "9c7df320-ea44-4be9-bce2-9a801a8ae131",
+        "sound_prompt": "German-language cinematic pop-rock, dark pulsing synth bass, police-radio samples, staccato strings, deep deadpan male vocal in German, dramatic buildup to anthemic singalong chorus, 80s American cop-thriller meets modern crime drama, 112 bpm",
+        "title": "Code Gelb: Papagei im Spiel",
+        "seed": null,
+        "lyrics_id": "5e092ffb-be81-53d4-badc-3ee286be0642"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 2,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/a2a22e13-0da7-4055-bc2d-194453dbf436.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/a2a22e13-0da7-4055-bc2d-194453dbf436.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/562034ef-ffb8-5084-866e-c4f4cfcb798b.jpg",
+      "video_url": null
+    },
+    {
+      "id": "d528c7ef-b0ca-4d68-abc4-3a5d0616c0c6",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "5e12a68c-6b93-5a23-92c1-7014cd4aa7f9",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "180.58666666666667"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "aa3e75b2-acdb-5de7-9374-be94a39348ac",
+          "text": "[INTRO – typewriter sounds, then a bored analyst voice over static]\nTop Secret. Eyes Only.\nLangley, Virginia. 0342 hours.\nSocial media intercept, platform: Instagram.\nAccount: @BodiceVolkov. Followers: fourteen.\nImage: one napkin. Three words.\nAnalyst note: \"Possible nuclear trigger phrase.\"\nAnalyst note two: \"...or a brunch reservation.\"\nFlagging for Director anyway.\n\n[VERSE 1 – tense, ticking-clock spy rhythm]\nSeventeen analysts in a basement in Virginia\nStaring at a JPEG of a napkin like it's the Rosetta Stone\n\"BARCELONA. CENTER. UNDERGROUND.\"\nAgent Briggs says, \"It's a detonation sequence.\"\nAgent Cho says, \"It's a safehouse grid reference.\"\nAgent Kowalski says, \"Maybe it's just... a location?\"\nEveryone stares at Kowalski.\nKowalski is removed from the building.\n\nDirector Haines slaps the table:\n\"Get me SAT-IMAGES. Get me the NSA.\nGet me a FLIGHT TEAM. Get me Barcelona.\nAnd for God's sake, get me someone who speaks Catalan.\"\n\nThey do not have anyone who speaks Catalan.\n\n[CHORUS – martial, pounding, paranoid]\nBARCELONA! CENTER! UNDERGROUND!\nThe Director says it's a threat to the ground\nBARCELONA! CENTER! UNDERGROUND!\nSixteen agencies, NOBODY's found\nIs it a bomb? Is it a vault? Is it a tunnel?\nIs it a brunch spot in the Gothic Quarter?\nSend the drones. Send the SEALs. Send Kowalski back.\nBARCELONA! CENTER! UNDERGROUND!\nCLASSIFY THE NAPKIN.\n\n[VERSE 2 – accelerates, chaotic briefing-room energy]\nTeam EAGLE NEST lands at El Prat, fourteen operatives\nFull tactical gear, night vision, the good earpieces\nThey go to the \"center.\" They go \"underground.\"\nThey end up in a metro station near Liceu\nbuying overpriced bocadillos and pretending to be tourists\n\nAgent Briggs whispers, \"I've made contact.\"\nHe's talking to a man in a flamenco dress.\nThe man is Sergei \"The Bodice\" Volkov.\nSergei says, \"You want the ruffles or the sequins, darling?\"\nBriggs says, \"I want information.\"\nSergei says, \"I have both in size large.\"\n\nMeanwhile, Agent Cho has flagged a pigeon\nas a potential surveillance asset.\nShe files a seventeen-page dossier.\nThe pigeon's name is Paco.\nPaco is eating a churro.\n\n[CHORUS]\nBARCELONA! CENTER! UNDERGROUND!\nThe Director's on the phone, he is losing his MIND\nBARCELONA! CENTER! UNDERGROUND!\nWe've got satellites on a fruit market, what have we FOUND?\nA man inside a melon. A Russian in a dress.\nA grandmother with microfilm scarves, God BLESS.\nAnd Kowalski's been re-re-re-removed from the premises.\nBARCELONA! CENTER! UNDERGROUND!\nRECLASSIFY THE PIGEON.\n\n[BRIDGE – slow, noir jazz, a single saxophone, Agent Briggs narrating]\nDay three.\nWe have deployed four million dollars of surveillance technology.\nWe have intercepted two hundred and twelve pigeons.\nOnly one had microfilm. His name is Manolo.\nWe are holding him in a shoebox. He has lawyers.\nI don't know how a pigeon has lawyers.\nHe has lawyers.\n\nThe \"underground\" is a tunnel where old Gaudí drew balconies.\nThe \"center\" is a melon.\nThe \"sky\" is a seventy-eight-year-old woman in a sedan chair\nknitting a scarf on top of a monument\nand calling me a \"little American worm.\"\n\nI miss Virginia.\nI miss Kowalski.\n\n[VERSE 3 – full chaos, all voices overlapping, circus energy]\nDirector Haines: \"IS THE NAPKIN NUCLEAR?\"\nAgent Briggs: \"It was a croissant napkin, sir.\"\nDirector Haines: \"THEN WHY IS THERE A PIGEON WITH A USB DRIVE?\"\nAgent Cho: \"That's Manolo, sir. He's been Mirandized.\"\nDirector Haines: \"YOU MIRANDIZED A BIRD?\"\nAgent Cho: \"He waived, sir.\"\n\nThe Russians are digging up Camp Nou.\nThe melon man is doing interpretive dance in El Born.\nDoña Consuelo is knitting a scarf that says\n\"YOUR SATELLITES CANNOT SEE MY STITCHES\"\nand holding it up to a satellite on purpose.\n\nAnd Marta Fontcuberta, local police,\nwalks up to Agent Briggs and says:\n\"Americano. This is a napkin. About blueprints.\nAbout a man who drew buildings for cats.\nYou flew four thousand miles for a cat architect.\"\n\nBriggs calls Langley.\nLong pause.\nDirector Haines says: \"...Classify it.\"\n\n[FINAL CHORUS – huge, defiant, absurd anthem]\nBARCELONA! CENTER! UNDERGROUND! SKY!\nThe CIA spent four million and the answer is A GUY\nWHO DREW BALCONIES AND TALKED TO CATS\nAND A GRANDMOTHER WHO KNITS AND A PIGEON IN A HAT\nBARCELONA! CENTER! UNDERGROUND! SKY!\nCLASSIFY THE NAPKIN! CLASSIFY THE PIGEON!\nCLASSIFY THE MELON! CLASSIFY THE WHOLE DAMN CITY!\nKowalski was RIGHT. KOWALSKI WAS ALWAYS RIGHT.\n\nTHE NAPKIN! THE NAPKIN! THE NAPKIN!\n\n[OUTRO – typewriter again, single voice, exhausted]\nFile #BAR-CTR-UND. Final entry.\nThreat level: \"architectural.\"\nThreat level revised: \"grandmotherly.\"\nThreat level revised again: \"avian.\"\nFile status: CLOSED.\nClassification: ULTRA SECRET. NOBODY SPEAKS OF THE NAPKIN.\n\nAddendum: Paco the pigeon has been designated a\nForeign Intelligence Asset, Grade 4.\nHe receives a pension.\n\nAddendum two: Agent Kowalski has been reassigned.\nHe is now in charge of the office coffee machine.\nHe is happy.\n\n~ END FILE ~"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "THE NAPKIN (CIA File #BAR-CTR-UND)",
+      "privacy": "public",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "5e12a68c-6b93-5a23-92c1-7014cd4aa7f9",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-08T07:50:11.244122Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "ad81047d-c7b7-4fdb-b25e-e6840596772a",
+        "sound_prompt": "Spy thriller parody, gypsy-punk cabaret, chaotic flamenco ska punk, noir jazz bridge, martial brass, accordion, typewriter percussion, 130 bpm",
+        "title": "THE NAPKIN (CIA File #BAR-CTR-UND)",
+        "seed": null,
+        "lyrics_id": "aa3e75b2-acdb-5de7-9374-be94a39348ac"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": true,
+      "preference_state": "liked",
+      "favorite_count": 1,
+      "play_count": 2,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/d528c7ef-b0ca-4d68-abc4-3a5d0616c0c6.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/d528c7ef-b0ca-4d68-abc4-3a5d0616c0c6.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/5e12a68c-6b93-5a23-92c1-7014cd4aa7f9.jpg",
+      "video_url": null
+    },
+    {
+      "id": "3defce83-6913-4a16-bcd2-89f1201e7914",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "907771e6-5f47-5483-98fe-45b9c003d6bf",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "180.74666666666667"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "aa3e75b2-acdb-5de7-9374-be94a39348ac",
+          "text": "[INTRO – typewriter sounds, then a bored analyst voice over static]\nTop Secret. Eyes Only.\nLangley, Virginia. 0342 hours.\nSocial media intercept, platform: Instagram.\nAccount: @BodiceVolkov. Followers: fourteen.\nImage: one napkin. Three words.\nAnalyst note: \"Possible nuclear trigger phrase.\"\nAnalyst note two: \"...or a brunch reservation.\"\nFlagging for Director anyway.\n\n[VERSE 1 – tense, ticking-clock spy rhythm]\nSeventeen analysts in a basement in Virginia\nStaring at a JPEG of a napkin like it's the Rosetta Stone\n\"BARCELONA. CENTER. UNDERGROUND.\"\nAgent Briggs says, \"It's a detonation sequence.\"\nAgent Cho says, \"It's a safehouse grid reference.\"\nAgent Kowalski says, \"Maybe it's just... a location?\"\nEveryone stares at Kowalski.\nKowalski is removed from the building.\n\nDirector Haines slaps the table:\n\"Get me SAT-IMAGES. Get me the NSA.\nGet me a FLIGHT TEAM. Get me Barcelona.\nAnd for God's sake, get me someone who speaks Catalan.\"\n\nThey do not have anyone who speaks Catalan.\n\n[CHORUS – martial, pounding, paranoid]\nBARCELONA! CENTER! UNDERGROUND!\nThe Director says it's a threat to the ground\nBARCELONA! CENTER! UNDERGROUND!\nSixteen agencies, NOBODY's found\nIs it a bomb? Is it a vault? Is it a tunnel?\nIs it a brunch spot in the Gothic Quarter?\nSend the drones. Send the SEALs. Send Kowalski back.\nBARCELONA! CENTER! UNDERGROUND!\nCLASSIFY THE NAPKIN.\n\n[VERSE 2 – accelerates, chaotic briefing-room energy]\nTeam EAGLE NEST lands at El Prat, fourteen operatives\nFull tactical gear, night vision, the good earpieces\nThey go to the \"center.\" They go \"underground.\"\nThey end up in a metro station near Liceu\nbuying overpriced bocadillos and pretending to be tourists\n\nAgent Briggs whispers, \"I've made contact.\"\nHe's talking to a man in a flamenco dress.\nThe man is Sergei \"The Bodice\" Volkov.\nSergei says, \"You want the ruffles or the sequins, darling?\"\nBriggs says, \"I want information.\"\nSergei says, \"I have both in size large.\"\n\nMeanwhile, Agent Cho has flagged a pigeon\nas a potential surveillance asset.\nShe files a seventeen-page dossier.\nThe pigeon's name is Paco.\nPaco is eating a churro.\n\n[CHORUS]\nBARCELONA! CENTER! UNDERGROUND!\nThe Director's on the phone, he is losing his MIND\nBARCELONA! CENTER! UNDERGROUND!\nWe've got satellites on a fruit market, what have we FOUND?\nA man inside a melon. A Russian in a dress.\nA grandmother with microfilm scarves, God BLESS.\nAnd Kowalski's been re-re-re-removed from the premises.\nBARCELONA! CENTER! UNDERGROUND!\nRECLASSIFY THE PIGEON.\n\n[BRIDGE – slow, noir jazz, a single saxophone, Agent Briggs narrating]\nDay three.\nWe have deployed four million dollars of surveillance technology.\nWe have intercepted two hundred and twelve pigeons.\nOnly one had microfilm. His name is Manolo.\nWe are holding him in a shoebox. He has lawyers.\nI don't know how a pigeon has lawyers.\nHe has lawyers.\n\nThe \"underground\" is a tunnel where old Gaudí drew balconies.\nThe \"center\" is a melon.\nThe \"sky\" is a seventy-eight-year-old woman in a sedan chair\nknitting a scarf on top of a monument\nand calling me a \"little American worm.\"\n\nI miss Virginia.\nI miss Kowalski.\n\n[VERSE 3 – full chaos, all voices overlapping, circus energy]\nDirector Haines: \"IS THE NAPKIN NUCLEAR?\"\nAgent Briggs: \"It was a croissant napkin, sir.\"\nDirector Haines: \"THEN WHY IS THERE A PIGEON WITH A USB DRIVE?\"\nAgent Cho: \"That's Manolo, sir. He's been Mirandized.\"\nDirector Haines: \"YOU MIRANDIZED A BIRD?\"\nAgent Cho: \"He waived, sir.\"\n\nThe Russians are digging up Camp Nou.\nThe melon man is doing interpretive dance in El Born.\nDoña Consuelo is knitting a scarf that says\n\"YOUR SATELLITES CANNOT SEE MY STITCHES\"\nand holding it up to a satellite on purpose.\n\nAnd Marta Fontcuberta, local police,\nwalks up to Agent Briggs and says:\n\"Americano. This is a napkin. About blueprints.\nAbout a man who drew buildings for cats.\nYou flew four thousand miles for a cat architect.\"\n\nBriggs calls Langley.\nLong pause.\nDirector Haines says: \"...Classify it.\"\n\n[FINAL CHORUS – huge, defiant, absurd anthem]\nBARCELONA! CENTER! UNDERGROUND! SKY!\nThe CIA spent four million and the answer is A GUY\nWHO DREW BALCONIES AND TALKED TO CATS\nAND A GRANDMOTHER WHO KNITS AND A PIGEON IN A HAT\nBARCELONA! CENTER! UNDERGROUND! SKY!\nCLASSIFY THE NAPKIN! CLASSIFY THE PIGEON!\nCLASSIFY THE MELON! CLASSIFY THE WHOLE DAMN CITY!\nKowalski was RIGHT. KOWALSKI WAS ALWAYS RIGHT.\n\nTHE NAPKIN! THE NAPKIN! THE NAPKIN!\n\n[OUTRO – typewriter again, single voice, exhausted]\nFile #BAR-CTR-UND. Final entry.\nThreat level: \"architectural.\"\nThreat level revised: \"grandmotherly.\"\nThreat level revised again: \"avian.\"\nFile status: CLOSED.\nClassification: ULTRA SECRET. NOBODY SPEAKS OF THE NAPKIN.\n\nAddendum: Paco the pigeon has been designated a\nForeign Intelligence Asset, Grade 4.\nHe receives a pension.\n\nAddendum two: Agent Kowalski has been reassigned.\nHe is now in charge of the office coffee machine.\nHe is happy.\n\n~ END FILE ~"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "THE NAPKIN (CIA File #BAR-CTR-UND)",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "907771e6-5f47-5483-98fe-45b9c003d6bf",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-08T07:50:08.865214Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "ad81047d-c7b7-4fdb-b25e-e6840596772a",
+        "sound_prompt": "Spy thriller parody, gypsy-punk cabaret, chaotic flamenco ska punk, noir jazz bridge, martial brass, accordion, typewriter percussion, 130 bpm",
+        "title": "THE NAPKIN (CIA File #BAR-CTR-UND)",
+        "seed": null,
+        "lyrics_id": "aa3e75b2-acdb-5de7-9374-be94a39348ac"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/3defce83-6913-4a16-bcd2-89f1201e7914.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/3defce83-6913-4a16-bcd2-89f1201e7914.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/907771e6-5f47-5483-98fe-45b9c003d6bf.jpg",
+      "video_url": null
+    },
+    {
+      "id": "bba72296-24d5-43c2-b68f-05e30b6495ef",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "ed6a985a-8bb6-4265-8134-ad89f48dde7c",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "181.81333333333333"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "67da5c73-640c-5673-8221-cabe323c4506",
+          "text": "[Intro]\n[Radio static, Morse code beeps, low synth drone]\n[Spoken, flat, robotic] This is Langley. Code word: Parrot. Over.\n\n[Verse 1]\n[Dark synth bass, deadpan vocal]\nZero-six-hundred, an intercepted call\nSpain's biggest bank has no vault at all\nNo wires were cut, no alarms went off\nJust a note saying \"Thanks\" and a very faint cough\nAgent Walker, we've got a situation\nThe only witness is a bird with no education\n\n[Pre-Chorus]\n[Strings tighten, hi-hats accelerate]\nDecrypt the squawk, analyze the tone\nThree little words on a classified phone\n\n[Chorus]\n[Full band, gang vocals like a command room]\nBarcelona! (Copy!) Center! (Copy!) Underground!\nIt's the code that'll bring the whole system down\nBarcelona! (Copy!) Center! (Copy!) Underground!\nTop secret feathers, nobody's safe\nThree words, one parrot, no escape!\n\n[Verse 2]\nSatellite images show a bank in the dust\nA vault that just left without making a fuss\nOur analysts say it's a \"ghost protocol\"\nBut the footage reveals a man in a costume, that's all\nHe's selling paella with a megaphone\nWe've been outplayed by a guy with a cone\n\n[Pre-Chorus]\n[Tempo drops, whispered]\nThe Director wants answers, the Pentagon too\nAnd all we have is a bird that says \"Moo\"?\n\n[Chorus]\n[Louder, more urgent]\nBarcelona! (Copy!) Center! (Copy!) Underground!\nIt's the code that'll bring the whole system down\nBarcelona! (Copy!) Center! (Copy!) Underground!\nTop secret feathers, nobody's safe\nThree words, one parrot, no escape!\n\n[Bridge]\n[Half-time, dramatic, spoken-sung]\nAgent Walker: \"Sir, I've cracked it. The code was a hint.\"\nDirector: \"A hint to what?\"\nAgent Walker: \"To look... above.\"\n[Silence, one heartbeat]\n[Whispered] The money was never in the ground...\n\n[Final Chorus]\n[Key change, explosive, orchestral hits]\nIt was in the sky! (Copy!) The sky! (Copy!)\nRaining down on the city, the biggest cover-up lie!\nBarcelona! Center! Underground! SKY!\nDeclassify the feathers, let the parrot fly!\n\n[Outro]\n[Radio static returns, fading]\n[Spoken, flat] Mission status: unclear.\n[Parrot squawk]\n[Spoken] ...The parrot has been promoted.\n[End]"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Code Word: Parrot",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "ed6a985a-8bb6-4265-8134-ad89f48dde7c",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-08T07:48:41.254339Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "f8789306-42b3-4872-b962-cf5d4d67dee2",
+        "sound_prompt": "Cinematic spy thriller pop, dark synth bass, ticking hi-hats, Morse code beeps, brooding male baritone vocal with deadpan delivery, staccato strings, tense build to explosive chorus, retro Cold War meets modern espionage, 110 bpm",
+        "title": "Code Word: Parrot",
+        "seed": null,
+        "lyrics_id": "67da5c73-640c-5673-8221-cabe323c4506"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 0,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/bba72296-24d5-43c2-b68f-05e30b6495ef.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/bba72296-24d5-43c2-b68f-05e30b6495ef.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/ed6a985a-8bb6-4265-8134-ad89f48dde7c.jpg",
+      "video_url": null
+    },
+    {
+      "id": "6e300d0b-1338-48d6-85d1-065c3c9d2040",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "68391c20-46d8-5b55-8bf8-a01cdc487e5a",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "158.592"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "67da5c73-640c-5673-8221-cabe323c4506",
+          "text": "[Intro]\n[Radio static, Morse code beeps, low synth drone]\n[Spoken, flat, robotic] This is Langley. Code word: Parrot. Over.\n\n[Verse 1]\n[Dark synth bass, deadpan vocal]\nZero-six-hundred, an intercepted call\nSpain's biggest bank has no vault at all\nNo wires were cut, no alarms went off\nJust a note saying \"Thanks\" and a very faint cough\nAgent Walker, we've got a situation\nThe only witness is a bird with no education\n\n[Pre-Chorus]\n[Strings tighten, hi-hats accelerate]\nDecrypt the squawk, analyze the tone\nThree little words on a classified phone\n\n[Chorus]\n[Full band, gang vocals like a command room]\nBarcelona! (Copy!) Center! (Copy!) Underground!\nIt's the code that'll bring the whole system down\nBarcelona! (Copy!) Center! (Copy!) Underground!\nTop secret feathers, nobody's safe\nThree words, one parrot, no escape!\n\n[Verse 2]\nSatellite images show a bank in the dust\nA vault that just left without making a fuss\nOur analysts say it's a \"ghost protocol\"\nBut the footage reveals a man in a costume, that's all\nHe's selling paella with a megaphone\nWe've been outplayed by a guy with a cone\n\n[Pre-Chorus]\n[Tempo drops, whispered]\nThe Director wants answers, the Pentagon too\nAnd all we have is a bird that says \"Moo\"?\n\n[Chorus]\n[Louder, more urgent]\nBarcelona! (Copy!) Center! (Copy!) Underground!\nIt's the code that'll bring the whole system down\nBarcelona! (Copy!) Center! (Copy!) Underground!\nTop secret feathers, nobody's safe\nThree words, one parrot, no escape!\n\n[Bridge]\n[Half-time, dramatic, spoken-sung]\nAgent Walker: \"Sir, I've cracked it. The code was a hint.\"\nDirector: \"A hint to what?\"\nAgent Walker: \"To look... above.\"\n[Silence, one heartbeat]\n[Whispered] The money was never in the ground...\n\n[Final Chorus]\n[Key change, explosive, orchestral hits]\nIt was in the sky! (Copy!) The sky! (Copy!)\nRaining down on the city, the biggest cover-up lie!\nBarcelona! Center! Underground! SKY!\nDeclassify the feathers, let the parrot fly!\n\n[Outro]\n[Radio static returns, fading]\n[Spoken, flat] Mission status: unclear.\n[Parrot squawk]\n[Spoken] ...The parrot has been promoted.\n[End]"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Code Word: Parrot",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "68391c20-46d8-5b55-8bf8-a01cdc487e5a",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-08T07:48:40.723376Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "f8789306-42b3-4872-b962-cf5d4d67dee2",
+        "sound_prompt": "Cinematic spy thriller pop, dark synth bass, ticking hi-hats, Morse code beeps, brooding male baritone vocal with deadpan delivery, staccato strings, tense build to explosive chorus, retro Cold War meets modern espionage, 110 bpm",
+        "title": "Code Word: Parrot",
+        "seed": null,
+        "lyrics_id": "67da5c73-640c-5673-8221-cabe323c4506"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 2,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/6e300d0b-1338-48d6-85d1-065c3c9d2040.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/6e300d0b-1338-48d6-85d1-065c3c9d2040.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/68391c20-46d8-5b55-8bf8-a01cdc487e5a.jpg",
+      "video_url": null
+    },
+    {
+      "id": "d27584c6-52bf-415e-b7f1-10d170bfdfb8",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "e9af9076-ce1e-5a5a-8f0e-1624acdb69df",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "180.02133333333333"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "5887e9b5-e20e-5c4e-b31c-193800d01aa5",
+          "text": "[Intro]\n[Flamenco guitar, handclaps]\n[Spoken, whispered] Barcelona... Center... Underground...\n\n[Verse 1]\nTuesday morning, quarter past eight\nThe bank's got a hole where the vault used to wait\nNo drill, no dynamite, no trace on the floor\nJust a sticky note: \"Thanks for the parking!\" and more\nThe only witness sits in a plastic bag\nA parrot named Gaudí with a lot to brag\n\n[Pre-Chorus]\n[Building, trumpet enters]\nHe knows the password, he's sworn to the tune\nThree little words and a very loud tune\n\n[Chorus]\n[Gang vocals, big singalong]\nBarcelona! (Hey!) Center! (Hey!) Underground!\nSay it with confidence, make a sound\nBarcelona! (Hey!) Center! (Hey!) Underground!\nThe vault rolled off, and it never looked down\nThree dangerous words and a bird in the town!\n\n[Verse 2]\nA man in a parrot suit, selling paella\nGot two hundred euros from a very polite fella\nHe shouted the code through a megaphone sweet\nThe vault said \"Of course!\" and it got on its feet\nIt slid down the tunnel past the flamenco show\n\"¡Olé!\" cried the crowd as the forty tons go\n\n[Pre-Chorus]\n[Tempo drops, tension]\nInspector Quirós on a grandmother's bike\nChasing a safe that's just gone for a hike\n\n[Chorus]\n[Gang vocals, bigger]\nBarcelona! (Hey!) Center! (Hey!) Underground!\nSay it with confidence, make a sound\nBarcelona! (Hey!) Center! (Hey!) Underground!\nThe vault rolled off, and it never looked down\nThree dangerous words and a bird in the town!\n\n[Bridge]\n[Half-time, spoken, dramatic]\nEl Pulpo sat on top, eating pastry for two\n\"Inspector, you're late. And you're looking at the wrong view.\"\n[Whispered] The vault was empty... the vault was a lie...\n[Rising] Look up, look up, look up at the...\n\n[Drop, silence for one beat]\n[Spoken] ...sky.\n\n[Final Chorus]\n[Full band, key change up, euphoric]\nMoney rained down from the Sagrada Família!\nEverybody's laughing, nobody's guilty!\nBarcelona! (Hey!) Center! (Hey!) Underground!\nAnd the fourth most dangerous word is...\n[Parrot squawk] SKY!\n\n[Outro]\n[Flamenco guitar fades, single handclap]\n[Spoken, softly] ...whatever the parrot says next.\n[End]"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Barcelona... Center... Underground...",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "e9af9076-ce1e-5a5a-8f0e-1624acdb69df",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-08T07:45:27.857527Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "6f86ed64-f714-47b4-affc-589e77a11ffb",
+        "sound_prompt": "Spanish-flavored indie pop-rock, flamenco guitar, handclaps, mariachi-style trumpet, 125 bpm, cheeky male lead vocal, call-and-response gang shouts, playful heist-movie energy, catchy singalong chorus",
+        "title": "Barcelona... Center... Underground...",
+        "seed": null,
+        "lyrics_id": "5887e9b5-e20e-5c4e-b31c-193800d01aa5"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 0,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/d27584c6-52bf-415e-b7f1-10d170bfdfb8.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/d27584c6-52bf-415e-b7f1-10d170bfdfb8.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/e9af9076-ce1e-5a5a-8f0e-1624acdb69df.jpg",
+      "video_url": null
+    },
+    {
+      "id": "fdc6013b-8843-4b93-8739-662893d3e69a",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "a9e4b963-0ad9-59b1-a941-4b0da00503b5",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "160.90666666666667"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "5887e9b5-e20e-5c4e-b31c-193800d01aa5",
+          "text": "[Intro]\n[Flamenco guitar, handclaps]\n[Spoken, whispered] Barcelona... Center... Underground...\n\n[Verse 1]\nTuesday morning, quarter past eight\nThe bank's got a hole where the vault used to wait\nNo drill, no dynamite, no trace on the floor\nJust a sticky note: \"Thanks for the parking!\" and more\nThe only witness sits in a plastic bag\nA parrot named Gaudí with a lot to brag\n\n[Pre-Chorus]\n[Building, trumpet enters]\nHe knows the password, he's sworn to the tune\nThree little words and a very loud tune\n\n[Chorus]\n[Gang vocals, big singalong]\nBarcelona! (Hey!) Center! (Hey!) Underground!\nSay it with confidence, make a sound\nBarcelona! (Hey!) Center! (Hey!) Underground!\nThe vault rolled off, and it never looked down\nThree dangerous words and a bird in the town!\n\n[Verse 2]\nA man in a parrot suit, selling paella\nGot two hundred euros from a very polite fella\nHe shouted the code through a megaphone sweet\nThe vault said \"Of course!\" and it got on its feet\nIt slid down the tunnel past the flamenco show\n\"¡Olé!\" cried the crowd as the forty tons go\n\n[Pre-Chorus]\n[Tempo drops, tension]\nInspector Quirós on a grandmother's bike\nChasing a safe that's just gone for a hike\n\n[Chorus]\n[Gang vocals, bigger]\nBarcelona! (Hey!) Center! (Hey!) Underground!\nSay it with confidence, make a sound\nBarcelona! (Hey!) Center! (Hey!) Underground!\nThe vault rolled off, and it never looked down\nThree dangerous words and a bird in the town!\n\n[Bridge]\n[Half-time, spoken, dramatic]\nEl Pulpo sat on top, eating pastry for two\n\"Inspector, you're late. And you're looking at the wrong view.\"\n[Whispered] The vault was empty... the vault was a lie...\n[Rising] Look up, look up, look up at the...\n\n[Drop, silence for one beat]\n[Spoken] ...sky.\n\n[Final Chorus]\n[Full band, key change up, euphoric]\nMoney rained down from the Sagrada Família!\nEverybody's laughing, nobody's guilty!\nBarcelona! (Hey!) Center! (Hey!) Underground!\nAnd the fourth most dangerous word is...\n[Parrot squawk] SKY!\n\n[Outro]\n[Flamenco guitar fades, single handclap]\n[Spoken, softly] ...whatever the parrot says next.\n[End]"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Barcelona... Center... Underground...",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "a9e4b963-0ad9-59b1-a941-4b0da00503b5",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-08T07:45:21.608784Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "6f86ed64-f714-47b4-affc-589e77a11ffb",
+        "sound_prompt": "Spanish-flavored indie pop-rock, flamenco guitar, handclaps, mariachi-style trumpet, 125 bpm, cheeky male lead vocal, call-and-response gang shouts, playful heist-movie energy, catchy singalong chorus",
+        "title": "Barcelona... Center... Underground...",
+        "seed": null,
+        "lyrics_id": "5887e9b5-e20e-5c4e-b31c-193800d01aa5"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/fdc6013b-8843-4b93-8739-662893d3e69a.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/fdc6013b-8843-4b93-8739-662893d3e69a.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/a9e4b963-0ad9-59b1-a941-4b0da00503b5.jpg",
+      "video_url": null
+    },
+    {
+      "id": "06a76387-ef5b-4ae0-9d61-726f223c6650",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "8728d1ab-d1fa-58f5-add1-001af4391025",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "179.552"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "0021265c-1aaf-50e0-8544-cfd2b3f085d6",
+          "text": "[INTRO – spoken, over accordion & castanets]\nLadies and gentlemen...\nIt was seven-forty-two in the morning.\nShe had a cortado. She had a napkin.\nShe went to the bathroom.\nEverything went wrong.\n\n[VERSE 1]\nMarta Fontcuberta, Homicide, forty-three\nWrote three words down at Café Zurich, sipping her coffee\nBARCELONA, CENTER, UNDERGROUND — the code was complete\nShe stood up, walked away\nCame back to an empty seat\n\nAnd a man in a flamenco dress\nWas eating her croissant, licking butter off his thumb\nHe said, \"You look stressed, cariño\"\nShe said, \"WHERE IS MY NAPKIN, YOU RUFFLED FREAK?\"\nHe said, \"I ate it. It had crumbs. I was being polite.\"\n\n[CHORUS]\nBARCELONA! CENTER! UNDERGROUND!\nThree little words and the whole city's DOWN\nBARCELONA! CENTER! UNDERGROUND!\nFourteen followers and the secret's UNBOUND\nOh, somebody's digging up Camp Nou\nSomebody's stuck inside a melon display\nAnd a pigeon's been read its rights today\nBARCELONA! CENTER! UNDERGROUND!\n\n[VERSE 2]\nSergei \"The Bodice\" Volkov, two-ninety pounds of Russian lace\nPosted it to Instagram, caption: \"Method acting, baby\"\nDoña Consuelo saw it from her rocking chair, dropped a stitch\nMade three phone calls, said, \"BURN IT ALL, YOU WORTHLESS—\"\n\nThe Russians brought shovels to a El Clásico match\nThe referee screamed, \"SIR, YOU CANNOT DIG THE PITCH\"\nThe melon man said, \"I am a performance artist\"\nThe security guard said, \"Sir, you are inside a watermelon\"\n\n[CHORUS]\nBARCELONA! CENTER! UNDERGROUND!\nThree little words and the whole city's DOWN\nBARCELONA! CENTER! UNDERGROUND!\nGrandma's in the sky and the blueprints are BOUND\nOh, Marta's on TV with a new napkin\nSaying, \"Bring the Gaudí or I'll be extremely annoying\"\nAnd Jordi's holding a net for a pigeon\nBARCELONA! CENTER! UNDERGROUND!\n\n[BRIDGE]\nAnd Doña Consuelo said:\n\"Underground is for worms...\n...and French people.\"\nSo she went UP.\nSixty meters up.\nThe Columbus Monument.\nThe SKY.\n\nThe fourth word. The word that wasn't on the napkin.\nThe word that Marta invented on live television.\nThe word that put them all in the same room.\n\n[VERSE 3]\nDrassanes station, eleven-oh-seven PM\nMarta's eating a bocadillo in a bulletproof vest\n\"This is MY operation!\" — \"I was here FIRST!\"\n\"I have shovels!\" — \"I am a PERFORMANCE ARTIST!\"\nSergei does a spin, the ruffles catch the fluorescent light\nDoña Consuelo says, \"I will knit in JAIL and I will make it cozy\"\nAnd Jordi throws the net—\n\n—he catches a pigeon.\nIt is NOT Paco.\nIt is MANOLO.\nAnd Manolo has the USB drive.\n\n[FINAL CHORUS]\nBARCELONA! CENTER! UNDERGROUND! SKY!\nFour little words and they're ALL gonna CRY\nBARCELONA! CENTER! UNDERGROUND! SKY!\nThe Russians got community service, refilling the pitch\nThe melon man opened a gallery in El Born\nDoña Consuelo's knitting scarves for the guards\nAnd Paco the pigeon—\nPACO THE PIGEON—\nFlew to the Sagrada and POOPED on a tourist!\n\nBARCELONA! CENTER! UNDERGROUND! SKY!\nTHE NAPKIN! THE NAPKIN! THE NAPKIN!\n\n[OUTRO – spoken]\nManolo got four hundred thousand followers.\nPaco got two hundred.\nSergei got deported, but he committed to the bit.\nAnd Marta?\nMarta got a restraining order from her captain.\nHe said, \"If you ever go on television with a napkin again,\nI will eat it myself.\""
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "THE NAPKIN (Three Words That Burned Barcelona)",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "8728d1ab-d1fa-58f5-add1-001af4391025",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-08T07:41:41.870552Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "e1a87290-5417-49db-bff3-cdf20b619763",
+        "sound_prompt": "Gypsy-punk cabaret meets Spanish flamenco-rock, fast, chaotic, theatrical, ska-punk energy in verses, huge stomping anthemic choruses, dramatic flamenco guitar bridge, flamenco guitar, accordion, castanets, brass section, driving punk bass, floor toms, handclaps, gritty sarcastic female lead vocals, male backing shouts, gang-vocal chorus, spoken-word interludes, comedic, frantic, cinematic, 155 bpm",
+        "title": "THE NAPKIN (Three Words That Burned Barcelona)",
+        "seed": null,
+        "lyrics_id": "0021265c-1aaf-50e0-8544-cfd2b3f085d6"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/06a76387-ef5b-4ae0-9d61-726f223c6650.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/06a76387-ef5b-4ae0-9d61-726f223c6650.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/8728d1ab-d1fa-58f5-add1-001af4391025.jpg",
+      "video_url": null
+    },
+    {
+      "id": "82065a42-443b-43a3-9cca-86fa2a7bbd3a",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "c44eeb06-babe-5220-8812-2c772397ff01",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "178.85866666666666"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "0021265c-1aaf-50e0-8544-cfd2b3f085d6",
+          "text": "[INTRO – spoken, over accordion & castanets]\nLadies and gentlemen...\nIt was seven-forty-two in the morning.\nShe had a cortado. She had a napkin.\nShe went to the bathroom.\nEverything went wrong.\n\n[VERSE 1]\nMarta Fontcuberta, Homicide, forty-three\nWrote three words down at Café Zurich, sipping her coffee\nBARCELONA, CENTER, UNDERGROUND — the code was complete\nShe stood up, walked away\nCame back to an empty seat\n\nAnd a man in a flamenco dress\nWas eating her croissant, licking butter off his thumb\nHe said, \"You look stressed, cariño\"\nShe said, \"WHERE IS MY NAPKIN, YOU RUFFLED FREAK?\"\nHe said, \"I ate it. It had crumbs. I was being polite.\"\n\n[CHORUS]\nBARCELONA! CENTER! UNDERGROUND!\nThree little words and the whole city's DOWN\nBARCELONA! CENTER! UNDERGROUND!\nFourteen followers and the secret's UNBOUND\nOh, somebody's digging up Camp Nou\nSomebody's stuck inside a melon display\nAnd a pigeon's been read its rights today\nBARCELONA! CENTER! UNDERGROUND!\n\n[VERSE 2]\nSergei \"The Bodice\" Volkov, two-ninety pounds of Russian lace\nPosted it to Instagram, caption: \"Method acting, baby\"\nDoña Consuelo saw it from her rocking chair, dropped a stitch\nMade three phone calls, said, \"BURN IT ALL, YOU WORTHLESS—\"\n\nThe Russians brought shovels to a El Clásico match\nThe referee screamed, \"SIR, YOU CANNOT DIG THE PITCH\"\nThe melon man said, \"I am a performance artist\"\nThe security guard said, \"Sir, you are inside a watermelon\"\n\n[CHORUS]\nBARCELONA! CENTER! UNDERGROUND!\nThree little words and the whole city's DOWN\nBARCELONA! CENTER! UNDERGROUND!\nGrandma's in the sky and the blueprints are BOUND\nOh, Marta's on TV with a new napkin\nSaying, \"Bring the Gaudí or I'll be extremely annoying\"\nAnd Jordi's holding a net for a pigeon\nBARCELONA! CENTER! UNDERGROUND!\n\n[BRIDGE]\nAnd Doña Consuelo said:\n\"Underground is for worms...\n...and French people.\"\nSo she went UP.\nSixty meters up.\nThe Columbus Monument.\nThe SKY.\n\nThe fourth word. The word that wasn't on the napkin.\nThe word that Marta invented on live television.\nThe word that put them all in the same room.\n\n[VERSE 3]\nDrassanes station, eleven-oh-seven PM\nMarta's eating a bocadillo in a bulletproof vest\n\"This is MY operation!\" — \"I was here FIRST!\"\n\"I have shovels!\" — \"I am a PERFORMANCE ARTIST!\"\nSergei does a spin, the ruffles catch the fluorescent light\nDoña Consuelo says, \"I will knit in JAIL and I will make it cozy\"\nAnd Jordi throws the net—\n\n—he catches a pigeon.\nIt is NOT Paco.\nIt is MANOLO.\nAnd Manolo has the USB drive.\n\n[FINAL CHORUS]\nBARCELONA! CENTER! UNDERGROUND! SKY!\nFour little words and they're ALL gonna CRY\nBARCELONA! CENTER! UNDERGROUND! SKY!\nThe Russians got community service, refilling the pitch\nThe melon man opened a gallery in El Born\nDoña Consuelo's knitting scarves for the guards\nAnd Paco the pigeon—\nPACO THE PIGEON—\nFlew to the Sagrada and POOPED on a tourist!\n\nBARCELONA! CENTER! UNDERGROUND! SKY!\nTHE NAPKIN! THE NAPKIN! THE NAPKIN!\n\n[OUTRO – spoken]\nManolo got four hundred thousand followers.\nPaco got two hundred.\nSergei got deported, but he committed to the bit.\nAnd Marta?\nMarta got a restraining order from her captain.\nHe said, \"If you ever go on television with a napkin again,\nI will eat it myself.\""
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "THE NAPKIN (Three Words That Burned Barcelona)",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "c44eeb06-babe-5220-8812-2c772397ff01",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-11-08T07:41:41.397560Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "e1a87290-5417-49db-bff3-cdf20b619763",
+        "sound_prompt": "Gypsy-punk cabaret meets Spanish flamenco-rock, fast, chaotic, theatrical, ska-punk energy in verses, huge stomping anthemic choruses, dramatic flamenco guitar bridge, flamenco guitar, accordion, castanets, brass section, driving punk bass, floor toms, handclaps, gritty sarcastic female lead vocals, male backing shouts, gang-vocal chorus, spoken-word interludes, comedic, frantic, cinematic, 155 bpm",
+        "title": "THE NAPKIN (Three Words That Burned Barcelona)",
+        "seed": null,
+        "lyrics_id": "0021265c-1aaf-50e0-8544-cfd2b3f085d6"
+      },
+      "is_remix_eligible": true,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/82065a42-443b-43a3-9cca-86fa2a7bbd3a.m4a",
+      "wav_url": "https://storage.googleapis.com/producer-app-public/clips/82065a42-443b-43a3-9cca-86fa2a7bbd3a.wav",
+      "image_url": "https://storage.googleapis.com/producer-app-public/assets/c44eeb06-babe-5220-8812-2c772397ff01.jpg",
+      "video_url": null
     }
   ],
   "next_offset": 100,
