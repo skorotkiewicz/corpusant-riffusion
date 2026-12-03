@@ -588538,6 +588538,4465 @@
           }
         ]
       }
+    },
+    "1fd344f4-8c04-4283-afb6-aabe9fffb5b6": {
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/1fd344f4-8c04-4283-afb6-aabe9fffb5b6.m4a",
+      "created_at": "2026-12-03T17:07:34.257166+00:00",
+      "status": "completed",
+      "text": "Cold rain on a Tuesday glass, everyone rushing through the crosswalk fast, Paper coffee cup warming up my palms I read the headlines just to stay calm Twenty-six written on the corner store seat Strange kind of gravity beneath my feet My coat is thinning from the autumn chill And every calendar is standing still I'm waiting on a silver hole to break the braid upon me out of twenty six and carrying me away back to the home where my heart used to be Back to the summer of 2043 Seventeen years is a long I keep a pocket watch that doesn't tick right. Counting the airplanes blinking in the night, listening for engines in the upper cloud, A quiet stranger in a lessless crowd, you putting on the skyline, hear it slow and bruised, everyone talking in the old world news I trace the constellations on my bedroom wall, waiting for a signal, waiting for the call I'm waiting on a silver heart to prey the grain pull me out. And carry me way back to the home where the heart used to be back to the summer of 2014 17 years is a long cold scene Maybe the beacon burned out in the rain Maybe the versal forgot my Still bugging by the window pane Oh Watching the sky turn care again. We want a silver haul to break the grade to pull me out of 26 and carry me away back to the harbor where the hard tides used to be back to the summer of 2043 Take me say me to my Twenty-six fang in there if you haze Hold a life for me across the days",
+      "words": [
+        {
+          "word": "Cold",
+          "start": 13.040000000000001,
+          "end": 13.44
+        },
+        {
+          "word": "rain",
+          "start": 13.6,
+          "end": 14.0
+        },
+        {
+          "word": "on",
+          "start": 14.0,
+          "end": 14.24
+        },
+        {
+          "word": "a",
+          "start": 14.24,
+          "end": 14.4
+        },
+        {
+          "word": "Tuesday",
+          "start": 14.4,
+          "end": 14.96
+        },
+        {
+          "word": "glass,",
+          "start": 15.280000000000001,
+          "end": 16.0
+        },
+        {
+          "word": "everyone",
+          "start": 16.0,
+          "end": 16.48
+        },
+        {
+          "word": "rushing",
+          "start": 16.64,
+          "end": 17.04
+        },
+        {
+          "word": "through",
+          "start": 17.2,
+          "end": 17.44
+        },
+        {
+          "word": "the",
+          "start": 17.44,
+          "end": 17.6
+        },
+        {
+          "word": "crosswalk",
+          "start": 17.6,
+          "end": 18.240000000000002
+        },
+        {
+          "word": "fast,",
+          "start": 18.48,
+          "end": 19.12
+        },
+        {
+          "word": "Paper",
+          "start": 19.12,
+          "end": 19.44
+        },
+        {
+          "word": "coffee",
+          "start": 19.6,
+          "end": 19.92
+        },
+        {
+          "word": "cup",
+          "start": 20.080000000000002,
+          "end": 20.32
+        },
+        {
+          "word": "warming",
+          "start": 20.400000000000002,
+          "end": 20.88
+        },
+        {
+          "word": "up",
+          "start": 21.04,
+          "end": 21.12
+        },
+        {
+          "word": "my",
+          "start": 21.28,
+          "end": 21.6
+        },
+        {
+          "word": "palms",
+          "start": 21.6,
+          "end": 22.0
+        },
+        {
+          "word": "I",
+          "start": 22.48,
+          "end": 22.72
+        },
+        {
+          "word": "read",
+          "start": 22.72,
+          "end": 23.04
+        },
+        {
+          "word": "the",
+          "start": 23.04,
+          "end": 23.2
+        },
+        {
+          "word": "headlines",
+          "start": 23.2,
+          "end": 23.76
+        },
+        {
+          "word": "just",
+          "start": 23.92,
+          "end": 24.16
+        },
+        {
+          "word": "to",
+          "start": 24.16,
+          "end": 24.400000000000002
+        },
+        {
+          "word": "stay",
+          "start": 24.400000000000002,
+          "end": 24.64
+        },
+        {
+          "word": "calm",
+          "start": 24.8,
+          "end": 25.12
+        },
+        {
+          "word": "Twenty-six",
+          "start": 25.599999999999998,
+          "end": 26.24
+        },
+        {
+          "word": "written",
+          "start": 26.4,
+          "end": 26.8
+        },
+        {
+          "word": "on",
+          "start": 26.8,
+          "end": 26.96
+        },
+        {
+          "word": "the",
+          "start": 26.96,
+          "end": 27.12
+        },
+        {
+          "word": "corner",
+          "start": 27.12,
+          "end": 27.439999999999998
+        },
+        {
+          "word": "store",
+          "start": 27.6,
+          "end": 27.84
+        },
+        {
+          "word": "seat",
+          "start": 28.08,
+          "end": 28.48
+        },
+        {
+          "word": "Strange",
+          "start": 28.72,
+          "end": 29.04
+        },
+        {
+          "word": "kind",
+          "start": 29.2,
+          "end": 29.28
+        },
+        {
+          "word": "of",
+          "start": 29.439999999999998,
+          "end": 29.52
+        },
+        {
+          "word": "gravity",
+          "start": 29.6,
+          "end": 30.16
+        },
+        {
+          "word": "beneath",
+          "start": 30.32,
+          "end": 30.88
+        },
+        {
+          "word": "my",
+          "start": 30.88,
+          "end": 31.2
+        },
+        {
+          "word": "feet",
+          "start": 31.2,
+          "end": 31.759999999999998
+        },
+        {
+          "word": "My",
+          "start": 32.0,
+          "end": 32.24
+        },
+        {
+          "word": "coat",
+          "start": 32.24,
+          "end": 32.56
+        },
+        {
+          "word": "is",
+          "start": 32.56,
+          "end": 32.64
+        },
+        {
+          "word": "thinning",
+          "start": 32.72,
+          "end": 33.12
+        },
+        {
+          "word": "from",
+          "start": 33.28,
+          "end": 33.519999999999996
+        },
+        {
+          "word": "the",
+          "start": 33.519999999999996,
+          "end": 33.68
+        },
+        {
+          "word": "autumn",
+          "start": 33.68,
+          "end": 33.92
+        },
+        {
+          "word": "chill",
+          "start": 34.24,
+          "end": 34.56
+        },
+        {
+          "word": "And",
+          "start": 34.879999999999995,
+          "end": 35.12
+        },
+        {
+          "word": "every",
+          "start": 35.28,
+          "end": 35.6
+        },
+        {
+          "word": "calendar",
+          "start": 36.0,
+          "end": 36.56
+        },
+        {
+          "word": "is",
+          "start": 36.72,
+          "end": 36.96
+        },
+        {
+          "word": "standing",
+          "start": 36.96,
+          "end": 37.519999999999996
+        },
+        {
+          "word": "still",
+          "start": 37.519999999999996,
+          "end": 37.92
+        },
+        {
+          "word": "I'm",
+          "start": 38.16,
+          "end": 38.4
+        },
+        {
+          "word": "waiting",
+          "start": 38.4,
+          "end": 38.879999999999995
+        },
+        {
+          "word": "on",
+          "start": 38.879999999999995,
+          "end": 39.12
+        },
+        {
+          "word": "a",
+          "start": 39.12,
+          "end": 39.36
+        },
+        {
+          "word": "silver",
+          "start": 39.36,
+          "end": 39.84
+        },
+        {
+          "word": "hole",
+          "start": 40.0,
+          "end": 40.32
+        },
+        {
+          "word": "to",
+          "start": 40.480000000000004,
+          "end": 40.64
+        },
+        {
+          "word": "break",
+          "start": 40.8,
+          "end": 41.2
+        },
+        {
+          "word": "the",
+          "start": 41.2,
+          "end": 41.44
+        },
+        {
+          "word": "braid",
+          "start": 41.44,
+          "end": 41.76
+        },
+        {
+          "word": "upon",
+          "start": 41.84,
+          "end": 42.08
+        },
+        {
+          "word": "me",
+          "start": 42.239999999999995,
+          "end": 42.4
+        },
+        {
+          "word": "out",
+          "start": 42.4,
+          "end": 42.480000000000004
+        },
+        {
+          "word": "of",
+          "start": 42.64,
+          "end": 42.72
+        },
+        {
+          "word": "twenty",
+          "start": 42.8,
+          "end": 43.04
+        },
+        {
+          "word": "six",
+          "start": 43.2,
+          "end": 43.6
+        },
+        {
+          "word": "and",
+          "start": 43.760000000000005,
+          "end": 43.84
+        },
+        {
+          "word": "carrying",
+          "start": 44.0,
+          "end": 44.480000000000004
+        },
+        {
+          "word": "me",
+          "start": 44.480000000000004,
+          "end": 44.64
+        },
+        {
+          "word": "away",
+          "start": 44.64,
+          "end": 44.879999999999995
+        },
+        {
+          "word": "back",
+          "start": 45.04,
+          "end": 45.120000000000005
+        },
+        {
+          "word": "to",
+          "start": 45.2,
+          "end": 45.36
+        },
+        {
+          "word": "the",
+          "start": 45.36,
+          "end": 45.519999999999996
+        },
+        {
+          "word": "home",
+          "start": 45.519999999999996,
+          "end": 45.760000000000005
+        },
+        {
+          "word": "where",
+          "start": 45.92,
+          "end": 46.08
+        },
+        {
+          "word": "my",
+          "start": 46.32,
+          "end": 46.480000000000004
+        },
+        {
+          "word": "heart",
+          "start": 46.480000000000004,
+          "end": 46.72
+        },
+        {
+          "word": "used",
+          "start": 47.36,
+          "end": 47.519999999999996
+        },
+        {
+          "word": "to",
+          "start": 47.6,
+          "end": 47.760000000000005
+        },
+        {
+          "word": "be",
+          "start": 47.760000000000005,
+          "end": 48.0
+        },
+        {
+          "word": "Back",
+          "start": 48.239999999999995,
+          "end": 48.480000000000004
+        },
+        {
+          "word": "to",
+          "start": 48.480000000000004,
+          "end": 48.64
+        },
+        {
+          "word": "the",
+          "start": 48.64,
+          "end": 48.879999999999995
+        },
+        {
+          "word": "summer",
+          "start": 48.879999999999995,
+          "end": 49.36
+        },
+        {
+          "word": "of",
+          "start": 49.36,
+          "end": 49.519999999999996
+        },
+        {
+          "word": "2043",
+          "start": 49.519999999999996,
+          "end": 50.8
+        },
+        {
+          "word": "Seventeen",
+          "start": 52.08,
+          "end": 52.64
+        },
+        {
+          "word": "years",
+          "start": 52.8,
+          "end": 53.2
+        },
+        {
+          "word": "is",
+          "start": 53.2,
+          "end": 53.44
+        },
+        {
+          "word": "a",
+          "start": 53.44,
+          "end": 53.6
+        },
+        {
+          "word": "long",
+          "start": 53.6,
+          "end": 53.760000000000005
+        },
+        {
+          "word": "I",
+          "start": 57.56,
+          "end": 57.72
+        },
+        {
+          "word": "keep",
+          "start": 57.88,
+          "end": 58.2
+        },
+        {
+          "word": "a",
+          "start": 58.2,
+          "end": 58.36
+        },
+        {
+          "word": "pocket",
+          "start": 58.36,
+          "end": 58.6
+        },
+        {
+          "word": "watch",
+          "start": 58.760000000000005,
+          "end": 59.08
+        },
+        {
+          "word": "that",
+          "start": 59.08,
+          "end": 59.24
+        },
+        {
+          "word": "doesn't",
+          "start": 59.24,
+          "end": 59.64
+        },
+        {
+          "word": "tick",
+          "start": 59.64,
+          "end": 60.04
+        },
+        {
+          "word": "right.",
+          "start": 60.04,
+          "end": 60.6
+        },
+        {
+          "word": "Counting",
+          "start": 60.8,
+          "end": 61.2
+        },
+        {
+          "word": "the",
+          "start": 61.28,
+          "end": 61.44
+        },
+        {
+          "word": "airplanes",
+          "start": 61.44,
+          "end": 62.160000000000004
+        },
+        {
+          "word": "blinking",
+          "start": 62.32,
+          "end": 62.8
+        },
+        {
+          "word": "in",
+          "start": 62.88,
+          "end": 63.04
+        },
+        {
+          "word": "the",
+          "start": 63.04,
+          "end": 63.28
+        },
+        {
+          "word": "night,",
+          "start": 63.28,
+          "end": 63.92
+        },
+        {
+          "word": "listening",
+          "start": 63.92,
+          "end": 64.4
+        },
+        {
+          "word": "for",
+          "start": 64.56,
+          "end": 64.8
+        },
+        {
+          "word": "engines",
+          "start": 64.8,
+          "end": 65.12
+        },
+        {
+          "word": "in",
+          "start": 65.36,
+          "end": 65.52
+        },
+        {
+          "word": "the",
+          "start": 65.52,
+          "end": 65.68
+        },
+        {
+          "word": "upper",
+          "start": 65.68,
+          "end": 66.0
+        },
+        {
+          "word": "cloud,",
+          "start": 66.16,
+          "end": 66.8
+        },
+        {
+          "word": "A",
+          "start": 66.96000000000001,
+          "end": 67.2
+        },
+        {
+          "word": "quiet",
+          "start": 67.2,
+          "end": 67.44
+        },
+        {
+          "word": "stranger",
+          "start": 67.76,
+          "end": 68.4
+        },
+        {
+          "word": "in",
+          "start": 68.4,
+          "end": 68.64
+        },
+        {
+          "word": "a",
+          "start": 68.64,
+          "end": 68.88
+        },
+        {
+          "word": "lessless",
+          "start": 68.88,
+          "end": 69.44
+        },
+        {
+          "word": "crowd,",
+          "start": 69.44,
+          "end": 70.16
+        },
+        {
+          "word": "you",
+          "start": 70.16,
+          "end": 70.24
+        },
+        {
+          "word": "putting",
+          "start": 70.4,
+          "end": 70.64
+        },
+        {
+          "word": "on",
+          "start": 70.88,
+          "end": 71.04
+        },
+        {
+          "word": "the",
+          "start": 71.04,
+          "end": 71.2
+        },
+        {
+          "word": "skyline,",
+          "start": 71.2,
+          "end": 71.84
+        },
+        {
+          "word": "hear",
+          "start": 71.84,
+          "end": 72.08
+        },
+        {
+          "word": "it",
+          "start": 72.16,
+          "end": 72.24
+        },
+        {
+          "word": "slow",
+          "start": 72.32,
+          "end": 72.56
+        },
+        {
+          "word": "and",
+          "start": 72.64,
+          "end": 72.72
+        },
+        {
+          "word": "bruised,",
+          "start": 72.88,
+          "end": 73.68
+        },
+        {
+          "word": "everyone",
+          "start": 73.68,
+          "end": 74.16
+        },
+        {
+          "word": "talking",
+          "start": 74.32,
+          "end": 74.72
+        },
+        {
+          "word": "in",
+          "start": 74.88,
+          "end": 75.04
+        },
+        {
+          "word": "the",
+          "start": 75.04,
+          "end": 75.28
+        },
+        {
+          "word": "old",
+          "start": 75.28,
+          "end": 75.6
+        },
+        {
+          "word": "world",
+          "start": 75.6,
+          "end": 75.76
+        },
+        {
+          "word": "news",
+          "start": 75.92,
+          "end": 76.16
+        },
+        {
+          "word": "I",
+          "start": 76.56,
+          "end": 76.64
+        },
+        {
+          "word": "trace",
+          "start": 76.8,
+          "end": 77.12
+        },
+        {
+          "word": "the",
+          "start": 77.12,
+          "end": 77.2
+        },
+        {
+          "word": "constellations",
+          "start": 77.28,
+          "end": 78.08
+        },
+        {
+          "word": "on",
+          "start": 78.08,
+          "end": 78.24000000000001
+        },
+        {
+          "word": "my",
+          "start": 78.24000000000001,
+          "end": 78.48
+        },
+        {
+          "word": "bedroom",
+          "start": 78.48,
+          "end": 79.2
+        },
+        {
+          "word": "wall,",
+          "start": 79.2,
+          "end": 79.92
+        },
+        {
+          "word": "waiting",
+          "start": 79.92,
+          "end": 80.32
+        },
+        {
+          "word": "for",
+          "start": 80.48,
+          "end": 80.64
+        },
+        {
+          "word": "a",
+          "start": 80.64,
+          "end": 80.88
+        },
+        {
+          "word": "signal,",
+          "start": 80.88,
+          "end": 81.52
+        },
+        {
+          "word": "waiting",
+          "start": 81.52,
+          "end": 81.84
+        },
+        {
+          "word": "for",
+          "start": 82.0,
+          "end": 82.24000000000001
+        },
+        {
+          "word": "the",
+          "start": 82.24000000000001,
+          "end": 82.4
+        },
+        {
+          "word": "call",
+          "start": 82.4,
+          "end": 82.8
+        },
+        {
+          "word": "I'm",
+          "start": 82.96000000000001,
+          "end": 83.12
+        },
+        {
+          "word": "waiting",
+          "start": 83.2,
+          "end": 83.52
+        },
+        {
+          "word": "on",
+          "start": 83.68,
+          "end": 83.84
+        },
+        {
+          "word": "a",
+          "start": 83.84,
+          "end": 84.08
+        },
+        {
+          "word": "silver",
+          "start": 84.08,
+          "end": 84.72
+        },
+        {
+          "word": "heart",
+          "start": 84.72,
+          "end": 85.04
+        },
+        {
+          "word": "to",
+          "start": 85.2,
+          "end": 85.28
+        },
+        {
+          "word": "prey",
+          "start": 85.6,
+          "end": 85.92
+        },
+        {
+          "word": "the",
+          "start": 86.0,
+          "end": 86.08
+        },
+        {
+          "word": "grain",
+          "start": 86.24000000000001,
+          "end": 86.48
+        },
+        {
+          "word": "pull",
+          "start": 86.72,
+          "end": 86.96000000000001
+        },
+        {
+          "word": "me",
+          "start": 87.04,
+          "end": 87.2
+        },
+        {
+          "word": "out.",
+          "start": 87.2,
+          "end": 87.44
+        },
+        {
+          "word": "And",
+          "start": 88.56,
+          "end": 88.72
+        },
+        {
+          "word": "carry",
+          "start": 88.8,
+          "end": 89.12
+        },
+        {
+          "word": "me",
+          "start": 89.28,
+          "end": 89.52
+        },
+        {
+          "word": "way",
+          "start": 89.52,
+          "end": 89.67999999999999
+        },
+        {
+          "word": "back",
+          "start": 89.84,
+          "end": 90.0
+        },
+        {
+          "word": "to",
+          "start": 90.08,
+          "end": 90.24
+        },
+        {
+          "word": "the",
+          "start": 90.24,
+          "end": 90.39999999999999
+        },
+        {
+          "word": "home",
+          "start": 90.39999999999999,
+          "end": 90.56
+        },
+        {
+          "word": "where",
+          "start": 90.8,
+          "end": 90.96
+        },
+        {
+          "word": "the",
+          "start": 91.03999999999999,
+          "end": 91.2
+        },
+        {
+          "word": "heart",
+          "start": 91.2,
+          "end": 91.44
+        },
+        {
+          "word": "used",
+          "start": 92.0,
+          "end": 92.32
+        },
+        {
+          "word": "to",
+          "start": 92.4,
+          "end": 92.56
+        },
+        {
+          "word": "be",
+          "start": 92.56,
+          "end": 92.72
+        },
+        {
+          "word": "back",
+          "start": 93.03999999999999,
+          "end": 93.12
+        },
+        {
+          "word": "to",
+          "start": 93.28,
+          "end": 93.44
+        },
+        {
+          "word": "the",
+          "start": 93.44,
+          "end": 93.67999999999999
+        },
+        {
+          "word": "summer",
+          "start": 93.67999999999999,
+          "end": 94.0
+        },
+        {
+          "word": "of",
+          "start": 94.16,
+          "end": 94.32
+        },
+        {
+          "word": "2014",
+          "start": 94.32,
+          "end": 95.36
+        },
+        {
+          "word": "17",
+          "start": 96.88,
+          "end": 97.44
+        },
+        {
+          "word": "years",
+          "start": 97.67999999999999,
+          "end": 98.0
+        },
+        {
+          "word": "is",
+          "start": 98.0,
+          "end": 98.16
+        },
+        {
+          "word": "a",
+          "start": 98.32,
+          "end": 98.56
+        },
+        {
+          "word": "long",
+          "start": 98.56,
+          "end": 98.72
+        },
+        {
+          "word": "cold",
+          "start": 99.03999999999999,
+          "end": 99.52
+        },
+        {
+          "word": "scene",
+          "start": 99.92,
+          "end": 100.48
+        },
+        {
+          "word": "Maybe",
+          "start": 102.96,
+          "end": 103.36
+        },
+        {
+          "word": "the",
+          "start": 103.52,
+          "end": 103.6
+        },
+        {
+          "word": "beacon",
+          "start": 103.75999999999999,
+          "end": 104.24
+        },
+        {
+          "word": "burned",
+          "start": 104.4,
+          "end": 104.88
+        },
+        {
+          "word": "out",
+          "start": 104.88,
+          "end": 105.12
+        },
+        {
+          "word": "in",
+          "start": 105.12,
+          "end": 105.28
+        },
+        {
+          "word": "the",
+          "start": 105.28,
+          "end": 105.52
+        },
+        {
+          "word": "rain",
+          "start": 105.52,
+          "end": 106.08
+        },
+        {
+          "word": "Maybe",
+          "start": 106.32,
+          "end": 106.64
+        },
+        {
+          "word": "the",
+          "start": 106.8,
+          "end": 106.88
+        },
+        {
+          "word": "versal",
+          "start": 107.03999999999999,
+          "end": 107.52
+        },
+        {
+          "word": "forgot",
+          "start": 107.84,
+          "end": 108.32
+        },
+        {
+          "word": "my",
+          "start": 108.32,
+          "end": 108.48
+        },
+        {
+          "word": "Still",
+          "start": 109.44,
+          "end": 109.75999999999999
+        },
+        {
+          "word": "bugging",
+          "start": 109.92,
+          "end": 110.4
+        },
+        {
+          "word": "by",
+          "start": 110.88,
+          "end": 111.03999999999999
+        },
+        {
+          "word": "the",
+          "start": 111.03999999999999,
+          "end": 111.12
+        },
+        {
+          "word": "window",
+          "start": 111.28,
+          "end": 111.68
+        },
+        {
+          "word": "pane",
+          "start": 111.92,
+          "end": 112.4
+        },
+        {
+          "word": "Oh",
+          "start": 113.12,
+          "end": 113.36
+        },
+        {
+          "word": "Watching",
+          "start": 115.83999999999999,
+          "end": 116.32
+        },
+        {
+          "word": "the",
+          "start": 116.47999999999999,
+          "end": 116.64
+        },
+        {
+          "word": "sky",
+          "start": 116.64,
+          "end": 117.03999999999999
+        },
+        {
+          "word": "turn",
+          "start": 117.03999999999999,
+          "end": 117.36
+        },
+        {
+          "word": "care",
+          "start": 117.6,
+          "end": 117.75999999999999
+        },
+        {
+          "word": "again.",
+          "start": 118.16,
+          "end": 133.68
+        },
+        {
+          "word": "We",
+          "start": 134.32,
+          "end": 134.48
+        },
+        {
+          "word": "want",
+          "start": 134.79999999999998,
+          "end": 134.95999999999998
+        },
+        {
+          "word": "a",
+          "start": 135.04,
+          "end": 135.28
+        },
+        {
+          "word": "silver",
+          "start": 135.28,
+          "end": 135.92
+        },
+        {
+          "word": "haul",
+          "start": 135.92,
+          "end": 136.32
+        },
+        {
+          "word": "to",
+          "start": 136.48,
+          "end": 136.72
+        },
+        {
+          "word": "break",
+          "start": 136.72,
+          "end": 137.12
+        },
+        {
+          "word": "the",
+          "start": 137.12,
+          "end": 137.35999999999999
+        },
+        {
+          "word": "grade",
+          "start": 137.35999999999999,
+          "end": 137.67999999999998
+        },
+        {
+          "word": "to",
+          "start": 137.76,
+          "end": 137.92
+        },
+        {
+          "word": "pull",
+          "start": 138.0,
+          "end": 138.32
+        },
+        {
+          "word": "me",
+          "start": 138.32,
+          "end": 138.48
+        },
+        {
+          "word": "out",
+          "start": 138.48,
+          "end": 138.64
+        },
+        {
+          "word": "of",
+          "start": 138.64,
+          "end": 138.79999999999998
+        },
+        {
+          "word": "26",
+          "start": 138.79999999999998,
+          "end": 139.35999999999999
+        },
+        {
+          "word": "and",
+          "start": 139.67999999999998,
+          "end": 139.92
+        },
+        {
+          "word": "carry",
+          "start": 139.92,
+          "end": 140.23999999999998
+        },
+        {
+          "word": "me",
+          "start": 140.39999999999998,
+          "end": 140.56
+        },
+        {
+          "word": "away",
+          "start": 140.56,
+          "end": 140.79999999999998
+        },
+        {
+          "word": "back",
+          "start": 141.04,
+          "end": 141.12
+        },
+        {
+          "word": "to",
+          "start": 141.28,
+          "end": 141.35999999999999
+        },
+        {
+          "word": "the",
+          "start": 141.35999999999999,
+          "end": 141.51999999999998
+        },
+        {
+          "word": "harbor",
+          "start": 141.51999999999998,
+          "end": 141.76
+        },
+        {
+          "word": "where",
+          "start": 142.07999999999998,
+          "end": 142.16
+        },
+        {
+          "word": "the",
+          "start": 142.23999999999998,
+          "end": 142.39999999999998
+        },
+        {
+          "word": "hard",
+          "start": 142.39999999999998,
+          "end": 142.64
+        },
+        {
+          "word": "tides",
+          "start": 142.79999999999998,
+          "end": 143.12
+        },
+        {
+          "word": "used",
+          "start": 143.28,
+          "end": 143.51999999999998
+        },
+        {
+          "word": "to",
+          "start": 143.6,
+          "end": 143.76
+        },
+        {
+          "word": "be",
+          "start": 143.76,
+          "end": 144.0
+        },
+        {
+          "word": "back",
+          "start": 144.23999999999998,
+          "end": 144.32
+        },
+        {
+          "word": "to",
+          "start": 144.48,
+          "end": 144.64
+        },
+        {
+          "word": "the",
+          "start": 144.64,
+          "end": 144.88
+        },
+        {
+          "word": "summer",
+          "start": 144.88,
+          "end": 145.35999999999999
+        },
+        {
+          "word": "of",
+          "start": 145.35999999999999,
+          "end": 145.6
+        },
+        {
+          "word": "2043",
+          "start": 145.6,
+          "end": 146.95999999999998
+        },
+        {
+          "word": "Take",
+          "start": 148.0,
+          "end": 148.48
+        },
+        {
+          "word": "me",
+          "start": 148.48,
+          "end": 148.64
+        },
+        {
+          "word": "say",
+          "start": 149.76,
+          "end": 150.0
+        },
+        {
+          "word": "me",
+          "start": 150.23999999999998,
+          "end": 150.39999999999998
+        },
+        {
+          "word": "to",
+          "start": 155.51999999999998,
+          "end": 155.68
+        },
+        {
+          "word": "my",
+          "start": 161.68,
+          "end": 161.84
+        },
+        {
+          "word": "Twenty-six",
+          "start": 166.92,
+          "end": 167.72
+        },
+        {
+          "word": "fang",
+          "start": 167.95999999999998,
+          "end": 168.2
+        },
+        {
+          "word": "in",
+          "start": 168.44,
+          "end": 168.6
+        },
+        {
+          "word": "there",
+          "start": 168.6,
+          "end": 168.67999999999998
+        },
+        {
+          "word": "if",
+          "start": 168.92,
+          "end": 169.0
+        },
+        {
+          "word": "you",
+          "start": 169.16,
+          "end": 169.32
+        },
+        {
+          "word": "haze",
+          "start": 169.48,
+          "end": 169.88
+        },
+        {
+          "word": "Hold",
+          "start": 170.6,
+          "end": 171.0
+        },
+        {
+          "word": "a",
+          "start": 171.0,
+          "end": 171.16
+        },
+        {
+          "word": "life",
+          "start": 171.16,
+          "end": 171.48
+        },
+        {
+          "word": "for",
+          "start": 171.48,
+          "end": 171.72
+        },
+        {
+          "word": "me",
+          "start": 171.72,
+          "end": 171.95999999999998
+        },
+        {
+          "word": "across",
+          "start": 171.95999999999998,
+          "end": 172.35999999999999
+        },
+        {
+          "word": "the",
+          "start": 172.51999999999998,
+          "end": 172.83999999999997
+        },
+        {
+          "word": "days",
+          "start": 172.83999999999997,
+          "end": 173.39999999999998
+        }
+      ],
+      "response": {
+        "text": "Cold rain on a Tuesday glass, everyone rushing through the crosswalk fast, Paper coffee cup warming up my palms I read the headlines just to stay calm Twenty-six written on the corner store seat Strange kind of gravity beneath my feet My coat is thinning from the autumn chill And every calendar is standing still I'm waiting on a silver hole to break the braid upon me out of twenty six and carrying me away back to the home where my heart used to be Back to the summer of 2043 Seventeen years is a long I keep a pocket watch that doesn't tick right. Counting the airplanes blinking in the night, listening for engines in the upper cloud, A quiet stranger in a lessless crowd, you putting on the skyline, hear it slow and bruised, everyone talking in the old world news I trace the constellations on my bedroom wall, waiting for a signal, waiting for the call I'm waiting on a silver heart to prey the grain pull me out. And carry me way back to the home where the heart used to be back to the summer of 2014 17 years is a long cold scene Maybe the beacon burned out in the rain Maybe the versal forgot my Still bugging by the window pane Oh Watching the sky turn care again. We want a silver haul to break the grade to pull me out of 26 and carry me away back to the harbor where the hard tides used to be back to the summer of 2043 Take me say me to my Twenty-six fang in there if you haze Hold a life for me across the days",
+        "language": null,
+        "task": "transcribe",
+        "duration_seconds": 176.04266666666666,
+        "source_duration_seconds": 176.04266666666666,
+        "clip_start_seconds": 0.0,
+        "clip_end_seconds": 176.04266666666666,
+        "segments": [
+          {
+            "text": "Cold rain on a Tuesday glass, everyone rushing through the crosswalk fast, Paper coffee cup warming up my palms I read the headlines just to stay calm",
+            "start": 13.040000000000001,
+            "end": 25.12,
+            "words": [
+              {
+                "word": "Cold",
+                "start": 13.040000000000001,
+                "end": 13.44
+              },
+              {
+                "word": "rain",
+                "start": 13.6,
+                "end": 14.0
+              },
+              {
+                "word": "on",
+                "start": 14.0,
+                "end": 14.24
+              },
+              {
+                "word": "a",
+                "start": 14.24,
+                "end": 14.4
+              },
+              {
+                "word": "Tuesday",
+                "start": 14.4,
+                "end": 14.96
+              },
+              {
+                "word": "glass,",
+                "start": 15.280000000000001,
+                "end": 16.0
+              },
+              {
+                "word": "everyone",
+                "start": 16.0,
+                "end": 16.48
+              },
+              {
+                "word": "rushing",
+                "start": 16.64,
+                "end": 17.04
+              },
+              {
+                "word": "through",
+                "start": 17.2,
+                "end": 17.44
+              },
+              {
+                "word": "the",
+                "start": 17.44,
+                "end": 17.6
+              },
+              {
+                "word": "crosswalk",
+                "start": 17.6,
+                "end": 18.240000000000002
+              },
+              {
+                "word": "fast,",
+                "start": 18.48,
+                "end": 19.12
+              },
+              {
+                "word": "Paper",
+                "start": 19.12,
+                "end": 19.44
+              },
+              {
+                "word": "coffee",
+                "start": 19.6,
+                "end": 19.92
+              },
+              {
+                "word": "cup",
+                "start": 20.080000000000002,
+                "end": 20.32
+              },
+              {
+                "word": "warming",
+                "start": 20.400000000000002,
+                "end": 20.88
+              },
+              {
+                "word": "up",
+                "start": 21.04,
+                "end": 21.12
+              },
+              {
+                "word": "my",
+                "start": 21.28,
+                "end": 21.6
+              },
+              {
+                "word": "palms",
+                "start": 21.6,
+                "end": 22.0
+              },
+              {
+                "word": "I",
+                "start": 22.48,
+                "end": 22.72
+              },
+              {
+                "word": "read",
+                "start": 22.72,
+                "end": 23.04
+              },
+              {
+                "word": "the",
+                "start": 23.04,
+                "end": 23.2
+              },
+              {
+                "word": "headlines",
+                "start": 23.2,
+                "end": 23.76
+              },
+              {
+                "word": "just",
+                "start": 23.92,
+                "end": 24.16
+              },
+              {
+                "word": "to",
+                "start": 24.16,
+                "end": 24.400000000000002
+              },
+              {
+                "word": "stay",
+                "start": 24.400000000000002,
+                "end": 24.64
+              },
+              {
+                "word": "calm",
+                "start": 24.8,
+                "end": 25.12
+              }
+            ]
+          },
+          {
+            "text": "Twenty-six written on the corner store seat Strange kind of gravity beneath my feet My coat is thinning from the autumn chill And every calendar is standing still I'm waiting on a silver hole to break the braid upon me out of twenty six and carrying me away back to the home where my heart used to be Back to the summer of 2043 Seventeen years is a long",
+            "start": 25.599999999999998,
+            "end": 53.760000000000005,
+            "words": [
+              {
+                "word": "Twenty-six",
+                "start": 25.599999999999998,
+                "end": 26.24
+              },
+              {
+                "word": "written",
+                "start": 26.4,
+                "end": 26.8
+              },
+              {
+                "word": "on",
+                "start": 26.8,
+                "end": 26.96
+              },
+              {
+                "word": "the",
+                "start": 26.96,
+                "end": 27.12
+              },
+              {
+                "word": "corner",
+                "start": 27.12,
+                "end": 27.439999999999998
+              },
+              {
+                "word": "store",
+                "start": 27.6,
+                "end": 27.84
+              },
+              {
+                "word": "seat",
+                "start": 28.08,
+                "end": 28.48
+              },
+              {
+                "word": "Strange",
+                "start": 28.72,
+                "end": 29.04
+              },
+              {
+                "word": "kind",
+                "start": 29.2,
+                "end": 29.28
+              },
+              {
+                "word": "of",
+                "start": 29.439999999999998,
+                "end": 29.52
+              },
+              {
+                "word": "gravity",
+                "start": 29.6,
+                "end": 30.16
+              },
+              {
+                "word": "beneath",
+                "start": 30.32,
+                "end": 30.88
+              },
+              {
+                "word": "my",
+                "start": 30.88,
+                "end": 31.2
+              },
+              {
+                "word": "feet",
+                "start": 31.2,
+                "end": 31.759999999999998
+              },
+              {
+                "word": "My",
+                "start": 32.0,
+                "end": 32.24
+              },
+              {
+                "word": "coat",
+                "start": 32.24,
+                "end": 32.56
+              },
+              {
+                "word": "is",
+                "start": 32.56,
+                "end": 32.64
+              },
+              {
+                "word": "thinning",
+                "start": 32.72,
+                "end": 33.12
+              },
+              {
+                "word": "from",
+                "start": 33.28,
+                "end": 33.519999999999996
+              },
+              {
+                "word": "the",
+                "start": 33.519999999999996,
+                "end": 33.68
+              },
+              {
+                "word": "autumn",
+                "start": 33.68,
+                "end": 33.92
+              },
+              {
+                "word": "chill",
+                "start": 34.24,
+                "end": 34.56
+              },
+              {
+                "word": "And",
+                "start": 34.879999999999995,
+                "end": 35.12
+              },
+              {
+                "word": "every",
+                "start": 35.28,
+                "end": 35.6
+              },
+              {
+                "word": "calendar",
+                "start": 36.0,
+                "end": 36.56
+              },
+              {
+                "word": "is",
+                "start": 36.72,
+                "end": 36.96
+              },
+              {
+                "word": "standing",
+                "start": 36.96,
+                "end": 37.519999999999996
+              },
+              {
+                "word": "still",
+                "start": 37.519999999999996,
+                "end": 37.92
+              },
+              {
+                "word": "I'm",
+                "start": 38.16,
+                "end": 38.4
+              },
+              {
+                "word": "waiting",
+                "start": 38.4,
+                "end": 38.879999999999995
+              },
+              {
+                "word": "on",
+                "start": 38.879999999999995,
+                "end": 39.12
+              },
+              {
+                "word": "a",
+                "start": 39.12,
+                "end": 39.36
+              },
+              {
+                "word": "silver",
+                "start": 39.36,
+                "end": 39.84
+              },
+              {
+                "word": "hole",
+                "start": 40.0,
+                "end": 40.32
+              },
+              {
+                "word": "to",
+                "start": 40.480000000000004,
+                "end": 40.64
+              },
+              {
+                "word": "break",
+                "start": 40.8,
+                "end": 41.2
+              },
+              {
+                "word": "the",
+                "start": 41.2,
+                "end": 41.44
+              },
+              {
+                "word": "braid",
+                "start": 41.44,
+                "end": 41.76
+              },
+              {
+                "word": "upon",
+                "start": 41.84,
+                "end": 42.08
+              },
+              {
+                "word": "me",
+                "start": 42.239999999999995,
+                "end": 42.4
+              },
+              {
+                "word": "out",
+                "start": 42.4,
+                "end": 42.480000000000004
+              },
+              {
+                "word": "of",
+                "start": 42.64,
+                "end": 42.72
+              },
+              {
+                "word": "twenty",
+                "start": 42.8,
+                "end": 43.04
+              },
+              {
+                "word": "six",
+                "start": 43.2,
+                "end": 43.6
+              },
+              {
+                "word": "and",
+                "start": 43.760000000000005,
+                "end": 43.84
+              },
+              {
+                "word": "carrying",
+                "start": 44.0,
+                "end": 44.480000000000004
+              },
+              {
+                "word": "me",
+                "start": 44.480000000000004,
+                "end": 44.64
+              },
+              {
+                "word": "away",
+                "start": 44.64,
+                "end": 44.879999999999995
+              },
+              {
+                "word": "back",
+                "start": 45.04,
+                "end": 45.120000000000005
+              },
+              {
+                "word": "to",
+                "start": 45.2,
+                "end": 45.36
+              },
+              {
+                "word": "the",
+                "start": 45.36,
+                "end": 45.519999999999996
+              },
+              {
+                "word": "home",
+                "start": 45.519999999999996,
+                "end": 45.760000000000005
+              },
+              {
+                "word": "where",
+                "start": 45.92,
+                "end": 46.08
+              },
+              {
+                "word": "my",
+                "start": 46.32,
+                "end": 46.480000000000004
+              },
+              {
+                "word": "heart",
+                "start": 46.480000000000004,
+                "end": 46.72
+              },
+              {
+                "word": "used",
+                "start": 47.36,
+                "end": 47.519999999999996
+              },
+              {
+                "word": "to",
+                "start": 47.6,
+                "end": 47.760000000000005
+              },
+              {
+                "word": "be",
+                "start": 47.760000000000005,
+                "end": 48.0
+              },
+              {
+                "word": "Back",
+                "start": 48.239999999999995,
+                "end": 48.480000000000004
+              },
+              {
+                "word": "to",
+                "start": 48.480000000000004,
+                "end": 48.64
+              },
+              {
+                "word": "the",
+                "start": 48.64,
+                "end": 48.879999999999995
+              },
+              {
+                "word": "summer",
+                "start": 48.879999999999995,
+                "end": 49.36
+              },
+              {
+                "word": "of",
+                "start": 49.36,
+                "end": 49.519999999999996
+              },
+              {
+                "word": "2043",
+                "start": 49.519999999999996,
+                "end": 50.8
+              },
+              {
+                "word": "Seventeen",
+                "start": 52.08,
+                "end": 52.64
+              },
+              {
+                "word": "years",
+                "start": 52.8,
+                "end": 53.2
+              },
+              {
+                "word": "is",
+                "start": 53.2,
+                "end": 53.44
+              },
+              {
+                "word": "a",
+                "start": 53.44,
+                "end": 53.6
+              },
+              {
+                "word": "long",
+                "start": 53.6,
+                "end": 53.760000000000005
+              }
+            ]
+          },
+          {
+            "text": "I keep a pocket watch that doesn't tick right.",
+            "start": 57.56,
+            "end": 60.6,
+            "words": [
+              {
+                "word": "I",
+                "start": 57.56,
+                "end": 57.72
+              },
+              {
+                "word": "keep",
+                "start": 57.88,
+                "end": 58.2
+              },
+              {
+                "word": "a",
+                "start": 58.2,
+                "end": 58.36
+              },
+              {
+                "word": "pocket",
+                "start": 58.36,
+                "end": 58.6
+              },
+              {
+                "word": "watch",
+                "start": 58.760000000000005,
+                "end": 59.08
+              },
+              {
+                "word": "that",
+                "start": 59.08,
+                "end": 59.24
+              },
+              {
+                "word": "doesn't",
+                "start": 59.24,
+                "end": 59.64
+              },
+              {
+                "word": "tick",
+                "start": 59.64,
+                "end": 60.04
+              },
+              {
+                "word": "right.",
+                "start": 60.04,
+                "end": 60.6
+              }
+            ]
+          },
+          {
+            "text": "Counting the airplanes blinking in the night, listening for engines in the upper cloud, A quiet stranger in a lessless crowd, you putting on the skyline, hear it slow and bruised, everyone talking in the old world news I trace the constellations on my bedroom wall, waiting for a signal, waiting for the call I'm waiting on a silver heart to prey the grain pull me out.",
+            "start": 60.8,
+            "end": 87.44,
+            "words": [
+              {
+                "word": "Counting",
+                "start": 60.8,
+                "end": 61.2
+              },
+              {
+                "word": "the",
+                "start": 61.28,
+                "end": 61.44
+              },
+              {
+                "word": "airplanes",
+                "start": 61.44,
+                "end": 62.160000000000004
+              },
+              {
+                "word": "blinking",
+                "start": 62.32,
+                "end": 62.8
+              },
+              {
+                "word": "in",
+                "start": 62.88,
+                "end": 63.04
+              },
+              {
+                "word": "the",
+                "start": 63.04,
+                "end": 63.28
+              },
+              {
+                "word": "night,",
+                "start": 63.28,
+                "end": 63.92
+              },
+              {
+                "word": "listening",
+                "start": 63.92,
+                "end": 64.4
+              },
+              {
+                "word": "for",
+                "start": 64.56,
+                "end": 64.8
+              },
+              {
+                "word": "engines",
+                "start": 64.8,
+                "end": 65.12
+              },
+              {
+                "word": "in",
+                "start": 65.36,
+                "end": 65.52
+              },
+              {
+                "word": "the",
+                "start": 65.52,
+                "end": 65.68
+              },
+              {
+                "word": "upper",
+                "start": 65.68,
+                "end": 66.0
+              },
+              {
+                "word": "cloud,",
+                "start": 66.16,
+                "end": 66.8
+              },
+              {
+                "word": "A",
+                "start": 66.96000000000001,
+                "end": 67.2
+              },
+              {
+                "word": "quiet",
+                "start": 67.2,
+                "end": 67.44
+              },
+              {
+                "word": "stranger",
+                "start": 67.76,
+                "end": 68.4
+              },
+              {
+                "word": "in",
+                "start": 68.4,
+                "end": 68.64
+              },
+              {
+                "word": "a",
+                "start": 68.64,
+                "end": 68.88
+              },
+              {
+                "word": "lessless",
+                "start": 68.88,
+                "end": 69.44
+              },
+              {
+                "word": "crowd,",
+                "start": 69.44,
+                "end": 70.16
+              },
+              {
+                "word": "you",
+                "start": 70.16,
+                "end": 70.24
+              },
+              {
+                "word": "putting",
+                "start": 70.4,
+                "end": 70.64
+              },
+              {
+                "word": "on",
+                "start": 70.88,
+                "end": 71.04
+              },
+              {
+                "word": "the",
+                "start": 71.04,
+                "end": 71.2
+              },
+              {
+                "word": "skyline,",
+                "start": 71.2,
+                "end": 71.84
+              },
+              {
+                "word": "hear",
+                "start": 71.84,
+                "end": 72.08
+              },
+              {
+                "word": "it",
+                "start": 72.16,
+                "end": 72.24
+              },
+              {
+                "word": "slow",
+                "start": 72.32,
+                "end": 72.56
+              },
+              {
+                "word": "and",
+                "start": 72.64,
+                "end": 72.72
+              },
+              {
+                "word": "bruised,",
+                "start": 72.88,
+                "end": 73.68
+              },
+              {
+                "word": "everyone",
+                "start": 73.68,
+                "end": 74.16
+              },
+              {
+                "word": "talking",
+                "start": 74.32,
+                "end": 74.72
+              },
+              {
+                "word": "in",
+                "start": 74.88,
+                "end": 75.04
+              },
+              {
+                "word": "the",
+                "start": 75.04,
+                "end": 75.28
+              },
+              {
+                "word": "old",
+                "start": 75.28,
+                "end": 75.6
+              },
+              {
+                "word": "world",
+                "start": 75.6,
+                "end": 75.76
+              },
+              {
+                "word": "news",
+                "start": 75.92,
+                "end": 76.16
+              },
+              {
+                "word": "I",
+                "start": 76.56,
+                "end": 76.64
+              },
+              {
+                "word": "trace",
+                "start": 76.8,
+                "end": 77.12
+              },
+              {
+                "word": "the",
+                "start": 77.12,
+                "end": 77.2
+              },
+              {
+                "word": "constellations",
+                "start": 77.28,
+                "end": 78.08
+              },
+              {
+                "word": "on",
+                "start": 78.08,
+                "end": 78.24000000000001
+              },
+              {
+                "word": "my",
+                "start": 78.24000000000001,
+                "end": 78.48
+              },
+              {
+                "word": "bedroom",
+                "start": 78.48,
+                "end": 79.2
+              },
+              {
+                "word": "wall,",
+                "start": 79.2,
+                "end": 79.92
+              },
+              {
+                "word": "waiting",
+                "start": 79.92,
+                "end": 80.32
+              },
+              {
+                "word": "for",
+                "start": 80.48,
+                "end": 80.64
+              },
+              {
+                "word": "a",
+                "start": 80.64,
+                "end": 80.88
+              },
+              {
+                "word": "signal,",
+                "start": 80.88,
+                "end": 81.52
+              },
+              {
+                "word": "waiting",
+                "start": 81.52,
+                "end": 81.84
+              },
+              {
+                "word": "for",
+                "start": 82.0,
+                "end": 82.24000000000001
+              },
+              {
+                "word": "the",
+                "start": 82.24000000000001,
+                "end": 82.4
+              },
+              {
+                "word": "call",
+                "start": 82.4,
+                "end": 82.8
+              },
+              {
+                "word": "I'm",
+                "start": 82.96000000000001,
+                "end": 83.12
+              },
+              {
+                "word": "waiting",
+                "start": 83.2,
+                "end": 83.52
+              },
+              {
+                "word": "on",
+                "start": 83.68,
+                "end": 83.84
+              },
+              {
+                "word": "a",
+                "start": 83.84,
+                "end": 84.08
+              },
+              {
+                "word": "silver",
+                "start": 84.08,
+                "end": 84.72
+              },
+              {
+                "word": "heart",
+                "start": 84.72,
+                "end": 85.04
+              },
+              {
+                "word": "to",
+                "start": 85.2,
+                "end": 85.28
+              },
+              {
+                "word": "prey",
+                "start": 85.6,
+                "end": 85.92
+              },
+              {
+                "word": "the",
+                "start": 86.0,
+                "end": 86.08
+              },
+              {
+                "word": "grain",
+                "start": 86.24000000000001,
+                "end": 86.48
+              },
+              {
+                "word": "pull",
+                "start": 86.72,
+                "end": 86.96000000000001
+              },
+              {
+                "word": "me",
+                "start": 87.04,
+                "end": 87.2
+              },
+              {
+                "word": "out.",
+                "start": 87.2,
+                "end": 87.44
+              }
+            ]
+          },
+          {
+            "text": "And carry me way back to the home where the heart used to be back to the summer of 2014 17 years is a long cold scene Maybe the beacon burned out in the rain Maybe the versal forgot my Still bugging by the window pane Oh",
+            "start": 88.56,
+            "end": 113.36,
+            "words": [
+              {
+                "word": "And",
+                "start": 88.56,
+                "end": 88.72
+              },
+              {
+                "word": "carry",
+                "start": 88.8,
+                "end": 89.12
+              },
+              {
+                "word": "me",
+                "start": 89.28,
+                "end": 89.52
+              },
+              {
+                "word": "way",
+                "start": 89.52,
+                "end": 89.67999999999999
+              },
+              {
+                "word": "back",
+                "start": 89.84,
+                "end": 90.0
+              },
+              {
+                "word": "to",
+                "start": 90.08,
+                "end": 90.24
+              },
+              {
+                "word": "the",
+                "start": 90.24,
+                "end": 90.39999999999999
+              },
+              {
+                "word": "home",
+                "start": 90.39999999999999,
+                "end": 90.56
+              },
+              {
+                "word": "where",
+                "start": 90.8,
+                "end": 90.96
+              },
+              {
+                "word": "the",
+                "start": 91.03999999999999,
+                "end": 91.2
+              },
+              {
+                "word": "heart",
+                "start": 91.2,
+                "end": 91.44
+              },
+              {
+                "word": "used",
+                "start": 92.0,
+                "end": 92.32
+              },
+              {
+                "word": "to",
+                "start": 92.4,
+                "end": 92.56
+              },
+              {
+                "word": "be",
+                "start": 92.56,
+                "end": 92.72
+              },
+              {
+                "word": "back",
+                "start": 93.03999999999999,
+                "end": 93.12
+              },
+              {
+                "word": "to",
+                "start": 93.28,
+                "end": 93.44
+              },
+              {
+                "word": "the",
+                "start": 93.44,
+                "end": 93.67999999999999
+              },
+              {
+                "word": "summer",
+                "start": 93.67999999999999,
+                "end": 94.0
+              },
+              {
+                "word": "of",
+                "start": 94.16,
+                "end": 94.32
+              },
+              {
+                "word": "2014",
+                "start": 94.32,
+                "end": 95.36
+              },
+              {
+                "word": "17",
+                "start": 96.88,
+                "end": 97.44
+              },
+              {
+                "word": "years",
+                "start": 97.67999999999999,
+                "end": 98.0
+              },
+              {
+                "word": "is",
+                "start": 98.0,
+                "end": 98.16
+              },
+              {
+                "word": "a",
+                "start": 98.32,
+                "end": 98.56
+              },
+              {
+                "word": "long",
+                "start": 98.56,
+                "end": 98.72
+              },
+              {
+                "word": "cold",
+                "start": 99.03999999999999,
+                "end": 99.52
+              },
+              {
+                "word": "scene",
+                "start": 99.92,
+                "end": 100.48
+              },
+              {
+                "word": "Maybe",
+                "start": 102.96,
+                "end": 103.36
+              },
+              {
+                "word": "the",
+                "start": 103.52,
+                "end": 103.6
+              },
+              {
+                "word": "beacon",
+                "start": 103.75999999999999,
+                "end": 104.24
+              },
+              {
+                "word": "burned",
+                "start": 104.4,
+                "end": 104.88
+              },
+              {
+                "word": "out",
+                "start": 104.88,
+                "end": 105.12
+              },
+              {
+                "word": "in",
+                "start": 105.12,
+                "end": 105.28
+              },
+              {
+                "word": "the",
+                "start": 105.28,
+                "end": 105.52
+              },
+              {
+                "word": "rain",
+                "start": 105.52,
+                "end": 106.08
+              },
+              {
+                "word": "Maybe",
+                "start": 106.32,
+                "end": 106.64
+              },
+              {
+                "word": "the",
+                "start": 106.8,
+                "end": 106.88
+              },
+              {
+                "word": "versal",
+                "start": 107.03999999999999,
+                "end": 107.52
+              },
+              {
+                "word": "forgot",
+                "start": 107.84,
+                "end": 108.32
+              },
+              {
+                "word": "my",
+                "start": 108.32,
+                "end": 108.48
+              },
+              {
+                "word": "Still",
+                "start": 109.44,
+                "end": 109.75999999999999
+              },
+              {
+                "word": "bugging",
+                "start": 109.92,
+                "end": 110.4
+              },
+              {
+                "word": "by",
+                "start": 110.88,
+                "end": 111.03999999999999
+              },
+              {
+                "word": "the",
+                "start": 111.03999999999999,
+                "end": 111.12
+              },
+              {
+                "word": "window",
+                "start": 111.28,
+                "end": 111.68
+              },
+              {
+                "word": "pane",
+                "start": 111.92,
+                "end": 112.4
+              },
+              {
+                "word": "Oh",
+                "start": 113.12,
+                "end": 113.36
+              }
+            ]
+          },
+          {
+            "text": "Watching the sky turn care again.",
+            "start": 115.83999999999999,
+            "end": 133.68,
+            "words": [
+              {
+                "word": "Watching",
+                "start": 115.83999999999999,
+                "end": 116.32
+              },
+              {
+                "word": "the",
+                "start": 116.47999999999999,
+                "end": 116.64
+              },
+              {
+                "word": "sky",
+                "start": 116.64,
+                "end": 117.03999999999999
+              },
+              {
+                "word": "turn",
+                "start": 117.03999999999999,
+                "end": 117.36
+              },
+              {
+                "word": "care",
+                "start": 117.6,
+                "end": 117.75999999999999
+              },
+              {
+                "word": "again.",
+                "start": 118.16,
+                "end": 133.68
+              }
+            ]
+          },
+          {
+            "text": "We want a silver haul to break the grade to pull me out of 26 and carry me away back to the harbor where the hard tides used to be back to the summer of 2043 Take me say me to my",
+            "start": 134.32,
+            "end": 161.84,
+            "words": [
+              {
+                "word": "We",
+                "start": 134.32,
+                "end": 134.48
+              },
+              {
+                "word": "want",
+                "start": 134.79999999999998,
+                "end": 134.95999999999998
+              },
+              {
+                "word": "a",
+                "start": 135.04,
+                "end": 135.28
+              },
+              {
+                "word": "silver",
+                "start": 135.28,
+                "end": 135.92
+              },
+              {
+                "word": "haul",
+                "start": 135.92,
+                "end": 136.32
+              },
+              {
+                "word": "to",
+                "start": 136.48,
+                "end": 136.72
+              },
+              {
+                "word": "break",
+                "start": 136.72,
+                "end": 137.12
+              },
+              {
+                "word": "the",
+                "start": 137.12,
+                "end": 137.35999999999999
+              },
+              {
+                "word": "grade",
+                "start": 137.35999999999999,
+                "end": 137.67999999999998
+              },
+              {
+                "word": "to",
+                "start": 137.76,
+                "end": 137.92
+              },
+              {
+                "word": "pull",
+                "start": 138.0,
+                "end": 138.32
+              },
+              {
+                "word": "me",
+                "start": 138.32,
+                "end": 138.48
+              },
+              {
+                "word": "out",
+                "start": 138.48,
+                "end": 138.64
+              },
+              {
+                "word": "of",
+                "start": 138.64,
+                "end": 138.79999999999998
+              },
+              {
+                "word": "26",
+                "start": 138.79999999999998,
+                "end": 139.35999999999999
+              },
+              {
+                "word": "and",
+                "start": 139.67999999999998,
+                "end": 139.92
+              },
+              {
+                "word": "carry",
+                "start": 139.92,
+                "end": 140.23999999999998
+              },
+              {
+                "word": "me",
+                "start": 140.39999999999998,
+                "end": 140.56
+              },
+              {
+                "word": "away",
+                "start": 140.56,
+                "end": 140.79999999999998
+              },
+              {
+                "word": "back",
+                "start": 141.04,
+                "end": 141.12
+              },
+              {
+                "word": "to",
+                "start": 141.28,
+                "end": 141.35999999999999
+              },
+              {
+                "word": "the",
+                "start": 141.35999999999999,
+                "end": 141.51999999999998
+              },
+              {
+                "word": "harbor",
+                "start": 141.51999999999998,
+                "end": 141.76
+              },
+              {
+                "word": "where",
+                "start": 142.07999999999998,
+                "end": 142.16
+              },
+              {
+                "word": "the",
+                "start": 142.23999999999998,
+                "end": 142.39999999999998
+              },
+              {
+                "word": "hard",
+                "start": 142.39999999999998,
+                "end": 142.64
+              },
+              {
+                "word": "tides",
+                "start": 142.79999999999998,
+                "end": 143.12
+              },
+              {
+                "word": "used",
+                "start": 143.28,
+                "end": 143.51999999999998
+              },
+              {
+                "word": "to",
+                "start": 143.6,
+                "end": 143.76
+              },
+              {
+                "word": "be",
+                "start": 143.76,
+                "end": 144.0
+              },
+              {
+                "word": "back",
+                "start": 144.23999999999998,
+                "end": 144.32
+              },
+              {
+                "word": "to",
+                "start": 144.48,
+                "end": 144.64
+              },
+              {
+                "word": "the",
+                "start": 144.64,
+                "end": 144.88
+              },
+              {
+                "word": "summer",
+                "start": 144.88,
+                "end": 145.35999999999999
+              },
+              {
+                "word": "of",
+                "start": 145.35999999999999,
+                "end": 145.6
+              },
+              {
+                "word": "2043",
+                "start": 145.6,
+                "end": 146.95999999999998
+              },
+              {
+                "word": "Take",
+                "start": 148.0,
+                "end": 148.48
+              },
+              {
+                "word": "me",
+                "start": 148.48,
+                "end": 148.64
+              },
+              {
+                "word": "say",
+                "start": 149.76,
+                "end": 150.0
+              },
+              {
+                "word": "me",
+                "start": 150.23999999999998,
+                "end": 150.39999999999998
+              },
+              {
+                "word": "to",
+                "start": 155.51999999999998,
+                "end": 155.68
+              },
+              {
+                "word": "my",
+                "start": 161.68,
+                "end": 161.84
+              }
+            ]
+          },
+          {
+            "text": "Twenty-six fang in there if you haze Hold a life for me across the days",
+            "start": 166.92,
+            "end": 173.39999999999998,
+            "words": [
+              {
+                "word": "Twenty-six",
+                "start": 166.92,
+                "end": 167.72
+              },
+              {
+                "word": "fang",
+                "start": 167.95999999999998,
+                "end": 168.2
+              },
+              {
+                "word": "in",
+                "start": 168.44,
+                "end": 168.6
+              },
+              {
+                "word": "there",
+                "start": 168.6,
+                "end": 168.67999999999998
+              },
+              {
+                "word": "if",
+                "start": 168.92,
+                "end": 169.0
+              },
+              {
+                "word": "you",
+                "start": 169.16,
+                "end": 169.32
+              },
+              {
+                "word": "haze",
+                "start": 169.48,
+                "end": 169.88
+              },
+              {
+                "word": "Hold",
+                "start": 170.6,
+                "end": 171.0
+              },
+              {
+                "word": "a",
+                "start": 171.0,
+                "end": 171.16
+              },
+              {
+                "word": "life",
+                "start": 171.16,
+                "end": 171.48
+              },
+              {
+                "word": "for",
+                "start": 171.48,
+                "end": 171.72
+              },
+              {
+                "word": "me",
+                "start": 171.72,
+                "end": 171.95999999999998
+              },
+              {
+                "word": "across",
+                "start": 171.95999999999998,
+                "end": 172.35999999999999
+              },
+              {
+                "word": "the",
+                "start": 172.51999999999998,
+                "end": 172.83999999999997
+              },
+              {
+                "word": "days",
+                "start": 172.83999999999997,
+                "end": 173.39999999999998
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ade09e82-f497-4fe9-8fb4-902e1294caaa": {
+      "audio_url": "https://storage.googleapis.com/producer-app-public/clips/ade09e82-f497-4fe9-8fb4-902e1294caaa.m4a",
+      "created_at": "2026-12-03T17:07:56.146876+00:00",
+      "status": "completed",
+      "text": "Step right up, adjust your crown, watch the wild ones falling lying downtown, put your jacket off of jurisdicid wreck, Swore you'd never run with the pack Thumb on the glass at two in the night algorithm feeding your righteous fight You think you're sleeping hands on Funny how scripted your inspection Tech color a shiny new glass Welcome to the majority machine Where the rabble bars and the lines are clean Buying the lie on your own degree Nap on two spin on board pushing through the same revolving door Beating the motority machine high yeah Got a hot take straight from daily feed Wearing conformity like a rabble cree Leads and gentlemen, take a bow Ten thousand mavarics clapping now Smile for the metric, feel to the trendo original right to the Welcome to the Step high in, take your seat, synchronize your heartbeat, long live the majority machine.",
+      "words": [
+        {
+          "word": "Step",
+          "start": 7.36,
+          "end": 7.84
+        },
+        {
+          "word": "right",
+          "start": 8.08,
+          "end": 8.32
+        },
+        {
+          "word": "up,",
+          "start": 8.56,
+          "end": 9.200000000000001
+        },
+        {
+          "word": "adjust",
+          "start": 9.200000000000001,
+          "end": 9.92
+        },
+        {
+          "word": "your",
+          "start": 9.92,
+          "end": 10.08
+        },
+        {
+          "word": "crown,",
+          "start": 10.24,
+          "end": 11.120000000000001
+        },
+        {
+          "word": "watch",
+          "start": 11.120000000000001,
+          "end": 11.6
+        },
+        {
+          "word": "the",
+          "start": 11.6,
+          "end": 11.68
+        },
+        {
+          "word": "wild",
+          "start": 11.84,
+          "end": 12.24
+        },
+        {
+          "word": "ones",
+          "start": 12.24,
+          "end": 12.48
+        },
+        {
+          "word": "falling",
+          "start": 12.64,
+          "end": 13.120000000000001
+        },
+        {
+          "word": "lying",
+          "start": 13.280000000000001,
+          "end": 13.52
+        },
+        {
+          "word": "downtown,",
+          "start": 13.76,
+          "end": 15.040000000000001
+        },
+        {
+          "word": "put",
+          "start": 15.040000000000001,
+          "end": 15.280000000000001
+        },
+        {
+          "word": "your",
+          "start": 15.52,
+          "end": 15.68
+        },
+        {
+          "word": "jacket",
+          "start": 15.84,
+          "end": 16.240000000000002
+        },
+        {
+          "word": "off",
+          "start": 16.4,
+          "end": 16.56
+        },
+        {
+          "word": "of",
+          "start": 16.72,
+          "end": 16.96
+        },
+        {
+          "word": "jurisdicid",
+          "start": 16.96,
+          "end": 17.76
+        },
+        {
+          "word": "wreck,",
+          "start": 17.76,
+          "end": 18.64
+        },
+        {
+          "word": "Swore",
+          "start": 18.64,
+          "end": 19.12
+        },
+        {
+          "word": "you'd",
+          "start": 19.28,
+          "end": 19.76
+        },
+        {
+          "word": "never",
+          "start": 19.76,
+          "end": 20.32
+        },
+        {
+          "word": "run",
+          "start": 20.32,
+          "end": 20.64
+        },
+        {
+          "word": "with",
+          "start": 20.64,
+          "end": 20.88
+        },
+        {
+          "word": "the",
+          "start": 21.04,
+          "end": 21.36
+        },
+        {
+          "word": "pack",
+          "start": 21.36,
+          "end": 21.76
+        },
+        {
+          "word": "Thumb",
+          "start": 22.56,
+          "end": 22.88
+        },
+        {
+          "word": "on",
+          "start": 23.04,
+          "end": 23.279999999999998
+        },
+        {
+          "word": "the",
+          "start": 23.279999999999998,
+          "end": 23.52
+        },
+        {
+          "word": "glass",
+          "start": 23.52,
+          "end": 24.0
+        },
+        {
+          "word": "at",
+          "start": 24.0,
+          "end": 24.32
+        },
+        {
+          "word": "two",
+          "start": 24.32,
+          "end": 24.56
+        },
+        {
+          "word": "in",
+          "start": 24.88,
+          "end": 25.119999999999997
+        },
+        {
+          "word": "the",
+          "start": 25.119999999999997,
+          "end": 25.36
+        },
+        {
+          "word": "night",
+          "start": 25.36,
+          "end": 25.919999999999998
+        },
+        {
+          "word": "algorithm",
+          "start": 26.32,
+          "end": 27.04
+        },
+        {
+          "word": "feeding",
+          "start": 27.279999999999998,
+          "end": 27.759999999999998
+        },
+        {
+          "word": "your",
+          "start": 27.919999999999998,
+          "end": 28.08
+        },
+        {
+          "word": "righteous",
+          "start": 28.24,
+          "end": 28.799999999999997
+        },
+        {
+          "word": "fight",
+          "start": 29.04,
+          "end": 29.439999999999998
+        },
+        {
+          "word": "You",
+          "start": 30.0,
+          "end": 30.159999999999997
+        },
+        {
+          "word": "think",
+          "start": 30.4,
+          "end": 30.64
+        },
+        {
+          "word": "you're",
+          "start": 30.64,
+          "end": 31.04
+        },
+        {
+          "word": "sleeping",
+          "start": 31.04,
+          "end": 31.519999999999996
+        },
+        {
+          "word": "hands",
+          "start": 31.919999999999998,
+          "end": 32.32
+        },
+        {
+          "word": "on",
+          "start": 32.32,
+          "end": 32.48
+        },
+        {
+          "word": "Funny",
+          "start": 33.68,
+          "end": 34.239999999999995
+        },
+        {
+          "word": "how",
+          "start": 34.32,
+          "end": 34.48
+        },
+        {
+          "word": "scripted",
+          "start": 34.64,
+          "end": 35.2
+        },
+        {
+          "word": "your",
+          "start": 35.36,
+          "end": 35.519999999999996
+        },
+        {
+          "word": "inspection",
+          "start": 35.76,
+          "end": 36.8
+        },
+        {
+          "word": "Tech",
+          "start": 37.519999999999996,
+          "end": 37.76
+        },
+        {
+          "word": "color",
+          "start": 37.92,
+          "end": 38.239999999999995
+        },
+        {
+          "word": "a",
+          "start": 39.2,
+          "end": 39.28
+        },
+        {
+          "word": "shiny",
+          "start": 39.44,
+          "end": 39.84
+        },
+        {
+          "word": "new",
+          "start": 40.0,
+          "end": 40.239999999999995
+        },
+        {
+          "word": "glass",
+          "start": 40.4,
+          "end": 40.72
+        },
+        {
+          "word": "Welcome",
+          "start": 44.959999999999994,
+          "end": 45.36
+        },
+        {
+          "word": "to",
+          "start": 45.519999999999996,
+          "end": 45.599999999999994
+        },
+        {
+          "word": "the",
+          "start": 45.76,
+          "end": 45.92
+        },
+        {
+          "word": "majority",
+          "start": 45.92,
+          "end": 46.72
+        },
+        {
+          "word": "machine",
+          "start": 46.72,
+          "end": 47.519999999999996
+        },
+        {
+          "word": "Where",
+          "start": 47.76,
+          "end": 48.0
+        },
+        {
+          "word": "the",
+          "start": 48.16,
+          "end": 48.32
+        },
+        {
+          "word": "rabble",
+          "start": 48.32,
+          "end": 48.72
+        },
+        {
+          "word": "bars",
+          "start": 48.879999999999995,
+          "end": 49.12
+        },
+        {
+          "word": "and",
+          "start": 49.36,
+          "end": 49.599999999999994
+        },
+        {
+          "word": "the",
+          "start": 49.599999999999994,
+          "end": 49.76
+        },
+        {
+          "word": "lines",
+          "start": 49.76,
+          "end": 50.08
+        },
+        {
+          "word": "are",
+          "start": 50.239999999999995,
+          "end": 50.32
+        },
+        {
+          "word": "clean",
+          "start": 50.56,
+          "end": 51.04
+        },
+        {
+          "word": "Buying",
+          "start": 55.32,
+          "end": 55.879999999999995
+        },
+        {
+          "word": "the",
+          "start": 56.04,
+          "end": 56.28
+        },
+        {
+          "word": "lie",
+          "start": 56.28,
+          "end": 56.519999999999996
+        },
+        {
+          "word": "on",
+          "start": 56.839999999999996,
+          "end": 57.0
+        },
+        {
+          "word": "your",
+          "start": 57.08,
+          "end": 57.239999999999995
+        },
+        {
+          "word": "own",
+          "start": 57.4,
+          "end": 57.64
+        },
+        {
+          "word": "degree",
+          "start": 57.8,
+          "end": 58.36
+        },
+        {
+          "word": "Nap",
+          "start": 59.0,
+          "end": 59.239999999999995
+        },
+        {
+          "word": "on",
+          "start": 59.32,
+          "end": 59.4
+        },
+        {
+          "word": "two",
+          "start": 59.64,
+          "end": 59.72
+        },
+        {
+          "word": "spin",
+          "start": 59.96,
+          "end": 60.2
+        },
+        {
+          "word": "on",
+          "start": 60.36,
+          "end": 60.519999999999996
+        },
+        {
+          "word": "board",
+          "start": 60.519999999999996,
+          "end": 60.839999999999996
+        },
+        {
+          "word": "pushing",
+          "start": 61.0,
+          "end": 61.32
+        },
+        {
+          "word": "through",
+          "start": 61.4,
+          "end": 61.64
+        },
+        {
+          "word": "the",
+          "start": 61.8,
+          "end": 61.96
+        },
+        {
+          "word": "same",
+          "start": 61.96,
+          "end": 62.28
+        },
+        {
+          "word": "revolving",
+          "start": 62.28,
+          "end": 63.08
+        },
+        {
+          "word": "door",
+          "start": 63.08,
+          "end": 63.4
+        },
+        {
+          "word": "Beating",
+          "start": 63.72,
+          "end": 64.2
+        },
+        {
+          "word": "the",
+          "start": 64.28,
+          "end": 64.44
+        },
+        {
+          "word": "motority",
+          "start": 64.6,
+          "end": 65.24
+        },
+        {
+          "word": "machine",
+          "start": 65.48,
+          "end": 66.03999999999999
+        },
+        {
+          "word": "high",
+          "start": 66.2,
+          "end": 66.52
+        },
+        {
+          "word": "yeah",
+          "start": 66.68,
+          "end": 67.24
+        },
+        {
+          "word": "Got",
+          "start": 73.64,
+          "end": 73.96
+        },
+        {
+          "word": "a",
+          "start": 73.96,
+          "end": 74.12
+        },
+        {
+          "word": "hot",
+          "start": 74.12,
+          "end": 74.28
+        },
+        {
+          "word": "take",
+          "start": 74.6,
+          "end": 75.0
+        },
+        {
+          "word": "straight",
+          "start": 75.0,
+          "end": 75.56
+        },
+        {
+          "word": "from",
+          "start": 75.56,
+          "end": 75.8
+        },
+        {
+          "word": "daily",
+          "start": 76.03999999999999,
+          "end": 76.6
+        },
+        {
+          "word": "feed",
+          "start": 76.6,
+          "end": 77.08
+        },
+        {
+          "word": "Wearing",
+          "start": 77.24,
+          "end": 77.64
+        },
+        {
+          "word": "conformity",
+          "start": 77.88,
+          "end": 78.75999999999999
+        },
+        {
+          "word": "like",
+          "start": 79.08,
+          "end": 79.32
+        },
+        {
+          "word": "a",
+          "start": 79.4,
+          "end": 79.64
+        },
+        {
+          "word": "rabble",
+          "start": 79.64,
+          "end": 80.03999999999999
+        },
+        {
+          "word": "cree",
+          "start": 80.2,
+          "end": 80.52
+        },
+        {
+          "word": "Leads",
+          "start": 118.4,
+          "end": 118.72
+        },
+        {
+          "word": "and",
+          "start": 118.88,
+          "end": 119.12
+        },
+        {
+          "word": "gentlemen,",
+          "start": 119.12,
+          "end": 120.16
+        },
+        {
+          "word": "take",
+          "start": 120.16,
+          "end": 120.56
+        },
+        {
+          "word": "a",
+          "start": 120.56,
+          "end": 120.8
+        },
+        {
+          "word": "bow",
+          "start": 120.8,
+          "end": 121.28
+        },
+        {
+          "word": "Ten",
+          "start": 121.84,
+          "end": 122.0
+        },
+        {
+          "word": "thousand",
+          "start": 122.24000000000001,
+          "end": 122.56
+        },
+        {
+          "word": "mavarics",
+          "start": 122.88,
+          "end": 123.68
+        },
+        {
+          "word": "clapping",
+          "start": 123.84,
+          "end": 124.48
+        },
+        {
+          "word": "now",
+          "start": 124.72,
+          "end": 124.96000000000001
+        },
+        {
+          "word": "Smile",
+          "start": 125.52000000000001,
+          "end": 125.92
+        },
+        {
+          "word": "for",
+          "start": 126.16,
+          "end": 126.4
+        },
+        {
+          "word": "the",
+          "start": 126.4,
+          "end": 126.64
+        },
+        {
+          "word": "metric,",
+          "start": 126.64,
+          "end": 127.52000000000001
+        },
+        {
+          "word": "feel",
+          "start": 127.52000000000001,
+          "end": 127.84
+        },
+        {
+          "word": "to",
+          "start": 128.0,
+          "end": 128.08
+        },
+        {
+          "word": "the",
+          "start": 128.16,
+          "end": 128.4
+        },
+        {
+          "word": "trendo",
+          "start": 128.4,
+          "end": 129.44
+        },
+        {
+          "word": "original",
+          "start": 129.44,
+          "end": 130.08
+        },
+        {
+          "word": "right",
+          "start": 130.32,
+          "end": 130.48000000000002
+        },
+        {
+          "word": "to",
+          "start": 130.72,
+          "end": 130.88
+        },
+        {
+          "word": "the",
+          "start": 131.04,
+          "end": 131.2
+        },
+        {
+          "word": "Welcome",
+          "start": 132.08,
+          "end": 132.56
+        },
+        {
+          "word": "to",
+          "start": 132.56,
+          "end": 132.72
+        },
+        {
+          "word": "the",
+          "start": 132.72,
+          "end": 132.88
+        },
+        {
+          "word": "Step",
+          "start": 151.84,
+          "end": 152.24
+        },
+        {
+          "word": "high",
+          "start": 152.48000000000002,
+          "end": 152.72
+        },
+        {
+          "word": "in,",
+          "start": 152.96,
+          "end": 153.76000000000002
+        },
+        {
+          "word": "take",
+          "start": 153.76000000000002,
+          "end": 154.24
+        },
+        {
+          "word": "your",
+          "start": 154.24,
+          "end": 154.4
+        },
+        {
+          "word": "seat,",
+          "start": 154.72,
+          "end": 155.52
+        },
+        {
+          "word": "synchronize",
+          "start": 155.52,
+          "end": 156.4
+        },
+        {
+          "word": "your",
+          "start": 156.4,
+          "end": 156.64000000000001
+        },
+        {
+          "word": "heartbeat,",
+          "start": 156.64000000000001,
+          "end": 157.60000000000002
+        },
+        {
+          "word": "long",
+          "start": 157.60000000000002,
+          "end": 157.76000000000002
+        },
+        {
+          "word": "live",
+          "start": 157.92000000000002,
+          "end": 158.24
+        },
+        {
+          "word": "the",
+          "start": 158.24,
+          "end": 158.48000000000002
+        },
+        {
+          "word": "majority",
+          "start": 158.48000000000002,
+          "end": 159.28
+        },
+        {
+          "word": "machine.",
+          "start": 159.28,
+          "end": 162.64000000000001
+        }
+      ],
+      "response": {
+        "text": "Step right up, adjust your crown, watch the wild ones falling lying downtown, put your jacket off of jurisdicid wreck, Swore you'd never run with the pack Thumb on the glass at two in the night algorithm feeding your righteous fight You think you're sleeping hands on Funny how scripted your inspection Tech color a shiny new glass Welcome to the majority machine Where the rabble bars and the lines are clean Buying the lie on your own degree Nap on two spin on board pushing through the same revolving door Beating the motority machine high yeah Got a hot take straight from daily feed Wearing conformity like a rabble cree Leads and gentlemen, take a bow Ten thousand mavarics clapping now Smile for the metric, feel to the trendo original right to the Welcome to the Step high in, take your seat, synchronize your heartbeat, long live the majority machine.",
+        "language": null,
+        "task": "transcribe",
+        "duration_seconds": 162.72,
+        "source_duration_seconds": 162.72,
+        "clip_start_seconds": 0.0,
+        "clip_end_seconds": 162.72,
+        "segments": [
+          {
+            "text": "Step right up, adjust your crown, watch the wild ones falling lying downtown, put your jacket off of jurisdicid wreck, Swore you'd never run with the pack",
+            "start": 7.36,
+            "end": 21.76,
+            "words": [
+              {
+                "word": "Step",
+                "start": 7.36,
+                "end": 7.84
+              },
+              {
+                "word": "right",
+                "start": 8.08,
+                "end": 8.32
+              },
+              {
+                "word": "up,",
+                "start": 8.56,
+                "end": 9.200000000000001
+              },
+              {
+                "word": "adjust",
+                "start": 9.200000000000001,
+                "end": 9.92
+              },
+              {
+                "word": "your",
+                "start": 9.92,
+                "end": 10.08
+              },
+              {
+                "word": "crown,",
+                "start": 10.24,
+                "end": 11.120000000000001
+              },
+              {
+                "word": "watch",
+                "start": 11.120000000000001,
+                "end": 11.6
+              },
+              {
+                "word": "the",
+                "start": 11.6,
+                "end": 11.68
+              },
+              {
+                "word": "wild",
+                "start": 11.84,
+                "end": 12.24
+              },
+              {
+                "word": "ones",
+                "start": 12.24,
+                "end": 12.48
+              },
+              {
+                "word": "falling",
+                "start": 12.64,
+                "end": 13.120000000000001
+              },
+              {
+                "word": "lying",
+                "start": 13.280000000000001,
+                "end": 13.52
+              },
+              {
+                "word": "downtown,",
+                "start": 13.76,
+                "end": 15.040000000000001
+              },
+              {
+                "word": "put",
+                "start": 15.040000000000001,
+                "end": 15.280000000000001
+              },
+              {
+                "word": "your",
+                "start": 15.52,
+                "end": 15.68
+              },
+              {
+                "word": "jacket",
+                "start": 15.84,
+                "end": 16.240000000000002
+              },
+              {
+                "word": "off",
+                "start": 16.4,
+                "end": 16.56
+              },
+              {
+                "word": "of",
+                "start": 16.72,
+                "end": 16.96
+              },
+              {
+                "word": "jurisdicid",
+                "start": 16.96,
+                "end": 17.76
+              },
+              {
+                "word": "wreck,",
+                "start": 17.76,
+                "end": 18.64
+              },
+              {
+                "word": "Swore",
+                "start": 18.64,
+                "end": 19.12
+              },
+              {
+                "word": "you'd",
+                "start": 19.28,
+                "end": 19.76
+              },
+              {
+                "word": "never",
+                "start": 19.76,
+                "end": 20.32
+              },
+              {
+                "word": "run",
+                "start": 20.32,
+                "end": 20.64
+              },
+              {
+                "word": "with",
+                "start": 20.64,
+                "end": 20.88
+              },
+              {
+                "word": "the",
+                "start": 21.04,
+                "end": 21.36
+              },
+              {
+                "word": "pack",
+                "start": 21.36,
+                "end": 21.76
+              }
+            ]
+          },
+          {
+            "text": "Thumb on the glass at two in the night algorithm feeding your righteous fight You think you're sleeping hands on Funny how scripted your inspection Tech color a shiny new glass Welcome to the majority machine Where the rabble bars and the lines are clean",
+            "start": 22.56,
+            "end": 51.04,
+            "words": [
+              {
+                "word": "Thumb",
+                "start": 22.56,
+                "end": 22.88
+              },
+              {
+                "word": "on",
+                "start": 23.04,
+                "end": 23.279999999999998
+              },
+              {
+                "word": "the",
+                "start": 23.279999999999998,
+                "end": 23.52
+              },
+              {
+                "word": "glass",
+                "start": 23.52,
+                "end": 24.0
+              },
+              {
+                "word": "at",
+                "start": 24.0,
+                "end": 24.32
+              },
+              {
+                "word": "two",
+                "start": 24.32,
+                "end": 24.56
+              },
+              {
+                "word": "in",
+                "start": 24.88,
+                "end": 25.119999999999997
+              },
+              {
+                "word": "the",
+                "start": 25.119999999999997,
+                "end": 25.36
+              },
+              {
+                "word": "night",
+                "start": 25.36,
+                "end": 25.919999999999998
+              },
+              {
+                "word": "algorithm",
+                "start": 26.32,
+                "end": 27.04
+              },
+              {
+                "word": "feeding",
+                "start": 27.279999999999998,
+                "end": 27.759999999999998
+              },
+              {
+                "word": "your",
+                "start": 27.919999999999998,
+                "end": 28.08
+              },
+              {
+                "word": "righteous",
+                "start": 28.24,
+                "end": 28.799999999999997
+              },
+              {
+                "word": "fight",
+                "start": 29.04,
+                "end": 29.439999999999998
+              },
+              {
+                "word": "You",
+                "start": 30.0,
+                "end": 30.159999999999997
+              },
+              {
+                "word": "think",
+                "start": 30.4,
+                "end": 30.64
+              },
+              {
+                "word": "you're",
+                "start": 30.64,
+                "end": 31.04
+              },
+              {
+                "word": "sleeping",
+                "start": 31.04,
+                "end": 31.519999999999996
+              },
+              {
+                "word": "hands",
+                "start": 31.919999999999998,
+                "end": 32.32
+              },
+              {
+                "word": "on",
+                "start": 32.32,
+                "end": 32.48
+              },
+              {
+                "word": "Funny",
+                "start": 33.68,
+                "end": 34.239999999999995
+              },
+              {
+                "word": "how",
+                "start": 34.32,
+                "end": 34.48
+              },
+              {
+                "word": "scripted",
+                "start": 34.64,
+                "end": 35.2
+              },
+              {
+                "word": "your",
+                "start": 35.36,
+                "end": 35.519999999999996
+              },
+              {
+                "word": "inspection",
+                "start": 35.76,
+                "end": 36.8
+              },
+              {
+                "word": "Tech",
+                "start": 37.519999999999996,
+                "end": 37.76
+              },
+              {
+                "word": "color",
+                "start": 37.92,
+                "end": 38.239999999999995
+              },
+              {
+                "word": "a",
+                "start": 39.2,
+                "end": 39.28
+              },
+              {
+                "word": "shiny",
+                "start": 39.44,
+                "end": 39.84
+              },
+              {
+                "word": "new",
+                "start": 40.0,
+                "end": 40.239999999999995
+              },
+              {
+                "word": "glass",
+                "start": 40.4,
+                "end": 40.72
+              },
+              {
+                "word": "Welcome",
+                "start": 44.959999999999994,
+                "end": 45.36
+              },
+              {
+                "word": "to",
+                "start": 45.519999999999996,
+                "end": 45.599999999999994
+              },
+              {
+                "word": "the",
+                "start": 45.76,
+                "end": 45.92
+              },
+              {
+                "word": "majority",
+                "start": 45.92,
+                "end": 46.72
+              },
+              {
+                "word": "machine",
+                "start": 46.72,
+                "end": 47.519999999999996
+              },
+              {
+                "word": "Where",
+                "start": 47.76,
+                "end": 48.0
+              },
+              {
+                "word": "the",
+                "start": 48.16,
+                "end": 48.32
+              },
+              {
+                "word": "rabble",
+                "start": 48.32,
+                "end": 48.72
+              },
+              {
+                "word": "bars",
+                "start": 48.879999999999995,
+                "end": 49.12
+              },
+              {
+                "word": "and",
+                "start": 49.36,
+                "end": 49.599999999999994
+              },
+              {
+                "word": "the",
+                "start": 49.599999999999994,
+                "end": 49.76
+              },
+              {
+                "word": "lines",
+                "start": 49.76,
+                "end": 50.08
+              },
+              {
+                "word": "are",
+                "start": 50.239999999999995,
+                "end": 50.32
+              },
+              {
+                "word": "clean",
+                "start": 50.56,
+                "end": 51.04
+              }
+            ]
+          },
+          {
+            "text": "Buying the lie on your own degree Nap on two spin on board pushing through the same revolving door Beating the motority machine high yeah Got a hot take straight from daily feed Wearing conformity like a rabble cree",
+            "start": 55.32,
+            "end": 80.52,
+            "words": [
+              {
+                "word": "Buying",
+                "start": 55.32,
+                "end": 55.879999999999995
+              },
+              {
+                "word": "the",
+                "start": 56.04,
+                "end": 56.28
+              },
+              {
+                "word": "lie",
+                "start": 56.28,
+                "end": 56.519999999999996
+              },
+              {
+                "word": "on",
+                "start": 56.839999999999996,
+                "end": 57.0
+              },
+              {
+                "word": "your",
+                "start": 57.08,
+                "end": 57.239999999999995
+              },
+              {
+                "word": "own",
+                "start": 57.4,
+                "end": 57.64
+              },
+              {
+                "word": "degree",
+                "start": 57.8,
+                "end": 58.36
+              },
+              {
+                "word": "Nap",
+                "start": 59.0,
+                "end": 59.239999999999995
+              },
+              {
+                "word": "on",
+                "start": 59.32,
+                "end": 59.4
+              },
+              {
+                "word": "two",
+                "start": 59.64,
+                "end": 59.72
+              },
+              {
+                "word": "spin",
+                "start": 59.96,
+                "end": 60.2
+              },
+              {
+                "word": "on",
+                "start": 60.36,
+                "end": 60.519999999999996
+              },
+              {
+                "word": "board",
+                "start": 60.519999999999996,
+                "end": 60.839999999999996
+              },
+              {
+                "word": "pushing",
+                "start": 61.0,
+                "end": 61.32
+              },
+              {
+                "word": "through",
+                "start": 61.4,
+                "end": 61.64
+              },
+              {
+                "word": "the",
+                "start": 61.8,
+                "end": 61.96
+              },
+              {
+                "word": "same",
+                "start": 61.96,
+                "end": 62.28
+              },
+              {
+                "word": "revolving",
+                "start": 62.28,
+                "end": 63.08
+              },
+              {
+                "word": "door",
+                "start": 63.08,
+                "end": 63.4
+              },
+              {
+                "word": "Beating",
+                "start": 63.72,
+                "end": 64.2
+              },
+              {
+                "word": "the",
+                "start": 64.28,
+                "end": 64.44
+              },
+              {
+                "word": "motority",
+                "start": 64.6,
+                "end": 65.24
+              },
+              {
+                "word": "machine",
+                "start": 65.48,
+                "end": 66.03999999999999
+              },
+              {
+                "word": "high",
+                "start": 66.2,
+                "end": 66.52
+              },
+              {
+                "word": "yeah",
+                "start": 66.68,
+                "end": 67.24
+              },
+              {
+                "word": "Got",
+                "start": 73.64,
+                "end": 73.96
+              },
+              {
+                "word": "a",
+                "start": 73.96,
+                "end": 74.12
+              },
+              {
+                "word": "hot",
+                "start": 74.12,
+                "end": 74.28
+              },
+              {
+                "word": "take",
+                "start": 74.6,
+                "end": 75.0
+              },
+              {
+                "word": "straight",
+                "start": 75.0,
+                "end": 75.56
+              },
+              {
+                "word": "from",
+                "start": 75.56,
+                "end": 75.8
+              },
+              {
+                "word": "daily",
+                "start": 76.03999999999999,
+                "end": 76.6
+              },
+              {
+                "word": "feed",
+                "start": 76.6,
+                "end": 77.08
+              },
+              {
+                "word": "Wearing",
+                "start": 77.24,
+                "end": 77.64
+              },
+              {
+                "word": "conformity",
+                "start": 77.88,
+                "end": 78.75999999999999
+              },
+              {
+                "word": "like",
+                "start": 79.08,
+                "end": 79.32
+              },
+              {
+                "word": "a",
+                "start": 79.4,
+                "end": 79.64
+              },
+              {
+                "word": "rabble",
+                "start": 79.64,
+                "end": 80.03999999999999
+              },
+              {
+                "word": "cree",
+                "start": 80.2,
+                "end": 80.52
+              }
+            ]
+          },
+          {
+            "text": "Leads and gentlemen, take a bow Ten thousand mavarics clapping now Smile for the metric, feel to the trendo original right to the Welcome to the",
+            "start": 118.4,
+            "end": 132.88,
+            "words": [
+              {
+                "word": "Leads",
+                "start": 118.4,
+                "end": 118.72
+              },
+              {
+                "word": "and",
+                "start": 118.88,
+                "end": 119.12
+              },
+              {
+                "word": "gentlemen,",
+                "start": 119.12,
+                "end": 120.16
+              },
+              {
+                "word": "take",
+                "start": 120.16,
+                "end": 120.56
+              },
+              {
+                "word": "a",
+                "start": 120.56,
+                "end": 120.8
+              },
+              {
+                "word": "bow",
+                "start": 120.8,
+                "end": 121.28
+              },
+              {
+                "word": "Ten",
+                "start": 121.84,
+                "end": 122.0
+              },
+              {
+                "word": "thousand",
+                "start": 122.24000000000001,
+                "end": 122.56
+              },
+              {
+                "word": "mavarics",
+                "start": 122.88,
+                "end": 123.68
+              },
+              {
+                "word": "clapping",
+                "start": 123.84,
+                "end": 124.48
+              },
+              {
+                "word": "now",
+                "start": 124.72,
+                "end": 124.96000000000001
+              },
+              {
+                "word": "Smile",
+                "start": 125.52000000000001,
+                "end": 125.92
+              },
+              {
+                "word": "for",
+                "start": 126.16,
+                "end": 126.4
+              },
+              {
+                "word": "the",
+                "start": 126.4,
+                "end": 126.64
+              },
+              {
+                "word": "metric,",
+                "start": 126.64,
+                "end": 127.52000000000001
+              },
+              {
+                "word": "feel",
+                "start": 127.52000000000001,
+                "end": 127.84
+              },
+              {
+                "word": "to",
+                "start": 128.0,
+                "end": 128.08
+              },
+              {
+                "word": "the",
+                "start": 128.16,
+                "end": 128.4
+              },
+              {
+                "word": "trendo",
+                "start": 128.4,
+                "end": 129.44
+              },
+              {
+                "word": "original",
+                "start": 129.44,
+                "end": 130.08
+              },
+              {
+                "word": "right",
+                "start": 130.32,
+                "end": 130.48000000000002
+              },
+              {
+                "word": "to",
+                "start": 130.72,
+                "end": 130.88
+              },
+              {
+                "word": "the",
+                "start": 131.04,
+                "end": 131.2
+              },
+              {
+                "word": "Welcome",
+                "start": 132.08,
+                "end": 132.56
+              },
+              {
+                "word": "to",
+                "start": 132.56,
+                "end": 132.72
+              },
+              {
+                "word": "the",
+                "start": 132.72,
+                "end": 132.88
+              }
+            ]
+          },
+          {
+            "text": "Step high in, take your seat, synchronize your heartbeat, long live the majority machine.",
+            "start": 151.84,
+            "end": 162.64000000000001,
+            "words": [
+              {
+                "word": "Step",
+                "start": 151.84,
+                "end": 152.24
+              },
+              {
+                "word": "high",
+                "start": 152.48000000000002,
+                "end": 152.72
+              },
+              {
+                "word": "in,",
+                "start": 152.96,
+                "end": 153.76000000000002
+              },
+              {
+                "word": "take",
+                "start": 153.76000000000002,
+                "end": 154.24
+              },
+              {
+                "word": "your",
+                "start": 154.24,
+                "end": 154.4
+              },
+              {
+                "word": "seat,",
+                "start": 154.72,
+                "end": 155.52
+              },
+              {
+                "word": "synchronize",
+                "start": 155.52,
+                "end": 156.4
+              },
+              {
+                "word": "your",
+                "start": 156.4,
+                "end": 156.64000000000001
+              },
+              {
+                "word": "heartbeat,",
+                "start": 156.64000000000001,
+                "end": 157.60000000000002
+              },
+              {
+                "word": "long",
+                "start": 157.60000000000002,
+                "end": 157.76000000000002
+              },
+              {
+                "word": "live",
+                "start": 157.92000000000002,
+                "end": 158.24
+              },
+              {
+                "word": "the",
+                "start": 158.24,
+                "end": 158.48000000000002
+              },
+              {
+                "word": "majority",
+                "start": 158.48000000000002,
+                "end": 159.28
+              },
+              {
+                "word": "machine.",
+                "start": 159.28,
+                "end": 162.64000000000001
+              }
+            ]
+          }
+        ]
+      }
     }
   }
 }
