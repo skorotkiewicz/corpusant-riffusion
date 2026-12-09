@@ -228436,6 +228436,536 @@
       "wav_url": "https://storage.googleapis.com/producer-app-public/clips/ade09e82-f497-4fe9-8fb4-902e1294caaa.wav",
       "image_url": "https://storage.googleapis.com/producer-app-public/assets/67c85efa-686a-5033-bf9d-c74c6565f5a4.jpg",
       "video_url": null
+    },
+    {
+      "id": "0d158d08-9bb0-4b20-aefd-28cd0800c024",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "68173ede-dae0-506e-90e8-2477d1b70d6a",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "182.35733333333334"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "020e9580-aee7-58ed-a8cc-f5b84c178bd2",
+          "text": "[Cold open — sung, close like a voice note]\nI got nothing, nothing, nothing to do.\nWanna do a little nothing with you?\n\n[Verse 1 — pop rap]\nYou text “Five minutes” at quarter to nine.\nShow up with chips and a bottle of wine.\nYou wore your good shoes; I left mine by the door.\nYou said, “Where are we going?” I said, “Sit on the floor.”\nThe group chat’s arguing about where to go.\nYou put your phone face down, said, “Let me know\nIf they ever decide.” Then you slid in your socks\nFrom the kitchen to the couch and nearly took out the clock.\n\n[Pre-chorus — sung]\nWe can get dressed if you really want to.\nYou look at me like, “Do you?”\nI look at you like, “Do you?”\n\n[Chorus]\nI got nothing, nothing, nothing to do.\nWanna do a little nothing with you?\nLet the whole damn city go out tonight—\nYou bring the snacks, I’ll kill the lights.\nNo shoes, no plans, no last train home.\nPut that song back on; don’t touch your phone.\nI got nothing, nothing, nothing to do.\nWanna do a little nothing with you?\n\n[Drop — all sound cuts for the question]\nSo what’s the plan?\nNOTHING!\nNothing, nothing—\nDo a little nothing with me.\nNothing, nothing—\nYou got somewhere better to be?\n\n[Verse 2 — pop rap]\nNow it’s half past two; we never left the room.\nThe neighbor knocked twice, right on cue.\nI turned the bass down; you turned it back up.\nWe split the last sip in a chipped coffee cup.\nThe chips are gone, and the wine went warm.\nYou say, “Let’s do this again.” I say, “Tomorrow?”\n\n[Bridge — beat drops out, voices only]\nNext Friday, when they ask where we’ve been,\nSay, “Nowhere.”\nAnd let yourself grin.\n\n[Final chorus → drop]\nI got nothing, nothing, nothing to do.\nWanna do a little nothing with you?\nLet the whole damn city go out tonight—\nYou bring the snacks, I’ll kill the lights.\nNo shoes, no plans, no last train home.\nPut that song back on; don’t touch your phone.\nI got nothing, nothing, nothing to do.\nWanna do a little nothing with you?\n\nSo what’s the plan?\nNOTHING!"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Do Nothing With Me",
+      "privacy": "public",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "68173ede-dae0-506e-90e8-2477d1b70d6a",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-12-09T12:24:02.587082Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "adfe722d-bed9-4d19-b263-d1b016b5418e",
+        "sound_prompt": "Playful dance-pop/house, warm bass, dry handclaps, and a bright synth hook. Start immediately with “I got nothing, nothing, nothing to do,” sung close like a voice note. Conversational rap verses and a big singalong chorus. Cut all instruments for “So what’s the plan?” Four friends shout “NOTHING!” and the bass drops. Keep it cheeky and intimate, like a house party nobody meant to throw, 124 bpm",
+        "title": "Do Nothing With Me",
+        "seed": null,
+        "lyrics_id": "020e9580-aee7-58ed-a8cc-f5b84c178bd2",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Playful dance-pop",
+      "medium_description": "Playful dance-pop with conversational rap, close-mic vocals, warm bass, dry handclaps, bright synth hooks, and a cheeky house-party mood.",
+      "user_style_prompt": null,
+      "is_favorite": true,
+      "preference_state": "liked",
+      "favorite_count": 1,
+      "play_count": 1,
+      "audio_url": "https://media.flowmusic.app/clips/0d158d08-9bb0-4b20-aefd-28cd0800c024.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/0d158d08-9bb0-4b20-aefd-28cd0800c024.wav",
+      "image_url": "https://media.flowmusic.app/assets/68173ede-dae0-506e-90e8-2477d1b70d6a.jpg",
+      "video_url": null
+    },
+    {
+      "id": "7542eb68-52e0-4db0-a248-a9f6cf4b1b34",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "905fe2f5-72a4-5527-b163-06a9e7225383",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "166.16533333333334"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "c7574274-71c3-5ad9-a250-ddc94b526827",
+          "text": "[Intro — soft piano, room noise]\nOne, two… can you hear me?\nLeave the light in the hallway on.\nI’ll be there when this level’s done.\n\n[Verse 1 — rap]\nEleven years old, shoes piled by the door,\nFour ports on the Cube, six kids on the floor.\nMum walks in with a pad and a little grey brick:\n“Try this one.” No wire. And the whole room flips.\nWe fought for the wireless, passed it when we lost,\nKept one thumb ready when the screen said “Pause.”\nMum called “Dinner!” We yelled, “Just one more!”\nShe came to get us and stayed to see the score.\n\n[Pre-Chorus — sung]\nI can make the old game run.\nI can make the bullets slow.\nBut the light across that carpet\nIs the one thing it won’t load.\n\n[Chorus — wide pop vocal]\nI want one more Saturday,\nOne more “You can all stay late.”\nPut the pizza on a paper plate;\nLet the credits roll, let the daylight wait.\nI don’t need it all back, just a little while:\nMum at the doorway trying not to smile.\nIf I can’t go back, I can still press play.\nCome on in. I’ve got a game.\n\n[Drop — half-time bass, chopped vocals]\nOne more—one more—Saturday.\nPress play. Press play.\nOne more—one more—Saturday.\nCome on in. I’ve got a game.\n\n[Verse 2 — rap]\nChopin through the speakers, snow on the screen,\nMax takes a dive like it’s still 2003.\nI forgot the next room but remembered the sound:\nThat brass on the floor when the shells hit the ground.\nThen I miss the jump like I missed it back then,\nAnd laugh at the bit I forgot how to win.\nI dig up the group chat, type “You around?”\nOne says “Ten minutes.” Some things stick around.\n\n[Bridge — piano and one close vocal]\nMum, I thought the gift was the thing in the box.\nNow I think it was you not watching the clock.\nI wish I’d said thanks while the TV was on.\nI can still call you when I finish this song.\n\n[Final Chorus — full drums, friends singing the last line]\nI want one more Saturday,\nOne more “You can all stay late.”\nPut the pizza on a paper plate;\nLet the credits roll, let the daylight wait.\nI don’t need it all back, just a little while:\nMum at the doorway trying not to smile.\nIf I can’t go back, I can still press play.\nCome on in. I’ve got a game.\n\n[Outro — piano, controller click]\nOne more?\nYeah. One more."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "One More Saturday",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "905fe2f5-72a4-5527-b163-06a9e7225383",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-12-09T12:16:07.563991Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "090f714e-7b7a-4da0-876f-16bd8ab16a9d",
+        "sound_prompt": "Bittersweet nostalgic rap/pop with a melodic dubstep drop, half-time feel, intimate felt piano, controller click, warm conversational rap, big sung hook, soft growling bass, chopped vocals, stripped piano bridge, group vocal outro, 140 bpm",
+        "title": "One More Saturday",
+        "seed": null,
+        "lyrics_id": "c7574274-71c3-5ad9-a250-ddc94b526827",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Bittersweet rap pop",
+      "medium_description": "Bittersweet rap pop blending warm conversational rap and big sung vocals with felt piano, soft growling bass, chopped vocals, and a melodic dubstep drop.",
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 2,
+      "audio_url": "https://media.flowmusic.app/clips/7542eb68-52e0-4db0-a248-a9f6cf4b1b34.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/7542eb68-52e0-4db0-a248-a9f6cf4b1b34.wav",
+      "image_url": "https://media.flowmusic.app/assets/905fe2f5-72a4-5527-b163-06a9e7225383.jpg",
+      "video_url": null
+    },
+    {
+      "id": "e8f84c77-350a-4615-b267-b9c66a2a5ac3",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "5c1e4250-dfcc-54a3-a06f-185f6e444577",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "179.66933333333333"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "39639cc8-8a78-5473-a8f1-958113d53457",
+          "text": "[Verse 1]\nSalt on the wind and the engine's gone quiet,\nWreckage in rows on the shore.\nHe's straightening suitcases, wiping his hands,\nCounting the pieces once more.\nThere's smoke in the trees, there's a hum in the ground,\nA door in the hill made of steel,\nBut he's squinting at crooked palm trees in a line:\n\"Something here isn't real.\"\n\n[Pre-Chorus]\nFlashbacks flicker, the faces don't fit,\nEvery stranger's got a secret to hide.\nHe can't stop the pattern, can't let it go,\nHe's got to see it through to the other side.\n\n[Chorus]\nWe're lost, but I notice everything,\nEvery crooked clue, every tangled string.\nIt's a gift and a curse and a cage and a key,\nSolving a mystery that's solving me.\nOh, we're lost, but I'll find the truth,\nEven if it's buried under the roots.\nWash my hands of the fear, and I'll turn to face\nThe one thing that's out of place.\n\n[Verse 2]\nNumbers on a wall in a flickering light,\nA man who is not who he seems.\nA hatch full of dials, a button to push,\nAnd a woman he sees in his dreams.\nSomewhere a case that was never closed,\nA love that was taken away,\nAnd the island keeps whispering, \"Look closer now,\nYou'll know it by the end of the day.\"\n\n[Pre-Chorus]\nTime keeps slipping, the past and the now,\nSame questions in a different disguise.\nHe's mapping the jungle in neat little lines,\nChasing answers behind everyone's lies.\n\n[Chorus]\nWe're lost, but I notice everything,\nEvery crooked clue, every tangled string.\nIt's a gift and a curse and a cage and a key,\nSolving a mystery that's solving me.\nOh, we're lost, but I'll find the truth,\nEven if it's buried under the roots.\nWash my hands of the fear, and I'll turn to face\nThe one thing that's out of place.\n\n[Bridge]\nHere's what happened, here's what I know:\nWe crashed, we hid, we couldn't go.\nThe shadow was never the enemy,\nIt was the grief we carried across the sea.\nSo line up the stones, and set the table right,\nWe'll find our way home by the signal light.\n\n[Final Chorus]\nWe're lost, but I notice everything,\nAnd the ghosts in the jungle finally sing.\nIt's a gift, not a curse, and the cage comes down,\nNow the pieces fit, and we're homeward bound.\nOh, we're found, and I've found the truth,\nIt was never the island, it was me and you.\nHands are clean and the fear's let go,\nAnd the last loose thread was the one I know."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Count the Sand",
+      "privacy": "public",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "5c1e4250-dfcc-54a3-a06f-185f6e444577",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-12-08T19:39:32.225811Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "15dfeede-b856-4511-9b98-ae09594cc28b",
+        "sound_prompt": "Mid-tempo rock song with a spooky synth hook, quirky slightly jazzy piano in the verses, driving bassline, crisp drums, and an atmospheric, mysterious full-band chorus, 108 bpm",
+        "title": "Count the Sand",
+        "seed": null,
+        "lyrics_id": "39639cc8-8a78-5473-a8f1-958113d53457",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Mysterious rock",
+      "medium_description": "Mysterious rock song featuring a spooky synth hook, quirky jazzy piano, driving bassline, crisp drums, and an atmospheric feel.",
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://media.flowmusic.app/clips/e8f84c77-350a-4615-b267-b9c66a2a5ac3.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/e8f84c77-350a-4615-b267-b9c66a2a5ac3.wav",
+      "image_url": "https://media.flowmusic.app/assets/5c1e4250-dfcc-54a3-a06f-185f6e444577.jpg",
+      "video_url": null
+    },
+    {
+      "id": "1d03d9f5-0f7c-4448-84da-6dc44461e1f3",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "b3a7bd95-766f-5671-a203-03e14c6b47b0",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "164.896"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "fc958ec3-04f8-558b-beb7-5e1b02ae6682",
+          "text": "[Intro]\n(Oho, ita)\nAestas illa manet in mente\nSicut sol cadens lente (lente)\n\n[Verse 1]\nCalor in lapide, via sub pedibus\nNox erat nostra cum amicis fidelibus\nPulvis et aurum in aere calido\nRidemus clare animo valido\nGuttae in vitro, musica lente\nOmnia clara in libera mente (ita)\nVestigia nuda in litore molli\nFolia rubra iam cadunt in colli\nNulla pecunia, nullus timor\nSola libertas et purus amor\nManibus plenis tenebamus horas\nSine dolore per noctes decoras\nSed tempus currit ut flumen in mare\nEt nemo potest momentum servare (numquam)\n\n[Chorus]\nOh, aestas illa numquam redibit\nSol ille pulcher semper abibit (abibit)\nTeneo fumum in manibus meis\nQuaerens calorem in diebus eis\nTempus fugit, non possum tenere\nIllam horam volo iterum videre (ooh, ita)\nAestas illa, dulcis et brevis\nNunc memoria sola est levis\n\n[Verse 2]\nIterum ambulo per eadem strata\nNoctes sunt longae et urbs est mutata\nLucernae pallent in via deserta\nDomus antiqua nunc manet operta (operta)\nCurrus transibant cum cantu gravi\nNunc tantum silentium in nocte suavi\nImagines servo, sed forma vanescit\nUt nix in sole cum mane lucescit\nRedire volo ad diem primum\nCum cor ardebat et nil erat imum\nManus extendo ad umbram fugacem\nFrustra requiro pristinam pacem (ita)\n\n[Bridge]\nDic mihi, tempus, cur tam cito volas\nRelinquis mecum memorias solas\nSi possem semel horam revocare\nCum illis amicis ibi vellem stare (stare)\nNon quaero divitias, non quaero regnum\nSed tantum unum aestatis signum\n\n[Chorus]\nOh, aestas illa numquam redibit\nSol ille pulcher semper abibit (abibit)\nTeneo fumum in manibus meis\nQuaerens calorem in diebus eis\nTempus fugit, non possum tenere\nIllam horam volo iterum videre (ooh, ita)\nAestas illa, dulcis et brevis\nNunc memoria sola est levis\n\n[Outro]\n(Aestas illa)\nSol cadit lente post montes altos\nVentus portat sonos remotos\nNumquam iterum, numquam sic erit\nSed in hoc cantu semper manebit (manebit)"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Aestas Illa",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "b3a7bd95-766f-5671-a203-03e14c6b47b0",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-12-03T23:10:23.283675Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "b422c5a8-8fa8-4a9c-b225-b40b391f7c0d",
+        "sound_prompt": "Modern hip-hop, melodic trap, atmospheric Latin rap, deep sub-bass 808s, crisp hi-hat rolls, warm filtered electric piano chords, subtle acoustic guitar plucks, spacious reverb, dynamic beat drop into stripped-back bridge, smooth male baritone rap vocals with melodic sung hook, warm nostalgic and bittersweet mood, 92 BPM",
+        "title": "Aestas Illa",
+        "seed": null,
+        "lyrics_id": "fc958ec3-04f8-558b-beb7-5e1b02ae6682",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": null,
+      "medium_description": null,
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://media.flowmusic.app/clips/1d03d9f5-0f7c-4448-84da-6dc44461e1f3.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/1d03d9f5-0f7c-4448-84da-6dc44461e1f3.wav",
+      "image_url": "https://media.flowmusic.app/assets/b3a7bd95-766f-5671-a203-03e14c6b47b0.jpg",
+      "video_url": null
+    },
+    {
+      "id": "b0f1b8bb-2d0c-44e2-9279-7b243fd52147",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "73617a02-094b-5f54-bc47-c42fde35fc03",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "148.01066666666668"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "82e7a946-f115-5e27-b5ac-59fe21f1ea34",
+          "text": "[Intro]\n(Eia, eia)\nNunc stamus, fratres (ita)\nNulla catena manet\n(Audite)\n\n[Chorus]\nSine catenis, currimus in luce (luce)\nNullus tyrannus nos tenet sub cruce (non)\nCum meis fratribus, pocula levo\nNovum diem video, nihil timeo (eia)\nEx cinere surgimus, corona in capite\nLibertas nostra est, omnes nunc plaudite (plaudite)\n\n[Verse 1]\nMultas hiemes in umbra, frigida nox erat (nox erat)\nPedes lassi in via, nullus amicus aderat\nSed fides in pectore ignem servavit (ignem)\nManus fidelis de fossa me levavit\nNunc aurum in digitis, non propter vanitatem\nSed signum laboris per duram tempestatem (tempestatem)\nMarcus ad dextram, Lucius ad sinistram stat\nQuisque frater pro me vitam suam dat (vero)\nPanis fractus inter nos, vinum rubrum fluit\nVetus dolor abiit, nova virtus ruit\nVia erat ardua, plena lapidibus\nNunc ridemus clare cum nostris sodalibus\n\n[Chorus]\nSine catenis, currimus in luce (luce)\nNullus tyrannus nos tenet sub cruce (non)\nCum meis fratribus, pocula levo\nNovum diem video, nihil timeo (eia)\nEx cinere surgimus, corona in capite\nLibertas nostra est, omnes nunc plaudite (plaudite)\n\n[Verse 2]\nClaves ferreas fregimus ante auroram (ante auroram)\nMutavimus fatum, mutavimus horam\nQui nobis ridebant, nunc tacent in angulo (tacent)\nNos stamus invicti in hoc novo saeculo\nNon sumus servi timoris aut pecuniae\nNostra divitia est fides amicitiae (ita)\nPer pontes et moenia currus nostri volant\nVoces victoriae per urbem resonant\nMensa magna parata sub caelo aperto\nCor meum nunc quiescit in portu certo\nNemo nos dividet, sanguis et honor manent\nStellae super tectum nostrum hodie canent\n\n[Bridge]\nRespice retro, quantum iter fecimus\nPer ignem et aquam, numquam cecidimus (numquam)\nManum da mihi, frater, caelum tangimus\nHoc regnum nostrum est, hic semper manemus (semper)\n\n[Chorus]\nSine catenis, currimus in luce (luce)\nNullus tyrannus nos tenet sub cruce (non)\nCum meis fratribus, pocula levo\nNovum diem video, nihil timeo (eia)\nEx cinere surgimus, corona in capite\nLibertas nostra est, omnes nunc plaudite (plaudite)\n\n[Outro]\nLiberi sumus (liberi)\nCum fratribus meis\nSine catenis, semper\n(Eia, ita)"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Sine Catenis",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "73617a02-094b-5f54-bc47-c42fde35fc03",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-12-03T23:05:04.918270Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "b422c5a8-8fa8-4a9c-b225-b40b391f7c0d",
+        "sound_prompt": "Modern rap, contemporary trap, heavy 808 sub-bass, rapid crisp hi-hat triplets, hard-hitting snare, dramatic minor-key orchestral strings, bold brass stabs, moody synth textures, dynamic drop into energetic chorus, confident male rap vocals with rhythmic Latin cadence, triumphant and celebratory mood, 140 BPM",
+        "title": "Sine Catenis",
+        "seed": null,
+        "lyrics_id": "82e7a946-f115-5e27-b5ac-59fe21f1ea34",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": null,
+      "medium_description": null,
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://media.flowmusic.app/clips/b0f1b8bb-2d0c-44e2-9279-7b243fd52147.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/b0f1b8bb-2d0c-44e2-9279-7b243fd52147.wav",
+      "image_url": "https://media.flowmusic.app/assets/73617a02-094b-5f54-bc47-c42fde35fc03.jpg",
+      "video_url": null
+    },
+    {
+      "id": "29089c76-3a28-40eb-b11a-ac6755ae410c",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "b086fb2f-f62a-5f72-a3b7-7bc7f118fef2",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "166.77333333333334"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "09822906-9a1b-5f68-a3e2-65d2d38c76fa",
+          "text": "[Intro]\nViam relinquo\nNoctem peto\n(Nunc)\n(Veni)\n\n[Verse 1]\nPortas claudo post meum tergum\nUmbrae cadunt in viam nigram\nAer frigidus pectus implet\nNihil manet quod me tenet\nRotae currunt per silentium\nMens est clara, cor est liberum\n\n[Pre-Chorus]\nSanguis fervet\nTempus crescit\nOmnis timor nunc evanescit\nSurge, surge, ne respice\nAudis pulsum in pectore\n(Altius, altius)\n\n[Chorus]\nFrange noctem, cade in lucem\nVia libera vocat me\nTene cursum, tolle vocem\nNunc sum fortis, nunc sum rex\n(Ignis!)\n(Surge nunc!)\nFrange noctem, cade in lucem\nNil me sistit hodie\n\n[Verse 2]\nAstra lucem non dant mihi\nSolus curro sub caelo nigro\nQuidquid dixi, quidquid feci\nTotum periit in vento leni\nManus firma gubernat viam\nNovam vitam nunc incipiam\n\n[Pre-Chorus]\nSanguis fervet\nTempus crescit\nOmnis timor nunc evanescit\nSurge, surge, ne respice\nAudis pulsum in pectore\n(Altius, altius)\n\n[Chorus]\nFrange noctem, cade in lucem\nVia libera vocat me\nTene cursum, tolle vocem\nNunc sum fortis, nunc sum rex\n(Ignis!)\n(Surge nunc!)\nFrange noctem, cade in lucem\nNil me sistit hodie\n\n[Bridge]\nNulla catena\nNullus dolor\nSola flamma\nNovus vigor\n(Veni, veni)\nRespira alte\nDimitte omnia\nAdsum tandem\n\n[Chorus]\nFrange noctem, cade in lucem\nVia libera vocat me\nTene cursum, tolle vocem\nNunc sum fortis, nunc sum rex\n(Ignis!)\n(Surge nunc!)\nFrange noctem, cade in lucem\nNil me sistit hodie\n\n[Outro]\nVia libera\nMens est clara\n(Libera)\nNunc evolo"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Via Libera",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "b086fb2f-f62a-5f72-a3b7-7bc7f118fef2",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-12-03T22:47:56.658673Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "b422c5a8-8fa8-4a9c-b225-b40b391f7c0d",
+        "sound_prompt": "Electronic, modern dubstep, heavy brostep, melodic bass, massive wobble sub-bass, gritty FM synth growls, crisp snare hits, punchy kick drums, dark atmospheric pads, tense build-up risers, explosive energetic bass drops, half-time heavy grooves, powerful anthemic male vocals, chopped vocal accents, fierce nocturnal energy, 140 BPM",
+        "title": "Via Libera",
+        "seed": null,
+        "lyrics_id": "09822906-9a1b-5f68-a3e2-65d2d38c76fa",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": null,
+      "medium_description": null,
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 2,
+      "audio_url": "https://media.flowmusic.app/clips/29089c76-3a28-40eb-b11a-ac6755ae410c.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/29089c76-3a28-40eb-b11a-ac6755ae410c.wav",
+      "image_url": "https://media.flowmusic.app/assets/b086fb2f-f62a-5f72-a3b7-7bc7f118fef2.jpg",
+      "video_url": null
+    },
+    {
+      "id": "05bdc752-2a3b-4c22-b824-fb338fc93f8f",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "08cba60a-c8cf-5538-81c1-e6e464146f52",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "179.94666666666666"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "55ffd42f-b67d-5f99-a5cc-b85cde4a5d86",
+          "text": "[Verse 1]\nParva fenestra, vetus via\nSub caelo claro, domus mea\nPulvis in plantis, manibus labor\nIn pectore tamen crescit ardor\nUltra colles lumen video\nManere hic non possum, eo\n\n[Pre-Chorus]\nSaxa relinquo, flumen et prata\nSed vestra vox est in me servata\nCor salit fortiter, ianua aperta\nAd alta curro, fide certa\n\n[Chorus]\nAltius volo, sidera tango\nCum vento novo vincula frango\nTurres ascendunt, lux me cingit\nRadix antiqua me non relinquit\nQuocumque curro, quocumque eo\nUnde venerim semper scio\n(Ooh, ooh)\nQuocumque eo\n(Aah, aah)\nSemper scio\n\n[Verse 2]\nUrbis strepitus, vitrea tecta\nAuro fulgent omnia septa\nVestis splendet, fama sonat\nFortuna ridet, praemia donat\nSed inter turbam silentium quaero\nEt in memoria domum fero\nCinis in foco, risus fraternus\nHic est thesaurus meus aeternus\n\n[Pre-Chorus]\nSaxa relinquo, flumen et prata\nSed vestra vox est in me servata\nCor salit fortiter, ianua aperta\nAd alta curro, fide certa\n\n[Chorus]\nAltius volo, sidera tango\nCum vento novo vincula frango\nTurres ascendunt, lux me cingit\nRadix antiqua me non relinquit\nQuocumque curro, quocumque eo\nUnde venerim semper scio\n(Ooh, ooh)\nQuocumque eo\n(Aah, aah)\nSemper scio\n\n[Bridge]\nSi forte cadam ex alto caelo\nSi frigus veniat sub noctis velo\nEst parvus ignis qui non extinguitur\nPer omnes terras mecum graditur\n\n[Chorus]\nAltius volo, sidera tango\nCum vento novo vincula frango\nTurres ascendunt, lux me cingit\nRadix antiqua me non relinquit\nQuocumque curro, quocumque eo\nUnde venerim semper scio\n(Ooh, ooh)\nQuocumque eo\n(Aah, aah)\nSemper scio\n\n[Outro]\nParva fenestra, vetus via\nSemper in corde, domus mea\n(Ooh, ooh)\nAltius volo, semper scio\n(Aah)\nDomus mea"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Altius",
+      "privacy": "public",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "08cba60a-c8cf-5538-81c1-e6e464146f52",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-12-03T22:41:19.248202Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "b422c5a8-8fa8-4a9c-b225-b40b391f7c0d",
+        "sound_prompt": "Pop, modern synth-pop, electro-pop, bright shimmering synth pads, punchy electronic kick and crisp snare, deep pulsing synth bass, clean muted electric guitar arpeggios, dynamic pre-chorus build into explosive anthemic chorus, glossy modern radio production, clear expressive female pop vocals with lush layered harmonies, uplifting and bittersweet mood, 118 BPM",
+        "title": "Altius",
+        "seed": null,
+        "lyrics_id": "55ffd42f-b67d-5f99-a5cc-b85cde4a5d86",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": null,
+      "medium_description": null,
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 3,
+      "audio_url": "https://media.flowmusic.app/clips/05bdc752-2a3b-4c22-b824-fb338fc93f8f.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/05bdc752-2a3b-4c22-b824-fb338fc93f8f.wav",
+      "image_url": "https://media.flowmusic.app/assets/08cba60a-c8cf-5538-81c1-e6e464146f52.jpg",
+      "video_url": null
+    },
+    {
+      "id": "5cbed1be-8c02-4644-8527-3582c162eb9f",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "9f58fe40-ed87-5876-9bd7-422234dc4f41",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "169.07733333333334"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "7371e026-30e3-52e5-9e96-c5892e03bd93",
+          "text": "[Intro]\n(Heu, celerius)\nViae plenae lucis, nox non dormit\n(Non dormit, non)\n\n[Verse 1]\nMane surgo, cafea calida in manu\nAspicio urbem e sexto plano\nQuinque anni abierunt sicut fumus\nNunc in alta turri, olim parva domus\nMater me vocat, vox per undas venit\nRidet leniter, sed pectus hoc sentit\nQuantum tempus nobis abstulit tacendo\nDum currebamus, fere nil videndo\nSaccus plenus, claves novae in mensa\nVita currit velox, res est immensa\nAmici veteres nunc alibi vivunt\nSub eodem caelo, sed aliter scribunt\n\n[Chorus]\nOmnia fiunt celerius quam putabam\n(Celerius, ita)\nIn speculo video quem non expectabam\nSuperbus sum, sed cor dolet parum\nQuod tempus fugit sicut flumen clarum\nNil manet idem, nova vita fit\n(Nova vita fit)\nGaudium crescit, sed memoria redit\n\n[Verse 2]\nCurrus niger per viam latam volat\nPulsus gravis in pectore sonat\nPecunia venit, sed somnus abest\nQuod heri optabam, hodie iam adest\nVidere fratrem iam virum factum\nCum risu forti, post longum tractum\nHonos et gaudium mixta sunt cum cura\nDum clauditur post nos aetas illa pura\nNon iam timeo noctis umbras densas\nSed quaero interdum horas illas lentas\nHorologium currit, tabula est plena\nVita mutatur in una scaena\n\n[Chorus]\nOmnia fiunt celerius quam putabam\n(Celerius, ita)\nIn speculo video quem non expectabam\nSuperbus sum, sed cor dolet parum\nQuod tempus fugit sicut flumen clarum\nNil manet idem, nova vita fit\n(Nova vita fit)\nGaudium crescit, sed memoria redit\n\n[Bridge]\nRespicio retro per vitrum obscurum\n(Per vitrum)\nVix credo me hodie esse tam securum\nNon paenitet me huius cursus alti\nSed vellem semel morari saltim\n\n[Chorus]\nOmnia fiunt celerius quam putabam\n(Celerius, ita)\nIn speculo video quem non expectabam\nSuperbus sum, sed cor dolet parum\nQuod tempus fugit sicut flumen clarum\nNil manet idem, nova vita fit\n(Nova vita fit)\nGaudium crescit, sed memoria redit\n\n[Outro]\nCelerius quam putabam\n(Multo celerius)\nManus ad caelum, cor adhuc domi\n(Ita, ita)"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Celerius",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "9f58fe40-ed87-5876-9bd7-422234dc4f41",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-12-03T22:36:51.636694Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "b422c5a8-8fa8-4a9c-b225-b40b391f7c0d",
+        "sound_prompt": "Hip-hop, modern melodic trap rap, deep 808 sub-bass, crisp hi-hat rolls, moody electric piano chords, atmospheric synth pads, sparse snare claps, rhythmic male rap vocals with melodic layered chorus, reflective bittersweet and proud mood, building from minimal intro to full bass-heavy drops, 134 BPM",
+        "title": "Celerius",
+        "seed": null,
+        "lyrics_id": "7371e026-30e3-52e5-9e96-c5892e03bd93",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": null,
+      "medium_description": null,
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://media.flowmusic.app/clips/5cbed1be-8c02-4644-8527-3582c162eb9f.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/5cbed1be-8c02-4644-8527-3582c162eb9f.wav",
+      "image_url": "https://media.flowmusic.app/assets/9f58fe40-ed87-5876-9bd7-422234dc4f41.jpg",
+      "video_url": null
+    },
+    {
+      "id": "a162e536-441f-43b6-b1e0-0c64cf20f6b2",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "70d05606-a54f-5b2a-878c-1dfd79bfc4e7",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "133.73866666666666"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "133e1fd2-00cb-5c34-a5ff-f3ead871d8b8",
+          "text": "[Verse 1]\nLatinam amo, Latinam amo,\ncotidie canto, cotidie clamo!\n\n[Verse 2]\nLupa mea dicit: \"Salve, amice!\"\nCanis et felis cantant mecum.\n\n[Verse 3]\nSol lucet, luna lucet, stellae lucent,\nverba nova in corde meo.\n\n[Chorus]\nNon est mirum, non est mirum,\nLatinam amare bonum est!\n\n[Outro]\nVale, amici! Iterum cantemus!"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Latinam Amo (Pop-Punk)",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "70d05606-a54f-5b2a-878c-1dfd79bfc4e7",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-12-03T22:33:30.319197Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "b422c5a8-8fa8-4a9c-b225-b40b391f7c0d",
+        "sound_prompt": "Upbeat pop-punk, fast drums, shouted gang vocals, silly and energetic, catchy chorus, Latin language, classical Latin pronunciation, 150 bpm",
+        "title": "Latinam Amo (Pop-Punk)",
+        "seed": null,
+        "lyrics_id": "133e1fd2-00cb-5c34-a5ff-f3ead871d8b8",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": null,
+      "medium_description": null,
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 0,
+      "audio_url": "https://media.flowmusic.app/clips/a162e536-441f-43b6-b1e0-0c64cf20f6b2.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/a162e536-441f-43b6-b1e0-0c64cf20f6b2.wav",
+      "image_url": "https://media.flowmusic.app/assets/70d05606-a54f-5b2a-878c-1dfd79bfc4e7.jpg",
+      "video_url": null
+    },
+    {
+      "id": "f2d48817-3fb9-46cd-b4f4-0711cffeeb29",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "5e7b041d-a534-588b-87d5-85cf4a8400f9",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "160.27733333333333"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "133e1fd2-00cb-5c34-a5ff-f3ead871d8b8",
+          "text": "[Verse 1]\nLatinam amo, Latinam amo,\ncotidie canto, cotidie clamo!\n\n[Verse 2]\nLupa mea dicit: \"Salve, amice!\"\nCanis et felis cantant mecum.\n\n[Verse 3]\nSol lucet, luna lucet, stellae lucent,\nverba nova in corde meo.\n\n[Chorus]\nNon est mirum, non est mirum,\nLatinam amare bonum est!\n\n[Outro]\nVale, amici! Iterum cantemus!"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Latinam Amo (Epic Roman)",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "5e7b041d-a534-588b-87d5-85cf4a8400f9",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-12-03T22:33:29.729549Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "b422c5a8-8fa8-4a9c-b225-b40b391f7c0d",
+        "sound_prompt": "Epic cinematic folk, deep war drums, lyre, flutes, male choir chanting, ancient Rome feeling, proud and joyful, Latin language, classical Latin pronunciation, 90 bpm",
+        "title": "Latinam Amo (Epic Roman)",
+        "seed": null,
+        "lyrics_id": "133e1fd2-00cb-5c34-a5ff-f3ead871d8b8",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": null,
+      "medium_description": null,
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://media.flowmusic.app/clips/f2d48817-3fb9-46cd-b4f4-0711cffeeb29.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/f2d48817-3fb9-46cd-b4f4-0711cffeeb29.wav",
+      "image_url": "https://media.flowmusic.app/assets/5e7b041d-a534-588b-87d5-85cf4a8400f9.jpg",
+      "video_url": null
     }
   ],
   "next_offset": 100,
