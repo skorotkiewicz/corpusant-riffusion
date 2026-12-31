@@ -7,9 +7,10 @@ export function linkedSongIndex(clips, search, pathname = '') {
   return Math.max(0, clips.findIndex((clip) => clip.id === id))
 }
 
-export function songLink(id, href) {
+export function songLink(id, href, basePath = '/') {
   const url = new URL(href)
-  url.pathname = `/${id}.html`
+  const base = basePath.endsWith('/') ? basePath : basePath + '/'
+  url.pathname = base + `${id}.html`
   url.search = ''
   url.hash = ''
   return url.href
