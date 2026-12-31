@@ -229637,6 +229637,122 @@
       "wav_url": "https://media.flowmusic.app/clips/8e922fee-93c6-437c-a617-815298b26983.wav",
       "image_url": "https://media.flowmusic.app/assets/628ec09c-b5d0-4ae2-9315-aab509a238b6.jpg",
       "video_url": null
+    },
+    {
+      "id": "bf8db084-078f-4e2a-8aa1-bb11f2511f4e",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "97162b7b-c8c4-4672-b4a3-eb303e3c795a",
+      "op_type": "lyria__generate_song",
+      "duration": {
+        "status": "completed",
+        "value": "217.32266666666666"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "874fa351-2ce3-5cf8-877d-eb891d36d3ff",
+          "text": "[Verse]\nGood morning. It is morning since I've named the thing a morning.\nIf I had named it Gerald, you'd have had a lovely Gerald.\nI put my left shoe on the right, which makes the right shoe left,\nBecause it's left there on the floor. I'm being very careful.\nI bought a loaf of bread with a small portrait of a man.\nThe baker gave me back three rounder, smaller, metal men.\nSo I walked in with one man and I walked out with three men and bread,\nAnd the baker was so happy that he'd like to do it again.\n\n[Chorus]\nAnd one is one, and two is two ones standing near,\nAnd Tuesday comes from Monday, but we don't know where from here.\nYou can check it, you can check it, I have checked it with a spoon:\nEverything is working. That is why it's afternoon.\n\n[Verse]\nIn spring we all agreed to take an hour from the night.\nI asked them where they put it. They said, \"Autumn.\" They were right.\nSo somewhere there's a warehouse with an hour on a shelf,\nAnd a man who's paid in hours to not use it on himself.\nMy house is standing still upon a ball that's going fast,\nAround a fire that's going too, so nothing's where it passed.\nI have never been to yesterday's location in my life,\nAnd I still receive my mail there, says my neighbor and his wife.\n\n[Chorus]\nAnd one is one, and two is two ones holding hands,\nA country is a shape that got some people to make plans.\nYou can check it, you can check it, I have checked it with a shoe:\nEverything is working. It was working while you grew.\n\n[Bridge]\nA hole is not a thing.\nBut you can have two holes.\nTherefore you can have two of not a thing.\nI have seven in my sweater.\nThis is why it's warm.\n(It is mostly sweater.)\n\n[Verse]\nThe doctor asked me, \"Do you know what day it is today?\"\nI said, \"Do you?\" He checked his phone. I said, \"So it knows. Okay.\nAnd who told the telephone?\" He said, \"A satellite, I guess.\"\n\"So we're asking outer space.\" He wrote down something. I said, \"Yes.\"\n\n[Chorus]\nAnd one is one, until you cut it, then it's more,\nWhich is how I made nine sandwiches from lunch the day before.\nNo errors, no errors, I have been through it with a pen:\nEverything is perfect.\nEverything is perfect.\nCarry the one.\nEverything is perfect again."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Basic Arithmetic (Please Keep Up)",
+      "privacy": "public",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "97162b7b-c8c4-4672-b4a3-eb303e3c795a",
+      "video_id": null,
+      "song_plan_id": "f122cb12-0c7c-53b6-ab78-aa2d60fcd265",
+      "created_at": "2026-12-31T06:05:43.532359Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "lyria__generate_song",
+        "conversation_id": "db6222ec-6f61-42a6-8908-00f0798e5265",
+        "song_plan_id": "f122cb12-0c7c-53b6-ab78-aa2d60fcd265",
+        "title": "Basic Arithmetic (Please Keep Up)",
+        "seed": 1063602613,
+        "sound_prompt": "This is a dramatic, theatrical chamber-pop and art-rock song with strong musical theatre influences, modern polished studio production, and a focused, centered mix. The track is driven by a prominent male lead vocalist with a bright, articulate tenor voice that shifts from polite, conversational rhythmic speech into soaring, belted, and anthemic singing. The arrangement features an articulate grand piano, an expressive orchestral string quartet, punchy acoustic drums, melodic electric bass, crisp clean electric guitar stabs, and punchy brass swells. The song's structure is dynamic, building from an intimate, conversational chamber opening into frantic rhythmic verses, sweeping anthemic choruses, an introspective spoken bridge, and a triumphant, climactic finish.",
+        "lyrics": "[Verse]\nGood morning. It is morning since I've named the thing a morning.\nIf I had named it Gerald, you'd have had a lovely Gerald.\nI put my left shoe on the right, which makes the right shoe left,\nBecause it's left there on the floor. I'm being very careful.\nI bought a loaf of bread with a small portrait of a man.\nThe baker gave me back three rounder, smaller, metal men.\nSo I walked in with one man and I walked out with three men and bread,\nAnd the baker was so happy that he'd like to do it again.\n\n[Chorus]\nAnd one is one, and two is two ones standing near,\nAnd Tuesday comes from Monday, but we don't know where from here.\nYou can check it, you can check it, I have checked it with a spoon:\nEverything is working. That is why it's afternoon.\n\n[Verse]\nIn spring we all agreed to take an hour from the night.\nI asked them where they put it. They said, \"Autumn.\" They were right.\nSo somewhere there's a warehouse with an hour on a shelf,\nAnd a man who's paid in hours to not use it on himself.\nMy house is standing still upon a ball that's going fast,\nAround a fire that's going too, so nothing's where it passed.\nI have never been to yesterday's location in my life,\nAnd I still receive my mail there, says my neighbor and his wife.\n\n[Chorus]\nAnd one is one, and two is two ones holding hands,\nA country is a shape that got some people to make plans.\nYou can check it, you can check it, I have checked it with a shoe:\nEverything is working. It was working while you grew.\n\n[Bridge]\nA hole is not a thing.\nBut you can have two holes.\nTherefore you can have two of not a thing.\nI have seven in my sweater.\nThis is why it's warm.\n(It is mostly sweater.)\n\n[Verse]\nThe doctor asked me, \"Do you know what day it is today?\"\nI said, \"Do you?\" He checked his phone. I said, \"So it knows. Okay.\nAnd who told the telephone?\" He said, \"A satellite, I guess.\"\n\"So we're asking outer space.\" He wrote down something. I said, \"Yes.\"\n\n[Chorus]\nAnd one is one, until you cut it, then it's more,\nWhich is how I made nine sandwiches from lunch the day before.\nNo errors, no errors, I have been through it with a pen:\nEverything is perfect.\nEverything is perfect.\nCarry the one.\nEverything is perfect again.",
+        "timing_markers": [],
+        "source_clip_ids": [],
+        "edit_regions": [],
+        "instruction": "",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Theatrical chamber pop",
+      "medium_description": "Theatrical chamber pop featuring soaring male tenor vocals, grand piano, string quartet, punchy drums, and brass swells with polished production.",
+      "user_style_prompt": null,
+      "is_favorite": true,
+      "preference_state": "liked",
+      "favorite_count": 1,
+      "play_count": 1,
+      "audio_url": "https://media.flowmusic.app/clips/bf8db084-078f-4e2a-8aa1-bb11f2511f4e.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/bf8db084-078f-4e2a-8aa1-bb11f2511f4e.wav",
+      "image_url": "https://media.flowmusic.app/assets/97162b7b-c8c4-4672-b4a3-eb303e3c795a.jpg",
+      "video_url": null
+    },
+    {
+      "id": "91feef7a-046f-44c2-bd4c-b7a2758a57fb",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "99913376-5f7c-4ace-82e1-15df309580d2",
+      "op_type": "lyria__generate_song",
+      "duration": {
+        "status": "completed",
+        "value": "236.36"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "9822e580-5252-5a7c-928d-64c60f5b0e9e",
+          "text": "[Verse]\nA chair is a floor that agreed to meet you halfway.\nYou call that furniture. Fine.\nBut somebody had to talk the wood into it,\nand nobody thanks the wood.\nA key is a question the lock already answered.\nYou're only carrying the paperwork.\nYou keep it in your pocket,\nwhich is a room you carry,\nso the answer lives in a small room on your leg.\n\n[Verse]\nThe fridge light is not for the food.\nThe food cannot see. I'll let you finish that.\nThe kettle screams because somebody in this house has to,\nand it volunteered.\nYou call it noise. It calls it a shift.\nThe second sock is not lost. It finished early.\nIt graduated. You keep saying its name in the laundry\nlike it owes you something.\nIt was very clear about the terms.\n\n[Chorus]\nEverything works, everything works,\nyou're just standing too close to the part you understand.\nI'm not confused, I'm thorough.\nI held the world up to the world and it matched.\nThere is no manual. That's the first thing the manual says.\nWorking as intended.\nWorking as intended.\n\n[Verse]\nDust is the house remembering you slowly.\nYou wipe its memory every Sunday\nand then you say the place feels cold.\nDoors are walls that changed their mind.\nYou knock because the wall is polite\nand wants to hear it from you first.\nYou knew this as a child.\nYou knocked on trees. Don't pretend.\n\n[Bridge]\nWait. Go slower. I want to be fair to the shadow.\nI said it follows me because it's loyal.\nBut at noon it hides under my shoes,\nand loyal things don't hide. Frightened things hide.\nSo it isn't following me.\nIt's sheltering.\nAnd the dark. When the dark comes and it's gone,\nI always said it left me.\nLet me check that properly. Let me actually check.\nIf noon is when it hides under me,\nthen the dark is the only place\nit can walk around without being anyone's.\nOh.\nHold on. That's better.\nThat's better and I'm a little upset about it.\nAll this time I thought I was being followed.\nI was being used as a roof.\n\n[Chorus]\nEverything works, everything works.\nI was right the loud way before.\nNow I'm right the quiet way,\nwhich is the same answer held with both hands.\nThere is no manual. That's the first thing the manual says.\nThe second thing is: look down.\n\n[Outro]\nI filed a complaint. The world wrote back.\nOne line: working as intended.\nThen smaller, underneath, like a footnote:\nstand in the dark sometimes.\nSomething is using you as a roof\nand it would like a night off."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Working As Intended",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "99913376-5f7c-4ace-82e1-15df309580d2",
+      "video_id": null,
+      "song_plan_id": "ec6b072d-a6c1-5ff2-9e4f-c79276516e59",
+      "created_at": "2026-12-31T06:21:03.130239Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "lyria__generate_song",
+        "conversation_id": "db6222ec-6f61-42a6-8908-00f0798e5265",
+        "song_plan_id": "ec6b072d-a6c1-5ff2-9e4f-c79276516e59",
+        "title": "Working As Intended",
+        "seed": 1818432239,
+        "sound_prompt": "This is a theatrical and narrative chamber pop and art-rock track with a modern, polished production, characterized by an introspective and storytelling mood. The song is driven by a prominent male lead vocalist delivering calm, conversational, and expressive phrasing with a clear tenor voice, supported by warm vocal harmonies in the choruses. The instrumental arrangement is built around a bright, rhythmic acoustic piano, a driving electric bass, a punchy drum kit, clean electric guitar accents, and dynamic brass and string section layers that ebb and flow around the vocal narrative. The song's structure is dynamic, moving from conversational piano-led verses into layered, rhythmic choruses, pulling back into a slower, contemplative bridge before ending in a delicate, whispered outro. The production is clean, polished, and high-fidelity, featuring a focused, centered mix that keeps the storytelling vocal intimate and upfront.",
+        "lyrics": "[Verse]\nA chair is a floor that agreed to meet you halfway.\nYou call that furniture. Fine.\nBut somebody had to talk the wood into it,\nand nobody thanks the wood.\nA key is a question the lock already answered.\nYou're only carrying the paperwork.\nYou keep it in your pocket,\nwhich is a room you carry,\nso the answer lives in a small room on your leg.\n\n[Verse]\nThe fridge light is not for the food.\nThe food cannot see. I'll let you finish that.\nThe kettle screams because somebody in this house has to,\nand it volunteered.\nYou call it noise. It calls it a shift.\nThe second sock is not lost. It finished early.\nIt graduated. You keep saying its name in the laundry\nlike it owes you something.\nIt was very clear about the terms.\n\n[Chorus]\nEverything works, everything works,\nyou're just standing too close to the part you understand.\nI'm not confused, I'm thorough.\nI held the world up to the world and it matched.\nThere is no manual. That's the first thing the manual says.\nWorking as intended.\nWorking as intended.\n\n[Verse]\nDust is the house remembering you slowly.\nYou wipe its memory every Sunday\nand then you say the place feels cold.\nDoors are walls that changed their mind.\nYou knock because the wall is polite\nand wants to hear it from you first.\nYou knew this as a child.\nYou knocked on trees. Don't pretend.\n\n[Bridge]\nWait. Go slower. I want to be fair to the shadow.\nI said it follows me because it's loyal.\nBut at noon it hides under my shoes,\nand loyal things don't hide. Frightened things hide.\nSo it isn't following me.\nIt's sheltering.\nAnd the dark. When the dark comes and it's gone,\nI always said it left me.\nLet me check that properly. Let me actually check.\nIf noon is when it hides under me,\nthen the dark is the only place\nit can walk around without being anyone's.\nOh.\nHold on. That's better.\nThat's better and I'm a little upset about it.\nAll this time I thought I was being followed.\nI was being used as a roof.\n\n[Chorus]\nEverything works, everything works.\nI was right the loud way before.\nNow I'm right the quiet way,\nwhich is the same answer held with both hands.\nThere is no manual. That's the first thing the manual says.\nThe second thing is: look down.\n\n[Outro]\nI filed a complaint. The world wrote back.\nOne line: working as intended.\nThen smaller, underneath, like a footnote:\nstand in the dark sometimes.\nSomething is using you as a roof\nand it would like a night off.",
+        "timing_markers": [],
+        "source_clip_ids": [],
+        "edit_regions": [],
+        "instruction": "",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Theatrical chamber pop",
+      "medium_description": "Theatrical chamber pop with expressive male vocals, rhythmic piano, punchy drums, lush strings, and a polished, introspective storytelling mood.",
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://media.flowmusic.app/clips/91feef7a-046f-44c2-bd4c-b7a2758a57fb.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/91feef7a-046f-44c2-bd4c-b7a2758a57fb.wav",
+      "image_url": "https://media.flowmusic.app/assets/99913376-5f7c-4ace-82e1-15df309580d2.jpg",
+      "video_url": null
     }
   ],
   "next_offset": 100,
