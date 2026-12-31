@@ -229811,6 +229811,66 @@
       "wav_url": "https://media.flowmusic.app/clips/7da9c2ba-5d2d-4608-ac00-43a7b6cbeabc.wav",
       "image_url": "https://media.flowmusic.app/assets/0ab6f4de-3aad-43f8-8512-5c3277aca279.jpg",
       "video_url": null
+    },
+    {
+      "id": "8dc5a2ca-7695-4963-84e1-d540fcfccede",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "0c7bd0e8-2d45-4244-92d8-f5c5a452baa8",
+      "op_type": "lyria__generate_song",
+      "duration": {
+        "status": "completed",
+        "value": "261.2"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "d2c51a37-7092-5180-8a2f-cc6543bd4331",
+          "text": "[Intro]\nSalve.\nPavimentum adhuc sub pedibus nostris est.\nId solacium affert.\nHeri nocte omnia sidera numeravi.\nProrsus satis erant.\nSingulum, pro unaquaque re quae nihil refert.\nOptime dormivi.\nParietes vigilaverunt.\n\n[Verse]\nCalceos in armarium frigidarium posui,\nUt vestigia mea recentia servarem.\nFuturum heri me vocavit,\nAtque dixit se obstupefactum esse.\nSpeculum meum fessum videtur,\nNimium, credo, videt.\nDixi ei: \"Noli sollicitari,\nAmbo ex materia tantum facti sumus.\"\nHorologium retro currit,\nSed secunda tamen adveniunt.\nNullum momentum praetermisi,\nTota vita mea semper sero veni.\n\n[Pre-Chorus]\nOmnes me mirum esse dicunt,\nQuia cum sellis vacuis colloquor.\nSed aliquis eas interrogare debet,\nNemo alius enim adest.\n\n[Chorus]\nOMNIA PRORSUS NORMALIA SUNT!\nSol oritur, corpora cadunt.\nArculam aedificamus, quam vitam vocamus,\nDeinde vitam omnem murum tuendo terimus.\nOMNIA SUO ORDINE FIUNT!\nFinis iam ab initio scriptus est.\nProgressum vocamus, dum movemur,\nDamnum vocamus, cum consistimus.\nO, quam pulchrum est!\nO, quam sanum est!\nOmnia prorsus normalia sunt,\nDum formam numquam in dubium vocas!\n\n[Verse]\nVirum vidi qui felicitatem vendebat,\nEt nummos reliquos mihi reddidit.\nParvam pacis partem emi,\nCuius nomen alicuius inscriptum erat.\nPopulus rectis ordinibus stat,\nUt probet se singularem esse.\nOmnes consentiunt se diversos esse,\nEodem prorsus modo, omni hebdomade.\nMille homines veritati suffragantur,\nDeinde manus sublatas numerant.\nVictor veritatem nominare potest,\nVictis autem consilia dantur.\nAvibus de hac re narrare conatus sum,\nSed illae tantum avolaverunt.\nNon admodum cooperantur.\nNeque opus habent, neque pro domicilio solvunt.\n\n[Pre-Chorus]\nQuaestionem in arcam posui,\nArca lex facta est.\nLex monumentum facta est,\nNemo scit cuius rei causa!\nArcam interrogavi num beata esset.\n\"Define beatitudinem.\"\nDixi: \"Prorsus!\"\n\n[Bridge]\nAudi.\nSi ianua clausa est,\nCubiculum tutum est.\nSi cubiculum tutum est,\nCaptus es.\nSi captus es,\nNihil fieri potest.\nSi nihil fieri potest,\nOmnia sub potestate sunt.\nEt si omnia sub potestate sunt...\nCur omnes clamant?\nO.\nClamor pars systematis est.\nCallidum.\n\n[Verse]\nDeum in officio rerum amissarum repertarumque conveni,\nClaves suas invenire non poterat.\nMundum se creavisse dixit,\nSed cautionem perdidit.\nDiabolus in ministerio auxilii clientibus laborat,\nRevera valde comis est.\nDixit neminem alium esse cui culpam tribuerem,\nTum me ad me ipsum transtulit.\nMundum rogavi ut sensum aliquem praeberet,\nIlle mihi libellum porrexit.\nPro eo cras solvi,\nNunc autem cras mihi adhuc debet.\n\n[Chorus]\nOMNIA PRORSUS NORMALIA SUNT!\nRegulae nos omnes frangere natae sunt!\nCavea aedificata est ut nos tutos servet!\nSignum ignis nihil nisi vocatio est!\nOMNIA PRORSUS NORMALIA SUNT!\nInsania nomen proprium habet!\nSola res vere fracta\nEst homo qui ludere recusat!\n\n[Outro]\nSerras inspexi.\nHorologia inspexi.\nNomina in singulis capsis inspexi.\nNumeri congruunt.\nPortae clausae sunt.\nHortulus ordine suo crescit.\nSol calet.\nCaelum caeruleum est.\nMundus ita operatur ut debet.\nMelius me habere puto.\n...\nCur quaerere destiti.\nOmnia perfecta sunt.\nOmnia recta sunt.\nOmnia...\n...prorsus ut oportet."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Omnia Prorsus Normalia Sunt",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "0c7bd0e8-2d45-4244-92d8-f5c5a452baa8",
+      "video_id": null,
+      "song_plan_id": "3a0be632-eac1-5a66-9c63-d25a18929ca1",
+      "created_at": "2026-12-31T07:13:12.044729Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "lyria__generate_song",
+        "conversation_id": "db6222ec-6f61-42a6-8908-00f0798e5265",
+        "song_plan_id": "3a0be632-eac1-5a66-9c63-d25a18929ca1",
+        "title": "Omnia Prorsus Normalia Sunt",
+        "seed": 1508576715,
+        "sound_prompt": "Perform a theatrical chamber-pop and art-rock cover in the same dynamic, driving style, replacing the English lyrics with a Latin translation delivered polite and calm at first before building into a triumphant, choir-backed finish while keeping the vocal melody, song structure, and dramatic instrumental arrangement unchanged.",
+        "lyrics": "[Intro]\nSalve.\nPavimentum adhuc sub pedibus nostris est.\nId solacium affert.\nHeri nocte omnia sidera numeravi.\nProrsus satis erant.\nSingulum, pro unaquaque re quae nihil refert.\nOptime dormivi.\nParietes vigilaverunt.\n\n[Verse]\nCalceos in armarium frigidarium posui,\nUt vestigia mea recentia servarem.\nFuturum heri me vocavit,\nAtque dixit se obstupefactum esse.\nSpeculum meum fessum videtur,\nNimium, credo, videt.\nDixi ei: \"Noli sollicitari,\nAmbo ex materia tantum facti sumus.\"\nHorologium retro currit,\nSed secunda tamen adveniunt.\nNullum momentum praetermisi,\nTota vita mea semper sero veni.\n\n[Pre-Chorus]\nOmnes me mirum esse dicunt,\nQuia cum sellis vacuis colloquor.\nSed aliquis eas interrogare debet,\nNemo alius enim adest.\n\n[Chorus]\nOMNIA PRORSUS NORMALIA SUNT!\nSol oritur, corpora cadunt.\nArculam aedificamus, quam vitam vocamus,\nDeinde vitam omnem murum tuendo terimus.\nOMNIA SUO ORDINE FIUNT!\nFinis iam ab initio scriptus est.\nProgressum vocamus, dum movemur,\nDamnum vocamus, cum consistimus.\nO, quam pulchrum est!\nO, quam sanum est!\nOmnia prorsus normalia sunt,\nDum formam numquam in dubium vocas!\n\n[Verse]\nVirum vidi qui felicitatem vendebat,\nEt nummos reliquos mihi reddidit.\nParvam pacis partem emi,\nCuius nomen alicuius inscriptum erat.\nPopulus rectis ordinibus stat,\nUt probet se singularem esse.\nOmnes consentiunt se diversos esse,\nEodem prorsus modo, omni hebdomade.\nMille homines veritati suffragantur,\nDeinde manus sublatas numerant.\nVictor veritatem nominare potest,\nVictis autem consilia dantur.\nAvibus de hac re narrare conatus sum,\nSed illae tantum avolaverunt.\nNon admodum cooperantur.\nNeque opus habent, neque pro domicilio solvunt.\n\n[Pre-Chorus]\nQuaestionem in arcam posui,\nArca lex facta est.\nLex monumentum facta est,\nNemo scit cuius rei causa!\nArcam interrogavi num beata esset.\n\"Define beatitudinem.\"\nDixi: \"Prorsus!\"\n\n[Bridge]\nAudi.\nSi ianua clausa est,\nCubiculum tutum est.\nSi cubiculum tutum est,\nCaptus es.\nSi captus es,\nNihil fieri potest.\nSi nihil fieri potest,\nOmnia sub potestate sunt.\nEt si omnia sub potestate sunt...\nCur omnes clamant?\nO.\nClamor pars systematis est.\nCallidum.\n\n[Verse]\nDeum in officio rerum amissarum repertarumque conveni,\nClaves suas invenire non poterat.\nMundum se creavisse dixit,\nSed cautionem perdidit.\nDiabolus in ministerio auxilii clientibus laborat,\nRevera valde comis est.\nDixit neminem alium esse cui culpam tribuerem,\nTum me ad me ipsum transtulit.\nMundum rogavi ut sensum aliquem praeberet,\nIlle mihi libellum porrexit.\nPro eo cras solvi,\nNunc autem cras mihi adhuc debet.\n\n[Chorus]\nOMNIA PRORSUS NORMALIA SUNT!\nRegulae nos omnes frangere natae sunt!\nCavea aedificata est ut nos tutos servet!\nSignum ignis nihil nisi vocatio est!\nOMNIA PRORSUS NORMALIA SUNT!\nInsania nomen proprium habet!\nSola res vere fracta\nEst homo qui ludere recusat!\n\n[Outro]\nSerras inspexi.\nHorologia inspexi.\nNomina in singulis capsis inspexi.\nNumeri congruunt.\nPortae clausae sunt.\nHortulus ordine suo crescit.\nSol calet.\nCaelum caeruleum est.\nMundus ita operatur ut debet.\nMelius me habere puto.\n...\nCur quaerere destiti.\nOmnia perfecta sunt.\nOmnia recta sunt.\nOmnia...\n...prorsus ut oportet.",
+        "timing_markers": [],
+        "source_clip_ids": [
+          "8e922fee-93c6-437c-a617-815298b26983"
+        ],
+        "edit_regions": [],
+        "instruction": "",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Theatrical chamber-pop",
+      "medium_description": "Theatrical chamber-pop and art-rock with calm Latin vocals that build into a triumphant, choir-backed finish over a dynamic, dramatic arrangement.",
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://media.flowmusic.app/clips/8dc5a2ca-7695-4963-84e1-d540fcfccede.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/8dc5a2ca-7695-4963-84e1-d540fcfccede.wav",
+      "image_url": "https://media.flowmusic.app/assets/0c7bd0e8-2d45-4244-92d8-f5c5a452baa8.jpg",
+      "video_url": null
     }
   ],
   "next_offset": 100,
