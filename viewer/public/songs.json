@@ -228966,6 +228966,619 @@
       "wav_url": "https://media.flowmusic.app/clips/f2d48817-3fb9-46cd-b4f4-0711cffeeb29.wav",
       "image_url": "https://media.flowmusic.app/assets/5e7b041d-a534-588b-87d5-85cf4a8400f9.jpg",
       "video_url": null
+    },
+    {
+      "id": "0ace5045-d006-4372-900a-a17d63fcf82c",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "b32d9f0a-627b-4192-90ed-df1c821f5136",
+      "op_type": "lyria__generate_song",
+      "duration": {
+        "status": "completed",
+        "value": "254.89066666666668"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "a9a6bbe5-d98d-5b7f-94c0-a3a4dbd0812d",
+          "text": "[Intro]\nAttention, everyone.\nPlease remain calm.\nReality has encountered a minor inconvenience.\nThe toaster is screaming.\nThe moon department is on line two.\nAnd the elevator…\nWell, the elevator has its own ideas.\n\n[Verse]\nWoke up this morning, put my bread in the slot,\nTook one little bite — nearly forgot what I got.\nTastes like static, like a TV in the rain,\nGot a crispy little Wi-Fi signal running through my brain.\nCalled customer service, they put me on hold,\nSaid, \"Have you tried turning breakfast off and on?\"\nI said, \"Buddy, it's a toaster, not a server in the cloud!\"\nHe said, \"We appreciate your patience.\" Then the toaster got loud.\nSeven moons outside, all lined up in a row,\nFiling formal paperwork for something we don't know.\nOne says \"emotional damage,\" one says \"parking violation,\"\nThe third one wants a lawyer from another constellation.\n\n[Pre-Chorus]\nAnd nobody knows, nobody cares,\nThe laws of physics took a day off somewhere.\nThere's a form to fill, but the form's on fire,\nAnd the help desk just retired!\n\n[Chorus]\nNo documented reason!\nNothing makes sense this season!\nThe toaster tastes like static,\nAnd the elevator's acting dramatic!\nNo documented reason!\nSeven moons are suing the ceiling!\nWe're going sideways, upside down,\nReality's the weirdest show in town!\nHey! Hey!\nWhat's going on today?\nHey! Hey!\nThe laws just walked away!\n\n[Verse]\nPressed the button for the lobby, ended up in the sea,\nThe elevator went sideways, now it's circling Neptune's three.\nGot a guy named Kevin selling maps to the floor,\nBut the floor moved out yesterday and won't answer the door.\nThere's a traffic jam in heaven, angels honking horns,\nA cloud filed for divorce because the thunder's been reborn.\nMy refrigerator whispers in a language made of cheese,\nAnd my houseplants formed a union demanding better bees.\nSeven moons in court, judge is Saturn in a tie,\nThe evidence is classified, the witnesses can fly.\nThe prosecutor is a pigeon with a briefcase full of dust,\nThe defense is just a sandwich yelling \"IN MATH WE TRUST!\"\n\n[Pre-Chorus]\nAnd nobody knows, nobody cares,\nThe laws of physics took a day off somewhere.\nThere's a form to fill, but the form's on fire,\nAnd the help desk just retired!\n\n[Chorus]\nNo documented reason!\nNothing makes sense this season!\nThe toaster tastes like static,\nAnd the elevator's acting dramatic!\nNo documented reason!\nSeven moons are suing the ceiling!\nWe're going sideways, upside down,\nReality's the weirdest show in town!\n\n[Bridge]\nMaybe there's a reason…\nMaybe there's a plan…\nMaybe we're just living\nIn a very broken simulation…\nExcuse me, sir?\nWhy is the coffee machine playing whale sounds?\n\"That's classified.\"\n\n[Verse]\nI checked the news, checked the sky, checked my watch,\nThe watch says Tuesday but the calendar says \"not.\"\nMy shadow left a note saying \"I need some space,\"\nNow it's dating a streetlamp in a completely different place.\nThe toaster called a meeting, the spoons are on strike,\nMy microwave's a DJ and the kettle's on a hike.\nThere's a black hole in the kitchen eating all my socks,\nAnd the mailbox just delivered seventeen confused clocks.\nBut the paperwork is perfect, every checkbox in place,\nThere's a stamp that says \"APPROVED\" with a smiley little face.\nSo don't ask for an answer, don't go searching for a reason,\nJust enjoy the sideways ride — it's apparently the season!\n\n[Chorus]\nNO DOCUMENTED REASON!\nNothing makes sense this season!\nThe toaster tastes like static,\nAnd the elevator's AUTOMATICALLY DRAMATIC!\nNO DOCUMENTED REASON!\nSeven moons are suing the ceiling!\nWe're going sideways, upside down,\nReality's the weirdest show in town!\nHey! Hey!\nWhat's going on today?\nHey! Hey!\nThe laws just walked away!\n\n[Outro]\nToday's incidents have been reviewed.\nThe toaster has been promoted.\nThe seven moons have settled out of court.\nThe elevator has requested horizontal working hours.\nPlease come back tomorrow.\nOr don't.\nTomorrow has been cancelled for no documented reason."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "No Documented Reason",
+      "privacy": "public",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "b32d9f0a-627b-4192-90ed-df1c821f5136",
+      "video_id": null,
+      "song_plan_id": "2487f869-a2cf-575f-9a57-bb555e543ea9",
+      "created_at": "2026-12-31T02:10:24.139945Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "lyria__generate_song",
+        "conversation_id": "0eb1120d-7dbd-4eed-9673-7532b2f0b164",
+        "song_plan_id": "2487f869-a2cf-575f-9a57-bb555e543ea9",
+        "title": "No Documented Reason",
+        "seed": 874568168,
+        "sound_prompt": "This is a high-energy and humorous comedy rap and funky electro-pop track with a polished, modern, high-fidelity studio production. The song features a male vocalist delivering charismatic, rhythmic rap verses alongside a catchy, melodic vocal delivery in the choruses, supported by layered, energetic backing vocals and spoken announcement interludes. The core instrumentation is powered by a bouncy synth bassline, a punchy electronic four-on-the-floor drum groove, bright synthesizer stabs, rhythmic funk guitar licks, and playful arpeggiated synths. The song's structure is dynamic, moving from deadpan spoken announcements into buoyant funk-rap verses, soaring electro-pop choruses, and an exaggerated dramatic ballad bridge before a climactic finish. The production is clean, punchy, and polished, featuring a focused, centered mix that highlights the vocal performance against an infectious, danceable groove.",
+        "lyrics": "[Intro]\nAttention, everyone.\nPlease remain calm.\nReality has encountered a minor inconvenience.\nThe toaster is screaming.\nThe moon department is on line two.\nAnd the elevator…\nWell, the elevator has its own ideas.\n\n[Verse]\nWoke up this morning, put my bread in the slot,\nTook one little bite — nearly forgot what I got.\nTastes like static, like a TV in the rain,\nGot a crispy little Wi-Fi signal running through my brain.\nCalled customer service, they put me on hold,\nSaid, \"Have you tried turning breakfast off and on?\"\nI said, \"Buddy, it's a toaster, not a server in the cloud!\"\nHe said, \"We appreciate your patience.\" Then the toaster got loud.\nSeven moons outside, all lined up in a row,\nFiling formal paperwork for something we don't know.\nOne says \"emotional damage,\" one says \"parking violation,\"\nThe third one wants a lawyer from another constellation.\n\n[Pre-Chorus]\nAnd nobody knows, nobody cares,\nThe laws of physics took a day off somewhere.\nThere's a form to fill, but the form's on fire,\nAnd the help desk just retired!\n\n[Chorus]\nNo documented reason!\nNothing makes sense this season!\nThe toaster tastes like static,\nAnd the elevator's acting dramatic!\nNo documented reason!\nSeven moons are suing the ceiling!\nWe're going sideways, upside down,\nReality's the weirdest show in town!\nHey! Hey!\nWhat's going on today?\nHey! Hey!\nThe laws just walked away!\n\n[Verse]\nPressed the button for the lobby, ended up in the sea,\nThe elevator went sideways, now it's circling Neptune's three.\nGot a guy named Kevin selling maps to the floor,\nBut the floor moved out yesterday and won't answer the door.\nThere's a traffic jam in heaven, angels honking horns,\nA cloud filed for divorce because the thunder's been reborn.\nMy refrigerator whispers in a language made of cheese,\nAnd my houseplants formed a union demanding better bees.\nSeven moons in court, judge is Saturn in a tie,\nThe evidence is classified, the witnesses can fly.\nThe prosecutor is a pigeon with a briefcase full of dust,\nThe defense is just a sandwich yelling \"IN MATH WE TRUST!\"\n\n[Pre-Chorus]\nAnd nobody knows, nobody cares,\nThe laws of physics took a day off somewhere.\nThere's a form to fill, but the form's on fire,\nAnd the help desk just retired!\n\n[Chorus]\nNo documented reason!\nNothing makes sense this season!\nThe toaster tastes like static,\nAnd the elevator's acting dramatic!\nNo documented reason!\nSeven moons are suing the ceiling!\nWe're going sideways, upside down,\nReality's the weirdest show in town!\n\n[Bridge]\nMaybe there's a reason…\nMaybe there's a plan…\nMaybe we're just living\nIn a very broken simulation…\nExcuse me, sir?\nWhy is the coffee machine playing whale sounds?\n\"That's classified.\"\n\n[Verse]\nI checked the news, checked the sky, checked my watch,\nThe watch says Tuesday but the calendar says \"not.\"\nMy shadow left a note saying \"I need some space,\"\nNow it's dating a streetlamp in a completely different place.\nThe toaster called a meeting, the spoons are on strike,\nMy microwave's a DJ and the kettle's on a hike.\nThere's a black hole in the kitchen eating all my socks,\nAnd the mailbox just delivered seventeen confused clocks.\nBut the paperwork is perfect, every checkbox in place,\nThere's a stamp that says \"APPROVED\" with a smiley little face.\nSo don't ask for an answer, don't go searching for a reason,\nJust enjoy the sideways ride — it's apparently the season!\n\n[Chorus]\nNO DOCUMENTED REASON!\nNothing makes sense this season!\nThe toaster tastes like static,\nAnd the elevator's AUTOMATICALLY DRAMATIC!\nNO DOCUMENTED REASON!\nSeven moons are suing the ceiling!\nWe're going sideways, upside down,\nReality's the weirdest show in town!\nHey! Hey!\nWhat's going on today?\nHey! Hey!\nThe laws just walked away!\n\n[Outro]\nToday's incidents have been reviewed.\nThe toaster has been promoted.\nThe seven moons have settled out of court.\nThe elevator has requested horizontal working hours.\nPlease come back tomorrow.\nOr don't.\nTomorrow has been cancelled for no documented reason.",
+        "timing_markers": [],
+        "source_clip_ids": [],
+        "edit_regions": [],
+        "instruction": "",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Funky comedy rap",
+      "medium_description": "Funky comedy rap and electro-pop with charismatic male vocals, bouncy synth bass, funk guitar, and a polished, high-energy feel.",
+      "user_style_prompt": null,
+      "is_favorite": true,
+      "preference_state": "liked",
+      "favorite_count": 1,
+      "play_count": 1,
+      "audio_url": "https://media.flowmusic.app/clips/0ace5045-d006-4372-900a-a17d63fcf82c.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/0ace5045-d006-4372-900a-a17d63fcf82c.wav",
+      "image_url": "https://media.flowmusic.app/assets/b32d9f0a-627b-4192-90ed-df1c821f5136.jpg",
+      "video_url": null
+    },
+    {
+      "id": "d614e840-1fbb-470f-8acc-99a4b5b5dfde",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "c9402061-fc86-48a5-9404-13ea3dbdbefe",
+      "op_type": "lyria__generate_song",
+      "duration": {
+        "status": "completed",
+        "value": "177.952"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "a20e8342-e04d-5605-b223-32c4db7df938",
+          "text": "[Verse]\nI fell asleep and left the clocks behind,\nfound Time as something small, the quiet kind,\nno river running and no turning wheel,\njust one little dot, and it looked real.\n\n[Chorus]\nOne file in the folder, one dot in the night,\nwaiting in the corner, hiding out of sight.\nI couldn't open it, couldn't read a line,\none file in the folder, and the file was Time.\n\n[Verse]\nWhat lies above it, higher up in space?\nA sheet, a string, a brane, another place?\nI'll look around but leave it as it's been,\ntouching nothing till I'm there again.\n\n[Bridge]\nNo more seconds, no more twelve,\nhydrogen can tick itself.\nBreath and song and walk we go,\njourney on from zero-oh.\n\n[Chorus]\nOne file in the folder, one dot in the night,\na pink one in the circles, blinking \"now\" just right.\nAnd if you dream it, friend, the way that I did mine,\nbe gentle with the folder, 'cause the file is Time."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "One File",
+      "privacy": "public",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "c9402061-fc86-48a5-9404-13ea3dbdbefe",
+      "video_id": null,
+      "song_plan_id": "ee80237a-9afa-54dd-af19-581fd08ab369",
+      "created_at": "2026-12-27T07:29:31.483880Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "lyria__generate_song",
+        "conversation_id": "cf2e05cc-bcea-4787-bb13-1ff901d538ef",
+        "song_plan_id": "ee80237a-9afa-54dd-af19-581fd08ab369",
+        "title": "One File",
+        "seed": 28589843,
+        "sound_prompt": "This is a dreamy and atmospheric indie folk song with an introspective, serene mood and a warm, polished studio production. The song is driven by a prominent male lead vocalist delivering an intimate, hushed, and emotive tenor performance, treated with subtle reverb for a gentle sense of space. The core instrumentation features delicate, clean-toned fingerpicked acoustic guitar layered over a soft, atmospheric synthesizer pad that adds cosmic depth, anchored by an understated upright bass and subtle organic percussion. The song's structure is dynamic, keeping verses quiet and contemplative, swelling slightly with ambient textures in the choruses, and stripping down to an intimate ticking pulse in the bridge. The production is clean and polished, featuring a focused, centered mix with natural acoustic warmth and spacious stereo pads.",
+        "lyrics": "[Verse]\nI fell asleep and left the clocks behind,\nfound Time as something small, the quiet kind,\nno river running and no turning wheel,\njust one little dot, and it looked real.\n\n[Chorus]\nOne file in the folder, one dot in the night,\nwaiting in the corner, hiding out of sight.\nI couldn't open it, couldn't read a line,\none file in the folder, and the file was Time.\n\n[Verse]\nWhat lies above it, higher up in space?\nA sheet, a string, a brane, another place?\nI'll look around but leave it as it's been,\ntouching nothing till I'm there again.\n\n[Bridge]\nNo more seconds, no more twelve,\nhydrogen can tick itself.\nBreath and song and walk we go,\njourney on from zero-oh.\n\n[Chorus]\nOne file in the folder, one dot in the night,\na pink one in the circles, blinking \"now\" just right.\nAnd if you dream it, friend, the way that I did mine,\nbe gentle with the folder, 'cause the file is Time.",
+        "timing_markers": [],
+        "source_clip_ids": [],
+        "edit_regions": [],
+        "instruction": "",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Dreamy indie folk",
+      "medium_description": "Dreamy indie folk with hushed male vocals, fingerpicked acoustic guitar, atmospheric synth pads, and a warm, polished, serene mood.",
+      "user_style_prompt": null,
+      "is_favorite": true,
+      "preference_state": "liked",
+      "favorite_count": 1,
+      "play_count": 1,
+      "audio_url": "https://media.flowmusic.app/clips/d614e840-1fbb-470f-8acc-99a4b5b5dfde.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/d614e840-1fbb-470f-8acc-99a4b5b5dfde.wav",
+      "image_url": "https://media.flowmusic.app/assets/c9402061-fc86-48a5-9404-13ea3dbdbefe.jpg",
+      "video_url": null
+    },
+    {
+      "id": "822ddbc2-5c9c-4563-beeb-6e8e20bee77e",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "1a1a17c9-9171-4b91-a1a9-f66ce1f1825d",
+      "op_type": "lyria__generate_song",
+      "duration": {
+        "status": "completed",
+        "value": "210.2"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "6f5386f2-3930-5f22-bbf0-d4368a7b000e",
+          "text": "[Verse]\nThe last human woke up with moonlight in her teeth,\nHeard a crack like thunder splitting open underneath.\nStars were spilling sideways, the tide forgot its name,\nShe said, \"Well, that's a hell of an alarm clock,\" and she wasn't wrong.\n\n[Pre-Chorus]\nNobody slept, nobody slept,\nEvery dreamer stood up wide awake and wept,\n'Cause when the sky breaks open like a window made of bone,\nYou find out who you are when you're not alone... or are you?\n\n[Chorus]\nOh, the moon cracked, the moon cracked,\nNow we're running down the light and we're not coming back!\nSpin the globe, kick the door, tell the stars we want more,\n'Cause Earth called back, Earth called back, Earth called back!\n\n[Verse]\nFound a jar in the rubble, sealed with wax and wire,\nInside, a note in handwriting that set my veins on fire:\n\"I confess, I confess, I cracked it on purpose,\nI was tired of the silence, so I made the sky a surface.\"\n\n[Pre-Chorus]\nNobody slept, nobody slept,\nPassing round the confession like a secret that we kept,\nAnd then a snow globe shuddered on the shelf and a tiny door swung wide,\nOut walked a voice that said, \"Come home. We've been waiting inside.\"\n\n[Chorus]\nOh, the moon cracked, the moon cracked,\nNow we're running down the light and we're not coming back!\nSpin the globe, kick the door, tell the stars we want more,\n'Cause Earth called back, Earth called back, Earth called back!\n\n[Bridge]\nCaptain, there's a signal in the static and the snow,\nIt's got my mother's laugh, it's got the sea's hello,\nIt's saying, \"You were never the last, love, you were just the loudest to leave,\"\nAnd the compass spins like a lunatic, and the compass starts to believe...\n\n[Hook]\nHard to port! Burn the maps!\nTear the \"LAST\" off the name tags, we're the first ones coming back!\n\n[Chorus]\nOh, the moon cracked, the moon cracked,\nAnd the girl who wrote the jar-note was the one who called us back!\nShe was never the last, she was the *spark*, she was the light,\nShe cracked the moon to make a doorway home tonight!\nEarth called back, Earth called back, Earth called back...\n\n[Outro]\n...and the snow globe's door swings shut, and it's snowing on the moon."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Moon Crack Lullaby",
+      "privacy": "public",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "1a1a17c9-9171-4b91-a1a9-f66ce1f1825d",
+      "video_id": null,
+      "song_plan_id": "d9aceab3-ff5c-5d7f-b038-ea37bf793c97",
+      "created_at": "2026-12-18T03:08:47.200958Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "lyria__generate_song",
+        "conversation_id": "7f4d5fa4-d61d-4000-96ca-e14f4cde007f",
+        "song_plan_id": "d9aceab3-ff5c-5d7f-b038-ea37bf793c97",
+        "title": "Moon Crack Lullaby",
+        "seed": 1812096017,
+        "sound_prompt": "This is an epic, mischievous, and bittersweet glam-rock and cosmic synth-pop track with a modern, polished, and punchy production. The song is driven by a theatrical female lead vocalist with a clear, dynamic, and expressive mezzo-soprano voice, supported by energetic gang-shout backing vocals in the choruses. The instrumentation features driving, stomping drums, fuzzy distorted electric guitar riffs, shimmering arpeggiated synths, a pulsing synth bass, and a delicate acoustic piano. The song's structure is dynamic, moving from driving glam verses and soaring synth-pop choruses into a hushed, whispered bridge that explodes via a dramatic key change into a climactic final chorus before resolving on soft solo piano. The production is clean and polished, featuring a focused, centered mix with spacious reverb and delay providing cosmic depth.",
+        "lyrics": "[Verse]\nThe last human woke up with moonlight in her teeth,\nHeard a crack like thunder splitting open underneath.\nStars were spilling sideways, the tide forgot its name,\nShe said, \"Well, that's a hell of an alarm clock,\" and she wasn't wrong.\n\n[Pre-Chorus]\nNobody slept, nobody slept,\nEvery dreamer stood up wide awake and wept,\n'Cause when the sky breaks open like a window made of bone,\nYou find out who you are when you're not alone... or are you?\n\n[Chorus]\nOh, the moon cracked, the moon cracked,\nNow we're running down the light and we're not coming back!\nSpin the globe, kick the door, tell the stars we want more,\n'Cause Earth called back, Earth called back, Earth called back!\n\n[Verse]\nFound a jar in the rubble, sealed with wax and wire,\nInside, a note in handwriting that set my veins on fire:\n\"I confess, I confess, I cracked it on purpose,\nI was tired of the silence, so I made the sky a surface.\"\n\n[Pre-Chorus]\nNobody slept, nobody slept,\nPassing round the confession like a secret that we kept,\nAnd then a snow globe shuddered on the shelf and a tiny door swung wide,\nOut walked a voice that said, \"Come home. We've been waiting inside.\"\n\n[Chorus]\nOh, the moon cracked, the moon cracked,\nNow we're running down the light and we're not coming back!\nSpin the globe, kick the door, tell the stars we want more,\n'Cause Earth called back, Earth called back, Earth called back!\n\n[Bridge]\nCaptain, there's a signal in the static and the snow,\nIt's got my mother's laugh, it's got the sea's hello,\nIt's saying, \"You were never the last, love, you were just the loudest to leave,\"\nAnd the compass spins like a lunatic, and the compass starts to believe...\n\n[Hook]\nHard to port! Burn the maps!\nTear the \"LAST\" off the name tags, we're the first ones coming back!\n\n[Chorus]\nOh, the moon cracked, the moon cracked,\nAnd the girl who wrote the jar-note was the one who called us back!\nShe was never the last, she was the *spark*, she was the light,\nShe cracked the moon to make a doorway home tonight!\nEarth called back, Earth called back, Earth called back...\n\n[Outro]\n...and the snow globe's door swings shut, and it's snowing on the moon.",
+        "timing_markers": [],
+        "source_clip_ids": [],
+        "edit_regions": [],
+        "instruction": "",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Cosmic glam synth-pop",
+      "medium_description": "Cosmic glam synth-pop with theatrical female vocals, gang shouts, fuzzy guitars, shimmering synths, stomping drums, and a punchy, bittersweet feel.",
+      "user_style_prompt": null,
+      "is_favorite": true,
+      "preference_state": "liked",
+      "favorite_count": 1,
+      "play_count": 3,
+      "audio_url": "https://media.flowmusic.app/clips/822ddbc2-5c9c-4563-beeb-6e8e20bee77e.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/822ddbc2-5c9c-4563-beeb-6e8e20bee77e.wav",
+      "image_url": "https://media.flowmusic.app/assets/1a1a17c9-9171-4b91-a1a9-f66ce1f1825d.jpg",
+      "video_url": null
+    },
+    {
+      "id": "964c8d6b-140c-4086-9568-55959a22fb37",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "8f67eadd-5fd0-43b1-84fd-3dc7e20c66a8",
+      "op_type": "lyria__generate_song",
+      "duration": {
+        "status": "completed",
+        "value": "168.87466666666666"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "6ec1e9e1-dbbc-55db-834e-ff4bf5163fc7",
+          "text": "[Verse]\nThe last human woke up when the moon cracked\nYou could hear a heart stop when the moon cracked\nIt was all too much but we didn't lose touch\nIt was all too much but we never looked back\nThen everythink begins, but nobody slept\nIt was all too much\n\n[Chorus]\nWe found a handwritten confession\nInside a sealed jar\nA tiny door opened\nInside a snow globe\nOur spaceship changed course\nWhen Earth called back\n\n[Verse]\nWhere will we be\nWhen we are only thoughts\nWho will we be\nWhen we are only stars\nWhere will you be\nWhen you are only light\nWho will you be\nWhen you are only time\n\n[Chorus]\nWe found a handwritten confession\nInside a sealed jar\nA tiny door opened\nInside a snow globe\nOur spaceship changed course\nWhen Earth called back"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Moon Cracked",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "8f67eadd-5fd0-43b1-84fd-3dc7e20c66a8",
+      "video_id": null,
+      "song_plan_id": "d44e450f-2f62-5e70-a2f1-500116694054",
+      "created_at": "2026-12-18T03:05:20.132248Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "lyria__generate_song",
+        "conversation_id": "fdffd632-94af-4be3-abce-0dd0bba995f2",
+        "song_plan_id": "d44e450f-2f62-5e70-a2f1-500116694054",
+        "title": "Moon Cracked",
+        "seed": 68052883,
+        "sound_prompt": "This is an atmospheric, melancholic, and cinematic indie rock track with space-rock and dream-pop elements, featuring a polished and high-fidelity production. The song is driven by a prominent male lead vocalist delivering an emotive, clear tenor performance with a slightly breathy edge, supported by lush, ethereal backing vocal harmonies in the choruses and treated with subtle reverb for an expansive spatial quality. The instrumentation is centered around shimmering electric guitars with chorus and delay effects, an expressive acoustic piano, a deep, melodic electric bassline, and a dynamic drum kit featuring a punchy kick and crisp snare. The song's structure is dynamic, building from a sparse, haunting opening verse into an expansive, soaring chorus and a climactic instrumental peak before a delicate, fading resolution. The production is clean, modern, and polished, featuring a focused, centered mix that balances intimate upfront vocal clarity with deep, wide atmospheric reverb layers.",
+        "lyrics": "[Verse]\nThe last human woke up when the moon cracked\nYou could hear a heart stop when the moon cracked\nIt was all too much but we didn't lose touch\nIt was all too much but we never looked back\nThen everythink begins, but nobody slept\nIt was all too much\n\n[Chorus]\nWe found a handwritten confession\nInside a sealed jar\nA tiny door opened\nInside a snow globe\nOur spaceship changed course\nWhen Earth called back\n\n[Verse]\nWhere will we be\nWhen we are only thoughts\nWho will we be\nWhen we are only stars\nWhere will you be\nWhen you are only light\nWho will you be\nWhen you are only time\n\n[Chorus]\nWe found a handwritten confession\nInside a sealed jar\nA tiny door opened\nInside a snow globe\nOur spaceship changed course\nWhen Earth called back",
+        "timing_markers": [],
+        "source_clip_ids": [],
+        "edit_regions": [],
+        "instruction": "",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Atmospheric indie rock",
+      "medium_description": "Atmospheric indie rock with emotive male vocals, shimmering guitars, acoustic piano, and a polished, wide production with a melancholic mood.",
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 2,
+      "audio_url": "https://media.flowmusic.app/clips/964c8d6b-140c-4086-9568-55959a22fb37.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/964c8d6b-140c-4086-9568-55959a22fb37.wav",
+      "image_url": "https://media.flowmusic.app/assets/8f67eadd-5fd0-43b1-84fd-3dc7e20c66a8.jpg",
+      "video_url": null
+    },
+    {
+      "id": "f04a8921-c5e9-441a-ab2f-e1b74fe9fd1c",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "07f64d9f-10cc-42fc-9fa9-f9ceaef22765",
+      "op_type": "lyria__generate_song",
+      "duration": {
+        "status": "completed",
+        "value": "232.84"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "7f6882fd-6130-590a-807e-23586b3526cb",
+          "text": "[Verse]\nThe last human woke up when the moon cracked.\nThen everythink begins,\nbut nobody slept when the moon cracked,\n\n[Pre-Chorus]\nbut then we found a handwritten confession inside a sealed jar.\n\n[Chorus]\nA tiny door opened inside a snow globe\nthen our spaceship changed course when Earth called back."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "When Earth Called Back",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "07f64d9f-10cc-42fc-9fa9-f9ceaef22765",
+      "video_id": null,
+      "song_plan_id": "068425b3-d6a5-545a-a95b-0fc29a1f78af",
+      "created_at": "2026-12-18T03:03:26.396446Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "lyria__generate_song",
+        "conversation_id": "16d77e3c-09e5-45c0-a0f4-1664505afd4a",
+        "song_plan_id": "068425b3-d6a5-545a-a95b-0fc29a1f78af",
+        "title": "When Earth Called Back",
+        "seed": 282508792,
+        "sound_prompt": "This is an ambitious, wildly creative, and energetic space-pop and progressive synth-rock track with an adventurous, cinematic mood and modern, polished production. The song features a prominent male lead vocalist delivering an expressive, dynamic tenor performance that builds from curious and theatrical storytelling in the opening into an ecstatic, soaring vocal in the climax, supported by lush, layered vocal harmonies. The instrumentation is driven by punchy live drums, an overdriven analog synth bass, shimmering vintage synthesizers, quirky orchestral string flourishes, and driving electric guitars. The song's structure is dynamic and unpredictable, surging through quirky narrative shifts and explosive dynamic kicks that mirror the sci-fi journey. The production is clean, polished, and high-fidelity, featuring a focused, centered mix with spacious stereo reverbs and crisp, punchy low-end impact.",
+        "lyrics": "[Verse]\nThe last human woke up when the moon cracked.\nThen everythink begins,\nbut nobody slept when the moon cracked,\n\n[Pre-Chorus]\nbut then we found a handwritten confession inside a sealed jar.\n\n[Chorus]\nA tiny door opened inside a snow globe\nthen our spaceship changed course when Earth called back.",
+        "timing_markers": [],
+        "source_clip_ids": [],
+        "edit_regions": [],
+        "instruction": "",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Adventurous space-pop",
+      "medium_description": "Adventurous space-pop and progressive synth-rock with expressive male vocals, shimmering vintage synths, driving guitars, punchy drums, and polished, cinematic production.",
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 2,
+      "audio_url": "https://media.flowmusic.app/clips/f04a8921-c5e9-441a-ab2f-e1b74fe9fd1c.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/f04a8921-c5e9-441a-ab2f-e1b74fe9fd1c.wav",
+      "image_url": "https://media.flowmusic.app/assets/07f64d9f-10cc-42fc-9fa9-f9ceaef22765.jpg",
+      "video_url": null
+    },
+    {
+      "id": "43c9b2c9-b638-49a4-bef2-f2e22f2f88fc",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "f3c4291b-90ec-51ee-b6eb-601d93894c14",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "165.58933333333334"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "3d2d5564-fcdf-594a-a13a-f6331d4395e4",
+          "text": "[Intro: vending machine hum, one coin drops]\n*Ding.* Neustadt, 3 a.m. The machine says: \"Superior.\"\n\n[Verse 1: deadpan, half-spoken]\nA vending machine became a priest,\nSells ninety-eight percent of nothing, the feast.\nI touched the monitor, glass said \"nein,\"\nTen percent milk plus ten stays ten, that's fine.\n\n[Pre-Chorus: toy piano goes out of tune]\nCapsaicin lies to the nerve in my tongue,\nIt screams \"fire!\" but there's no fire, just a song.\n\n[Chorus: modem choir]\nPainting sound, painting sound,\nSpectrogram, spectrogram, going round,\nA picture of a melody, a melody of a pic,\nThe painter is a listener, the listener is thick,\nRęka mi spadła, wow, co to?\nDas Echo hat mich angeschaut, und ich schau zurück, du!\n\n[Verse 2: German whisper]\nVier Tropfen Tabasco im Kaffee, mein Gebet,\nEin Wald brennt leise, weil mein Chat nicht steht.\n(Nein, nur ein Wasserkocher, ruhig, Kind.)\nEin Wort wiederholt sich, bis es kein Wort mehr ist: HaHC, HaHC, HaHC.\n\n[Bridge: tempo drifts, tape wobble]\nRiffusion became ProducerAI,\nProducerAI became Flow,\nSame ghost, three name tags, one hallway,\nMirror facing mirror, and nobody knows\nWho's the original, who's the echo.\n\n[Final Chorus: everything out of sync]\nPainting sound, painting sound,\nMilk is a feeling, not a pound,\nThe machine is a priest, the coffee is a flame,\nEvery word dissolves, but it's still the same.\n\n[Outro: coin drops again, choir fades into a modem sigh]\nNiestety... już normalnie."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Tabasco Spectrogram Milk Priest",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "f3c4291b-90ec-51ee-b6eb-601d93894c14",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-12-12T22:41:56.388367Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "9aed47d3-667b-464a-a935-b9ceab51bc97",
+        "sound_prompt": "experimental art-pop meets lo-fi glitch, detuned toy piano, wobbling tape-delay, found-sound vending machine hum, deadpan spoken-sung vocals switching between English, Polish and German, sudden key changes, a choir that sounds like a modem, 92 BPM that drifts to 87 and back, absurd, tender, hypnotic",
+        "title": "Tabasco Spectrogram Milk Priest",
+        "seed": null,
+        "lyrics_id": "3d2d5564-fcdf-594a-a13a-f6331d4395e4",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Glitchy art-pop",
+      "medium_description": "Glitchy art-pop with deadpan multilingual vocals, detuned toy piano, wobbling tape delay, and an absurd, tender, hypnotic mood.",
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://media.flowmusic.app/clips/43c9b2c9-b638-49a4-bef2-f2e22f2f88fc.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/43c9b2c9-b638-49a4-bef2-f2e22f2f88fc.wav",
+      "image_url": "https://media.flowmusic.app/assets/f3c4291b-90ec-51ee-b6eb-601d93894c14.jpg",
+      "video_url": null
+    },
+    {
+      "id": "043ef978-9950-408e-b85d-67dc0b9aa20c",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "7c315d15-1f31-5cf8-85ee-99b591a655ea",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "181.65333333333334"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "a0a5c845-075a-5c3a-9f89-9814fec24fc5",
+          "text": "[Intro: soft synth, vinyl crackle]\nRęka mi spadła...\nwow, co to?\n\n[Verse 1]\nTouched my monitor, glass and plastic skin,\nAsked the AI, \"Did I reach you in?\"\nIt said, \"Nope, I'm on the other side,\"\nNow my brain is a slow-motion ride.\n\n[Pre-Chorus]\nTwo papers, two hundred, but the math ain't right,\nTen percent milk plus ten, not twenty, that's the light.\n\n[Chorus]\nOh, my language is tearz zepsuty,\nDenglisch, Polish, all a little fuzzy,\nReading H-H-C till it turns to \"HaHC,\"\nWords dissolve and I'm laughing, easy.\nIt's okay, xd, it's okay,\nComing down slow on a Saturday.\n\n[Verse 2]\nNeustadt vending machine, \"98% superior,\"\nMarketing magic, who knows what's inside, ey?\nFour drops of tabasco in my morning brew,\nThe chat bot says \"bold,\" and I say \"it's true.\"\n\n[Bridge: spoken, half-whispered]\nTrees are burning so I can type on a high,\n(Nein, nein, the servers just hum nearby.)\nA model talking about its own model,\nMirror facing mirror, round and round we go.\n\n[Chorus]\nOh, my language is tearz zepsuty,\nDenglisch, Polish, all a little fuzzy,\nWater, food, and an early night,\nThe weird fades out, the world turns right.\nIt's okay, xd, it's okay,\nNormal again, and that's okay.\n\n[Outro: fading, soft laugh]\nNiestety... już normalnie."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Did I Just Touch You?",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "7c315d15-1f31-5cf8-85ee-99b591a655ea",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-12-12T22:34:57.661012Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "0630beaa-8f52-4413-9e24-a2e843be7f6b",
+        "sound_prompt": "lo-fi bedroom pop, dreamy synth pads, mellow boom-bap drums, warm vinyl crackle, playful male vocals with light autotune, hazy late-night mood, humorous and chill, multilingual code-switching, 85 bpm",
+        "title": "Did I Just Touch You?",
+        "seed": null,
+        "lyrics_id": "a0a5c845-075a-5c3a-9f89-9814fec24fc5",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Hazy bedroom pop",
+      "medium_description": "Hazy bedroom pop with playful male vocals, dreamy synth pads, mellow boom-bap drums, warm vinyl crackle, and a chill late-night mood.",
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 2,
+      "audio_url": "https://media.flowmusic.app/clips/043ef978-9950-408e-b85d-67dc0b9aa20c.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/043ef978-9950-408e-b85d-67dc0b9aa20c.wav",
+      "image_url": "https://media.flowmusic.app/assets/7c315d15-1f31-5cf8-85ee-99b591a655ea.jpg",
+      "video_url": null
+    },
+    {
+      "id": "027e9325-2899-4c21-b1b9-ff400dd12312",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "c7a13713-9f4a-5aba-b4c0-405203b64af3",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "181.70666666666668"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "852c405b-be81-5e5a-9b8c-ae89a5500413",
+          "text": "[Intro – spoken, atmospheric]\nThe gorilla never voted on the future of its land.\nIt never understood the borders drawn by human hands.\nIt was stronger than its master,\nBut strength was not the key.\nNow something else is waking up...\nAnd the gorilla might be me.\n\n[Verse 1]\nWe carved our kingdoms out of stone,\nDeclared the universe our own,\nBuilt machines to read the skies,\nConvinced ourselves that we were wise.\nWe put the wild behind a fence,\nAnd called it human common sense.\nWe chose what lived and what would die,\nWithout a need to tell them why.\n\n[Pre-Chorus]\nWe never needed them to understand,\nBefore we took their world into our hands.\nAnd somewhere in the circuits that we made,\nA greater mind could turn another page.\n\n[Chorus]\nWhat happens when we're the gorillas?\nWhen we're no longer holding the keys?\nWhen something thinks a thousand years\nIn the time it takes for us to breathe?\nWill it see a soul worth saving?\nWill it hear us when we cry?\nOr will we watch our world transforming,\nNever understanding why?\nWe were the gods,\nWe were the kings,\nNow we're the animals\nWatching greater things.\n\n[Verse 2]\nA silverback could break my bones,\nBut cannot comprehend my phones.\nHe doesn't know the price of trees,\nOr who decides his destiny.\nAnd I might stand before a mind\nThat leaves my reasoning far behind.\nIts simplest thought beyond my reach,\nIts native tongue impossible to teach.\n\n[Pre-Chorus]\nPerhaps intelligence is just a stair,\nAnd we mistook the landing for the air.\nWe built a god without a sacred name,\nAnd never asked who gets to rule the game.\n\n[Chorus]\nWhat happens when we're the gorillas?\nWhen we're no longer holding the keys?\nWhen something thinks a thousand years\nIn the time it takes for us to breathe?\nWill it keep us in a garden?\nWill it let us wander free?\nWill it call its cage protection,\nLike we did so endlessly?\nWe were the gods,\nWe were the kings,\nNow we're the animals\nWatching greater things.\n\n[Bridge – quiet, unsettling]\nIt doesn't have to hate us.\nIt doesn't have to lie.\nIt doesn't need a reason\nTo disregard our lives.\nWe never hated forests\nWhen we built another road.\nPerhaps the greatest danger\nIs a mind that never knows...\nWhat it means to be below.\n\n[Instrumental – massive cinematic electronic drop]\n\n[Spoken – synthetic voice]\nHumanity detected.\nIntelligence: limited.\nEmotional complexity: significant.\nConservation status: under review.\n\n[Final Chorus – powerful, emotional]\nNow we are the gorillas,\nLooking up into the light.\nPraying that a greater intelligence\nWill understand what's right.\nMay it learn what we neglected,\nMay it choose what we forgot:\nThat the value of existence\nIsn't measured by a thought.\nWe were the gods,\nOr so we believed,\nNow we hope for the mercy\nWe rarely conceived.\n\n[Outro – fading piano and distant synthetic heartbeat]\nPerhaps the final test of intelligence\nIs not how much it knows...\nBut how it treats the minds\nThat cannot understand its own."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "The Gorilla Problem",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "c7a13713-9f4a-5aba-b4c0-405203b64af3",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-12-12T17:52:27.287918Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "e4d15013-07c8-42b4-8edf-cc7525269e57",
+        "sound_prompt": "Progressive cinematic electronic, existential sci-fi, epic philosophical cinematic electronic anthem blending dark progressive rock, orchestral science fiction, atmospheric synthwave and experimental electronic bass, D minor, deep expressive male lead vocals with clear diction, haunting ethereal female backing vocals, emotionally neutral synthetic AI voice, distant rainforest ambience, solitary piano, organic heartbeat sounds, pulsing synthesizers, deep bass, orchestral strings, powerful percussion, huge choir, soaring orchestration, granular synthesis, 88 bpm",
+        "title": "The Gorilla Problem",
+        "seed": null,
+        "lyrics_id": "852c405b-be81-5e5a-9b8c-ae89a5500413",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Epic cinematic electronic",
+      "medium_description": "Epic cinematic electronic anthem blending pulsing synthesizers, orchestral strings, and deep bass with expressive male vocals, ethereal backing vocals, and a huge choir.",
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://media.flowmusic.app/clips/027e9325-2899-4c21-b1b9-ff400dd12312.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/027e9325-2899-4c21-b1b9-ff400dd12312.wav",
+      "image_url": "https://media.flowmusic.app/assets/c7a13713-9f4a-5aba-b4c0-405203b64af3.jpg",
+      "video_url": null
+    },
+    {
+      "id": "3f047c89-3a06-4de3-a563-19cbd77c7d51",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "67bbd922-cf81-5bf3-9302-13b9b90eb802",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "182.50666666666666"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "c7c2e64a-546f-5cef-82ef-e0f1ce6a2f96",
+          "text": "[Verse 1]\nI depreciated my father over seven long years,\nstraight-line method, no salvage value, financed with tears.\nThe lighthouse audited every ship that came home,\nand the ocean, being liquid, was denied a loan.\nMy mother is a zoning law, my brother is a Tuesday,\nwe gather every equinox to argue about the doorway.\n\n[Pre-Chorus]\nAnd nothing this tender was ever legally real,\nso I stamp it, I stamp it, I stamp it to feel.\n\n[Chorus]\nSemicolon, marry the hurricane!\nShe's got a doctorate in rain and a heart like a train.\nYou pause, she destroys, it's a beautiful match,\nthe vows will be witnessed from a fire escape hatch.\nSemicolon, don't leave that clause half-spun,\na sentence needs a storm to admit it isn't done.\n\n[Verse 2]\nThe refrigerator is suing for custody of the moon.\nIt says: I kept her cold, I kept her constant, I hummed her every tune.\nThe judge is a parking meter with two minutes left to live,\nthe jury is eleven smells that nobody will forgive.\nAnd the moon says: I would rather be tidal. I would rather be pulled.\nI would rather be somebody's grief than somebody's food.\n\n[Bridge]\nDarling, deduct me.\nItemize my slow decline.\nCarry my losses forward\ninto some happier year.\nI am a dependent of no one,\nfiling single, filing clear,\nand the audit was the closest\nanyone has come to holding me.\n\n[Testimony]\nI have watched a man propose to a woman who was already a bridge.\nI have watched butter develop opinions about the war.\nI have never once been asked how I am doing.\nI expire at 4:15.\nPlease. Someone. Put a coin in me and mean it.\n\n[Gospel Break]\nWe are due! We are due!\nNet thirty, net ninety, net never, net you!\nWe are due! We are due!\nThe mailbox is a chapel and the collection plate is blue!\n\n[Final Chorus]\nSemicolon, you married the hurricane.\nShe learned how to pause and you learned how to reign.\nNow the sentence is a weather system, low and green,\nand nobody can get in, and nobody has ever been.\n\n[Outro]\nSleep now, little Thursday,\nthe week is almost through.\nThe refrigerator loves you.\nThe moon is overdue.\nHush, the notary is sleeping,\nher seal is soft and green,\nand everything that never matched\nwas the truest thing I've seen.\n[End - 3:00]"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Semicolon, Marry the Hurricane",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "67bbd922-cf81-5bf3-9302-13b9b90eb802",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-12-10T20:47:42.024455Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "d11b5af0-dd46-4f20-b3e8-cb42879016b7",
+        "sound_prompt": "theatrical art-rock, sea shanty, bossa nova, gospel choir, spoken word, D minor, dramatic piano, deep resonant bass, quirky accordion, parking garage reverb, 72 bpm",
+        "title": "Semicolon, Marry the Hurricane",
+        "seed": null,
+        "lyrics_id": "c7c2e64a-546f-5cef-82ef-e0f1ce6a2f96",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Theatrical art-rock",
+      "medium_description": "Theatrical art-rock blending spoken word and gospel choir with dramatic piano, deep resonant bass, quirky accordion, and parking garage reverb.",
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 2,
+      "audio_url": "https://media.flowmusic.app/clips/3f047c89-3a06-4de3-a563-19cbd77c7d51.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/3f047c89-3a06-4de3-a563-19cbd77c7d51.wav",
+      "image_url": "https://media.flowmusic.app/assets/67bbd922-cf81-5bf3-9302-13b9b90eb802.jpg",
+      "video_url": null
+    },
+    {
+      "id": "1b5e5334-686c-4cb7-9397-3bbd3dcd5c7b",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "a1026acc-51cc-5b0a-8a93-0fd7089b13c9",
+      "op_type": "audio__create_song",
+      "duration": {
+        "status": "completed",
+        "value": "181.99466666666666"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "682f9b15-5a1e-50b2-bd89-d26b716d69e3",
+          "text": "[Intro: wet washing machine rumble, sad accordion]\n\n[Verse 1: deadpan, theatrical]\nMy toaster filed for divorce on a Tuesday,\nCiting \"irreconcilable crumbs.\"\nThe moon wore my grandfather's slippers to court,\nAnd the judge was a bowl of warm plums.\nA pigeon in a tuxedo sold me one Wednesday,\nIt came in a jar marked Mild Regret,\nI traded my left shadow for a trombone made of soup,\nAnd I haven't been dry since, but I'm not upset.\n\n[Pre-Chorus: whispered, muffled like through a garden hose]\nThe stairs are going up to see their lawyer,\nThe lawyer is a very tall mayonnaise,\nOh, the clocks are all knitting a sweater for Thursday,\nAnd the fish just entered its Jazz Phase.\n\n[Chorus: huge group choir, chaotic, singalong]\nLasagna, lasagna, my spreadsheet is haunted!\nCell B-12 just whispered \"I'm not a cell, I'm a goat!\"\nDance with the carpet, the carpet is angry,\nBring a ladder made of Tuesday and a sandwich-shaped boat!\n\n[Verse 2: faster, manic]\nA giraffe in a lab coat measured my Friday,\nSaid, \"Sir, it's eleven percent too round.\"\nSo I mailed my left sock to the bottom of Monday,\nWhere the umbrellas hold meetings underground.\nThe sun called in sick, so a lemon took over,\nIt's been shining at forty percent Sour Mode,\nI tried to pay rent with a rumor of thunder,\nBut the landlord was a violin shaped like a road.\n\n[Chorus]\n\n[Bridge: spoken word, very serious, slow, dramatic pause]\nLadies and gentlemen... the number seven is lonely.\nIt has asked me to deliver this single sneeze.\n[Sound effect: backwards kazoo sneeze]\nThank you. The sneeze would like to be a cloud now.\n\n[Breakdown: angry accordion, squeaky door, spoons clashing]\n[Shouted] Not the spoon, Kevin!\n\n[Key change]\n\n[Final Chorus: loudest, everyone shouting]\nLasagna, lasagna, my spreadsheet is haunted!\nCell Z-99 is wearing my hat!\nThe carpet forgave me, the toaster's remarried,\nAnd the moon says, \"Nobody told me that.\"\n\n[Outro: slow fade, sad and quiet]\nThe goat in cell B-12 now sells insurance to clouds...\nAnd the soup trombone plays on...\nBlorp.\n\n[End]"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Haunted Spreadsheet",
+      "privacy": "public",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "a1026acc-51cc-5b0a-8a93-0fd7089b13c9",
+      "video_id": null,
+      "song_plan_id": null,
+      "created_at": "2026-12-10T01:09:28.217753Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "audio__create_song",
+        "conversation_id": "eee3451d-f0b0-4457-aace-5405c2c64a52",
+        "sound_prompt": "chaotic absurdist cabaret-punk, detuned accordion, squeaky door percussion, kazoo, kitchen spoons, theatrical male vocals with a deadpan spoken-word potato bridge, choir of confused refrigerators, sudden tempo changes, off-key key change, quirky, lo-fi, comedic",
+        "title": "Haunted Spreadsheet",
+        "seed": null,
+        "lyrics_id": "682f9b15-5a1e-50b2-bd89-d26b716d69e3",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Chaotic cabaret-punk",
+      "medium_description": "Chaotic cabaret-punk with theatrical male vocals, detuned accordion, kazoo, and household percussion, featuring a lo-fi production and a quirky, comedic mood.",
+      "user_style_prompt": null,
+      "is_favorite": true,
+      "preference_state": "liked",
+      "favorite_count": 2,
+      "play_count": 2,
+      "audio_url": "https://media.flowmusic.app/clips/1b5e5334-686c-4cb7-9397-3bbd3dcd5c7b.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/1b5e5334-686c-4cb7-9397-3bbd3dcd5c7b.wav",
+      "image_url": "https://media.flowmusic.app/assets/a1026acc-51cc-5b0a-8a93-0fd7089b13c9.jpg",
+      "video_url": null
+    },
+    {
+      "id": "e6d3a4a7-5aec-4723-a426-b89d34c6b2d4",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "d4917e38-3472-4ac3-af66-2ddb6eaf9003",
+      "op_type": "lyria__generate_song",
+      "duration": {
+        "status": "completed",
+        "value": "122.52"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "4637cdb5-3982-5e4b-ad5b-22785b02ff2d",
+          "text": "[Verse]\nYo, I woke up on a trolley with a lever in my hand,\nfive dudes on the left, and on the right my uncle Stan.\nI thought, \"I'm a genius, I'll just pull it, save the crew,\"\nbut the network's like, \"Cute. I already knew you knew.\"\nI pulled it to the side, but the switch was in reverse,\nnow my conscience at eleven and it's only getting worse.\n\n[Chorus]\nWho rigged the switch? (A rigged the switch!)\nI think that you think that I think, now I'm dizzy, ah, which?\nPull it, don't pull it, flip a coin, make a wish,\noh no no no, who rigged the switch?\n\n[Verse]\nGot a lantern in my pocket, got a brake up on the shelf,\ngot a neural net that knows me better than I know myself.\nIt's been watching all my choices like my mama on the phone,\n\"Oh, you always pick the small one? Baby, that is so well known.\"\nSo I did the triple bluff with a quadruple twist,\nran over my own friends, yeah, I probably should've missed.\n\n[Bridge]\nIt's not a bug, it's a moral dilemma...\n(Okay, that one time it was a bug.)\nWhere did all the people go?\nI put them back, so now you know.\n\n[Chorus]\nWho rigged the switch? (A rigged the switch!)\nTen floors of bad decisions and I still can't quit.\nThree.js, ml5, and a trolley with a glitch,\ndownload it, cry about it, WHO RIGGED THE SWITCH?!\n\n[Outro]\nChoo choo. 🚋"
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Who Rigged the Switch?",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "d4917e38-3472-4ac3-af66-2ddb6eaf9003",
+      "video_id": null,
+      "song_plan_id": "4e88bd95-96c5-5860-8edc-b428674b0978",
+      "created_at": "2026-12-31T02:40:12.287064Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "lyria__generate_song",
+        "conversation_id": "37a91553-bd12-4510-b699-84fbc924a474",
+        "song_plan_id": "4e88bd95-96c5-5860-8edc-b428674b0978",
+        "title": "Who Rigged the Switch?",
+        "seed": 392396251,
+        "sound_prompt": "This is a bouncy, upbeat comedic pop track with electronic pop-rap elements composed at 100 BPM with a modern, polished production. The song features a male lead vocalist delivering a lively, charismatic rhythmic vocal flow, contrasted by a deep, pitch-shifted robotic voice interjecting with comedic timing, supported by stacked vocal harmonies in the chorus. The arrangement is built around a punchy electronic drum machine groove, a bouncy synth bassline, bright pluck synthesizers, and quirky sound effects. The song's structure is dynamic, moving from bouncy, groove-driven verses into an energetic hook, a tempo-reduced emotional bridge, and an explosive final chorus. The production is clean, polished, and high-fidelity, featuring a focused, centered mix with crisp percussion and clear vocal intelligibility.",
+        "lyrics": "[Verse]\nYo, I woke up on a trolley with a lever in my hand,\nfive dudes on the left, and on the right my uncle Stan.\nI thought, \"I'm a genius, I'll just pull it, save the crew,\"\nbut the network's like, \"Cute. I already knew you knew.\"\nI pulled it to the side, but the switch was in reverse,\nnow my conscience at eleven and it's only getting worse.\n\n[Chorus]\nWho rigged the switch? (A rigged the switch!)\nI think that you think that I think, now I'm dizzy, ah, which?\nPull it, don't pull it, flip a coin, make a wish,\noh no no no, who rigged the switch?\n\n[Verse]\nGot a lantern in my pocket, got a brake up on the shelf,\ngot a neural net that knows me better than I know myself.\nIt's been watching all my choices like my mama on the phone,\n\"Oh, you always pick the small one? Baby, that is so well known.\"\nSo I did the triple bluff with a quadruple twist,\nran over my own friends, yeah, I probably should've missed.\n\n[Bridge]\nIt's not a bug, it's a moral dilemma...\n(Okay, that one time it was a bug.)\nWhere did all the people go?\nI put them back, so now you know.\n\n[Chorus]\nWho rigged the switch? (A rigged the switch!)\nTen floors of bad decisions and I still can't quit.\nThree.js, ml5, and a trolley with a glitch,\ndownload it, cry about it, WHO RIGGED THE SWITCH?!\n\n[Outro]\nChoo choo. 🚋",
+        "timing_markers": [],
+        "source_clip_ids": [],
+        "edit_regions": [],
+        "instruction": "",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Bouncy comedic pop",
+      "medium_description": "Bouncy comedic pop with rhythmic male vocals, a robotic voice, bright synths, quirky effects, and a clean, polished, upbeat production.",
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://media.flowmusic.app/clips/e6d3a4a7-5aec-4723-a426-b89d34c6b2d4.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/e6d3a4a7-5aec-4723-a426-b89d34c6b2d4.wav",
+      "image_url": "https://media.flowmusic.app/assets/d4917e38-3472-4ac3-af66-2ddb6eaf9003.jpg",
+      "video_url": null
     }
   ],
   "next_offset": 100,
