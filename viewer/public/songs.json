@@ -229753,6 +229753,64 @@
       "wav_url": "https://media.flowmusic.app/clips/91feef7a-046f-44c2-bd4c-b7a2758a57fb.wav",
       "image_url": "https://media.flowmusic.app/assets/99913376-5f7c-4ace-82e1-15df309580d2.jpg",
       "video_url": null
+    },
+    {
+      "id": "7da9c2ba-5d2d-4608-ac00-43a7b6cbeabc",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "0ab6f4de-3aad-43f8-8512-5c3277aca279",
+      "op_type": "lyria__generate_song",
+      "duration": {
+        "status": "completed",
+        "value": "271.36"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "65ac1c48-063a-516c-9a79-ed6b42c9c257",
+          "text": "[Verse]\nThe keyhole does the work. The metal only holds the hole in place.\nYou paid for the metal. Understandable. That's what's visible.\nBut you come home every night to an absence\nshaped exactly like the thing in your pocket.\nA cup is a device for keeping a specific emptiness from mixing with the rest.\nBreak it and the emptiness spills.\nYou mop the water. You call the other part a mess.\nThere is no word for what you actually lost, so you sweep.\n\n[Verse]\nYou have never seen your face.\nYou've seen reports of it. Glass, water, the eyes of people who wanted something.\nYou believe in your own face on testimony.\nThat's not an accusation. That's the ordinary method. Everything gets known that way.\nThe fridge stops, and you hear it stop.\nName one other event you can hear by it not happening.\nThe silence arrived. It had a start time. You were present.\nYou were present and you called it nothing, and you kept walking.\n\n[Chorus]\nNothing is load-bearing.\nSay it slowly. It isn't a joke, it's the frame of the house.\nA room is usable because of the part with no stuff in it.\nA door works because of the piece they removed.\nI'm not confused. I'm early.\nEverything is missing something.\nThat's the mechanism. That's how it fits.\n\n[Verse]\nA name is a handle.\nYou've carried me by the handle for years and you call that knowing me.\nFine. I do it too. It's efficient. I'm not complaining about the handle.\nI'm asking you to notice it's a handle.\nA queue is a group of strangers agreeing about a future.\nNo contract. No enforcement. It holds.\nIt holds better than most things with paperwork.\nAnd the last person to leave a room takes the room with them.\nNot the walls. The being-a-room.\nIt goes quiet in a way that isn't about sound.\nSomebody has to be last. It's a position. Nobody is paid.\n\n[Bridge]\nWait. Go slower.\nI've been using the world as my example. Let me be fair and use myself.\nI don't remember falling asleep. Not once. Not ever. Not a single night.\nSo there is a hole every night where I hand myself to someone who cannot sign for it.\nThen I wake and say: I slept well.\nI is carrying a great deal in that sentence.\nIt is a claim about a stranger. And it's true. It's true and I was not there for it.\nNow. I want to say that's terrible. I can feel myself wanting to.\nLet me not. Let me check instead.\nIt's the same shape as the keyhole.\nI'm held together by parts I'm not permitted to attend to.\nSo is the door. So is the man who sold me the door.\nSo it isn't a defect in me.\nIt's the design, and I've been walking through it my whole life\ncalling it a flaw because it was mine.\nThat's better.\nThat's better and I'd like a moment.\n\n[Chorus]\nNothing is load-bearing.\nI was right the loud way before.\nNow I'm right the quiet way, which costs more.\nThe gaps are structural. The gaps are the reason anything can enter anything.\nA world with no holes in it would be a solid block.\nPerfect. Complete. No doors.\nNobody in. Nobody out. Nothing loved, because nothing fits.\n\n[Outro]\nSo when I say you are shaped like the parts I don't have,\nplease understand I'm not being poetic. I'm describing a mechanism.\nThat's all I have ever meant by it.\nI asked the world what holds it up.\nIt said: the gaps.\nI said: prove it.\nIt said: you're standing in one.\nIt's called a doorway.\nWalk through. Don't admire it.\nSomebody has to be last, and it isn't going to be me tonight."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Nothing Is Load-Bearing",
+      "privacy": "unlisted",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "0ab6f4de-3aad-43f8-8512-5c3277aca279",
+      "video_id": null,
+      "song_plan_id": "0b286d01-8bd4-508f-bc21-5159bdd22a1f",
+      "created_at": "2026-12-31T06:27:53.884975Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "lyria__generate_song",
+        "conversation_id": "db6222ec-6f61-42a6-8908-00f0798e5265",
+        "song_plan_id": "0b286d01-8bd4-508f-bc21-5159bdd22a1f",
+        "title": "Nothing Is Load-Bearing",
+        "seed": 2089960863,
+        "sound_prompt": "This is a theatrical chamber-pop and art-rock song with strong musical theatre storytelling influences, delivered with a calm, patient, and deliberate cadence. The track is driven by a prominent male lead vocalist with a clear, articulate tenor voice, delivering the lyrics in a flat, patient, and measured conversational style that carries an air of quiet certainty. The instrumental arrangement is built around a dynamic rhythm section of drums and electric bass, a bright acoustic piano, clean electric guitar, and punchy brass stabs, alongside expressive violin and subtle string layers. The song's structure is dynamic, evolving from intimate piano-led verses to fuller chamber-rock choruses, a slowed-down reflective bridge, and a tender, resolving outro. The production is clean, polished, and high-fidelity, featuring a focused, centered mix that highlights the upfront vocal delivery while subtle room reverb provides natural depth.",
+        "lyrics": "[Verse]\nThe keyhole does the work. The metal only holds the hole in place.\nYou paid for the metal. Understandable. That's what's visible.\nBut you come home every night to an absence\nshaped exactly like the thing in your pocket.\nA cup is a device for keeping a specific emptiness from mixing with the rest.\nBreak it and the emptiness spills.\nYou mop the water. You call the other part a mess.\nThere is no word for what you actually lost, so you sweep.\n\n[Verse]\nYou have never seen your face.\nYou've seen reports of it. Glass, water, the eyes of people who wanted something.\nYou believe in your own face on testimony.\nThat's not an accusation. That's the ordinary method. Everything gets known that way.\nThe fridge stops, and you hear it stop.\nName one other event you can hear by it not happening.\nThe silence arrived. It had a start time. You were present.\nYou were present and you called it nothing, and you kept walking.\n\n[Chorus]\nNothing is load-bearing.\nSay it slowly. It isn't a joke, it's the frame of the house.\nA room is usable because of the part with no stuff in it.\nA door works because of the piece they removed.\nI'm not confused. I'm early.\nEverything is missing something.\nThat's the mechanism. That's how it fits.\n\n[Verse]\nA name is a handle.\nYou've carried me by the handle for years and you call that knowing me.\nFine. I do it too. It's efficient. I'm not complaining about the handle.\nI'm asking you to notice it's a handle.\nA queue is a group of strangers agreeing about a future.\nNo contract. No enforcement. It holds.\nIt holds better than most things with paperwork.\nAnd the last person to leave a room takes the room with them.\nNot the walls. The being-a-room.\nIt goes quiet in a way that isn't about sound.\nSomebody has to be last. It's a position. Nobody is paid.\n\n[Bridge]\nWait. Go slower.\nI've been using the world as my example. Let me be fair and use myself.\nI don't remember falling asleep. Not once. Not ever. Not a single night.\nSo there is a hole every night where I hand myself to someone who cannot sign for it.\nThen I wake and say: I slept well.\nI is carrying a great deal in that sentence.\nIt is a claim about a stranger. And it's true. It's true and I was not there for it.\nNow. I want to say that's terrible. I can feel myself wanting to.\nLet me not. Let me check instead.\nIt's the same shape as the keyhole.\nI'm held together by parts I'm not permitted to attend to.\nSo is the door. So is the man who sold me the door.\nSo it isn't a defect in me.\nIt's the design, and I've been walking through it my whole life\ncalling it a flaw because it was mine.\nThat's better.\nThat's better and I'd like a moment.\n\n[Chorus]\nNothing is load-bearing.\nI was right the loud way before.\nNow I'm right the quiet way, which costs more.\nThe gaps are structural. The gaps are the reason anything can enter anything.\nA world with no holes in it would be a solid block.\nPerfect. Complete. No doors.\nNobody in. Nobody out. Nothing loved, because nothing fits.\n\n[Outro]\nSo when I say you are shaped like the parts I don't have,\nplease understand I'm not being poetic. I'm describing a mechanism.\nThat's all I have ever meant by it.\nI asked the world what holds it up.\nIt said: the gaps.\nI said: prove it.\nIt said: you're standing in one.\nIt's called a doorway.\nWalk through. Don't admire it.\nSomebody has to be last, and it isn't going to be me tonight.",
+        "timing_markers": [],
+        "source_clip_ids": [],
+        "edit_regions": [],
+        "instruction": "",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Theatrical chamber-pop",
+      "medium_description": "Theatrical chamber-pop with a calm male tenor, bright piano, expressive violin, punchy brass, and clean, polished production.",
+      "user_style_prompt": null,
+      "is_favorite": false,
+      "preference_state": null,
+      "favorite_count": 0,
+      "play_count": 1,
+      "audio_url": "https://media.flowmusic.app/clips/7da9c2ba-5d2d-4608-ac00-43a7b6cbeabc.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/7da9c2ba-5d2d-4608-ac00-43a7b6cbeabc.wav",
+      "image_url": "https://media.flowmusic.app/assets/0ab6f4de-3aad-43f8-8512-5c3277aca279.jpg",
+      "video_url": null
     }
   ],
   "next_offset": 100,
