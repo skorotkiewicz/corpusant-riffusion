@@ -1,7 +1,7 @@
 export function linkedSongIndex(clips, search, pathname = '') {
   const id = new URLSearchParams(search).get('id')
   if (!id) {
-    const match = pathname.match(/^\/([a-f0-9-]{36})\.html$/i)
+    const match = pathname.match(/([a-f0-9-]{36})\.html$/i)
     if (match) return Math.max(0, clips.findIndex((clip) => clip.id === match[1]))
   }
   return Math.max(0, clips.findIndex((clip) => clip.id === id))
