@@ -51,6 +51,7 @@ jobs:
         working-directory: viewer
         env:
           BASE_URL: ${{ steps.pages.outputs.base_url }}
+          SONGS_JSON: ${{ github.workspace }}/viewer/public/songs.json
 
       - name: Upload site
         uses: actions/upload-pages-artifact@v3

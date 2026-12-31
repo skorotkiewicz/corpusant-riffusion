@@ -8,7 +8,18 @@ from pathlib import Path
 from urllib.parse import quote
 
 SCRIPT_DIR = Path(__file__).parent
-SONGS_JSON = SCRIPT_DIR / "songs.json"
+# Check multiple locations for songs.json
+SONGS_JSON = None
+for candidate in [
+    SCRIPT_DIR / "songs.json",           # repo root
+    SCRIPT_DIR / "viewer" / "public" / "songs.json",  # viewer/public (Vite default)
+    Path(os.environ.get("SONGS_JSON", "")),
+]:
+    if candidate and candidate.exists():
+        SONGS_JSON = candidate
+        break
+if SONGS_JSON is None:
+    SONGS_JSON = SCRIPT_DIR / "songs.json"  # default for error message
 DIST = SCRIPT_DIR / "viewer" / "dist"
 PAGE_SIZE = 24
 
@@ -117,10 +128,15 @@ def build_index(clips, base_url, js_file, css_file):
     (DIST / "index.html").write_text(html)
 
 def main():
-    # Allow override via env or default to ../songs.json from viewer/
-    songs_path = Path(os.environ.get('SONGS_JSON', SONGS_JSON))
-    if not songs_path.exists():
-        sys.exit(f"{songs_path} not found. Run save_songs.py first or set SONGS_JSON.")
+    # Allow override via env or use auto-detected SONGS_JSON
+    env_path = os.environ.get('SONGS_JSON', '').strip()
+    songs_path = Path(env_path) if env_path else None
+    if songs_path and songs_path.exists():
+        pass
+    elif SONGS_JSON and SONGS_JSON.exists():
+        songs_path = SONGS_JSON
+    else:
+        sys.exit(f"songs.json not found. Checked repo root and viewer/public. Run save_songs.py first or set SONGS_JSON.")
     data = json.loads(songs_path.read_text())
     clips = data.get('clips', [])
     if not clips:
