@@ -139,6 +139,9 @@ export function App() {
   useEffect(() => setPage(0), [query, filter, sort])
   useEffect(() => { if (crateScroll.current) crateScroll.current.scrollTop = 0 }, [page, query, filter, sort])
   useEffect(() => {
+    document.title = selected ? `${selected.title} – Sleeve Notes` : 'Sleeve Notes – Your Music Archive'
+  }, [selected])
+  useEffect(() => {
     const element = audio.current
     if (!element || !selected) return
     const basePath = window.location.pathname.replace(new RegExp('/[^/]*$'), '/')
