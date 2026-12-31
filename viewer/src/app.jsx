@@ -134,13 +134,18 @@ export function App() {
     timedCount: totals.timedCount + Number(clip.hasTiming),
   }), { totalSeconds: 0, favorites: 0, timedCount: 0 }), [clips])
 
+  const isInitialMount = useRef(true)
+
   useEffect(() => setPage(0), [query, filter, sort])
   useEffect(() => { if (crateScroll.current) crateScroll.current.scrollTop = 0 }, [page, query, filter, sort])
   useEffect(() => {
     const element = audio.current
     if (!element || !selected) return
     const basePath = window.location.pathname.replace(new RegExp('/[^/]*$'), '/')
-    window.history.replaceState(window.history.state, '', songLink(selectedId, window.location.href, basePath))
+    if (!isInitialMount.current) {
+      window.history.replaceState(window.history.state, '', songLink(selectedId, window.location.href, basePath))
+    }
+    isInitialMount.current = false
     element.pause()
     element.load()
     setTime(0)
