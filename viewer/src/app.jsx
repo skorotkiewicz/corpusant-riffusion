@@ -142,10 +142,11 @@ export function App() {
     const element = audio.current
     if (!element || !selected) return
     const basePath = window.location.pathname.replace(new RegExp('/[^/]*$'), '/')
-    if (!isInitialMount.current) {
+    if (isInitialMount.current) {
+      isInitialMount.current = false
+    } else {
       window.history.replaceState(window.history.state, '', songLink(selectedId, window.location.href, basePath))
     }
-    isInitialMount.current = false
     element.pause()
     element.load()
     setTime(0)
