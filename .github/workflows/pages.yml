@@ -46,6 +46,12 @@ jobs:
           VITE_SONGS_URL: ${{ vars.VITE_SONGS_URL }}
           VITE_TIMING_URL: ${{ vars.VITE_TIMING_URL }}
 
+      - name: Build SSG song pages
+        run: python3 ../build_viewer.py
+        working-directory: viewer
+        env:
+          BASE_URL: ${{ steps.pages.outputs.base_url }}
+
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:

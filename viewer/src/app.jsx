@@ -112,7 +112,7 @@ export function App() {
       .then(([data, timingData]) => {
         const library = readLibrary(data, timingData)
         const ordered = filterLibrary(library, '', 'all', 'newest')
-        const index = linkedSongIndex(ordered, window.location.search)
+        const index = linkedSongIndex(ordered, window.location.search, window.location.pathname)
         setClips(library)
         setSelectedId(ordered[index]?.id ?? '')
         setPage(Math.floor(index / PAGE_SIZE))
