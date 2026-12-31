@@ -139,7 +139,7 @@ export function App() {
   useEffect(() => {
     const element = audio.current
     if (!element || !selected) return
-    const basePath = window.location.pathname.replace(new RegExp('//[^/]*$'), '/')
+    const basePath = window.location.pathname.replace(new RegExp('/[^/]*$'), '/')
     window.history.replaceState(window.history.state, '', songLink(selectedId, window.location.href, basePath))
     element.pause()
     element.load()
@@ -191,7 +191,7 @@ export function App() {
     setTime(Number(value))
   }
   async function copySongLink() {
-    const basePath = window.location.pathname.replace(new RegExp('//[^/]*$'), '/')
+    const basePath = window.location.pathname.replace(new RegExp('/[^/]*$'), '/')
     const url = songLink(selected.id, window.location.href, basePath)
     try {
       await navigator.clipboard.writeText(url)

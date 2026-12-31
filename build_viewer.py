@@ -107,13 +107,14 @@ def build_song_page(clip, base_url, js_file, css_file, base_path):
     import json
     clip_json = json.dumps(clip, ensure_ascii=False)
 
+    og_url_full = f"{base_url}/{clip_id}.html" if base_url else f"/{clip_id}.html"
     html = HTML_HEAD.format(
         title=title,
         desc=desc,
         og_title=og_title,
         og_desc=og_desc,
         og_image=og_image,
-        og_url=og_url,
+        og_url=og_url_full,
         duration=duration,
         release_date=release_date,
         js_file=js_file,
@@ -154,11 +155,12 @@ def main():
     css_file = entry['css'][0] if entry.get('css') else ''
 
     base_url = os.environ.get('BASE_URL', '').rstrip('/')
+    dev_mode = os.environ.get('DEV', '').lower() in ('1', 'true', 'yes')
     # Extract base path from BASE_URL for GitHub Pages subdirectory deployments
     from urllib.parse import urlparse
     parsed = urlparse(base_url) if base_url else None
-    base_path = parsed.path if parsed and parsed.path else '/'
-    if not base_path.endswith('/'):
+    base_path = '' if dev_mode else (parsed.path if parsed and parsed.path else '/')
+    if base_path and not base_path.endswith('/'):
         base_path += '/'
     DIST.mkdir(parents=True, exist_ok=True)
 
