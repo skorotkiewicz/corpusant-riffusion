@@ -41,9 +41,9 @@ HTML_HEAD = """<!DOCTYPE html>
 <meta name="twitter:title" content="{og_title}" />
 <meta name="twitter:description" content="{og_desc}" />
 <meta name="twitter:image" content="{og_image}" />
-<link rel="preload" as="style" href="/{css_file}" />
-<link rel="stylesheet" href="/{css_file}" />
-<script type="module" src="/{js_file}" defer></script>
+<link rel="preload" as="style" href="{base_path}{css_file}" />
+<link rel="stylesheet" href="{base_path}{css_file}" />
+<script type="module" src="{base_path}{js_file}" defer></script>
 <script id="song-data" type="application/json">{clip_json}</script>
 </head>
 <body>
@@ -61,9 +61,9 @@ INDEX_HEAD = """<!DOCTYPE html>
 <meta property="og:title" content="Sleeve Notes – Your Music Archive" />
 <meta property="og:description" content="{count} songs in your personal collection." />
 <meta property="og:type" content="website" />
-<link rel="preload" as="style" href="/{css_file}" />
-<link rel="stylesheet" href="/{css_file}" />
-<script type="module" src="/{js_file}" defer></script>
+<link rel="preload" as="style" href="{base_path}{css_file}" />
+<link rel="stylesheet" href="{base_path}{css_file}" />
+<script type="module" src="{base_path}{js_file}" defer></script>
 </head>
 <body>
 <div id="app"></div>
@@ -86,7 +86,7 @@ def date_label(value):
     except Exception:
         return value[:10]
 
-def build_song_page(clip, base_url, js_file, css_file):
+def build_song_page(clip, base_url, js_file, css_file, base_path):
     title = clip.get('title', 'Untitled song')
     prompt = clip.get('prompt') or clip.get('operation', {}).get('sound_prompt', '')
     lyrics = clip.get('lyrics', {}).get('value', {}).get('text', '')
@@ -119,12 +119,13 @@ def build_song_page(clip, base_url, js_file, css_file):
         js_file=js_file,
         css_file=css_file,
         clip_json=clip_json,
+        base_path=base_path,
     )
     (DIST / f"{clip_id}.html").write_text(html)
 
-def build_index(clips, base_url, js_file, css_file):
+def build_index(clips, base_url, js_file, css_file, base_path):
     count = len(clips)
-    html = INDEX_HEAD.format(count=count, js_file=js_file, css_file=css_file)
+    html = INDEX_HEAD.format(count=count, js_file=js_file, css_file=css_file, base_path=base_path)
     (DIST / "index.html").write_text(html)
 
 def main():
@@ -153,12 +154,18 @@ def main():
     css_file = entry['css'][0] if entry.get('css') else ''
 
     base_url = os.environ.get('BASE_URL', '').rstrip('/')
+    # Extract base path from BASE_URL for GitHub Pages subdirectory deployments
+    from urllib.parse import urlparse
+    parsed = urlparse(base_url) if base_url else None
+    base_path = parsed.path if parsed and parsed.path else '/'
+    if not base_path.endswith('/'):
+        base_path += '/'
     DIST.mkdir(parents=True, exist_ok=True)
 
     print(f"Building {len(clips)} song pages…")
     for clip in clips:
-        build_song_page(clip, base_url, js_file, css_file)
-    build_index(clips, base_url, js_file, css_file)
+        build_song_page(clip, base_url, js_file, css_file, base_path)
+    build_index(clips, base_url, js_file, css_file, base_path)
     print(f"Done. Output in {DIST}/")
 
 if __name__ == "__main__":
