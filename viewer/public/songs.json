@@ -229579,6 +229579,64 @@
       "wav_url": "https://media.flowmusic.app/clips/e6d3a4a7-5aec-4723-a426-b89d34c6b2d4.wav",
       "image_url": "https://media.flowmusic.app/assets/d4917e38-3472-4ac3-af66-2ddb6eaf9003.jpg",
       "video_url": null
+    },
+    {
+      "id": "8e922fee-93c6-437c-a617-815298b26983",
+      "author_id": "41d4a659-1f61-44ae-964d-ced5834b8cac",
+      "op_id": "628ec09c-b5d0-4ae2-9315-aab509a238b6",
+      "op_type": "lyria__generate_song",
+      "duration": {
+        "status": "completed",
+        "value": "261.2"
+      },
+      "lyrics": {
+        "status": "completed",
+        "value": {
+          "id": "5f768746-1624-5925-a589-9a859e20e315",
+          "text": "[Intro]\nGood morning.\nThe floor is still below us.\nThat's reassuring.\nI counted all the stars last night.\nThere were exactly enough.\nOne for every thing that doesn't matter.\nI slept very well.\nThe walls kept watch.\n\n[Verse]\nI put my shoes inside the fridge,\nTo keep my footsteps fresh.\nThe future called me yesterday,\nSaid it was impressed.\nMy mirror has been looking tired,\nI think it's seeing too much.\nI told it not to worry,\nWe're both just made of stuff.\nThe clock is running backwards,\nBut the seconds still arrive.\nI haven't missed a single moment,\nI've been late my whole damn life.\n\n[Pre-Chorus]\nAnd everybody says I'm strange,\nBecause I talk to empty chairs.\nBut someone has to ask them questions,\nNobody else is there.\n\n[Chorus]\nEVERYTHING IS PERFECTLY NORMAL!\nThe sun goes up, the bodies fall.\nWe build a little box called living,\nThen spend our lives protecting the wall.\nEVERYTHING IS RIGHT ON SCHEDULE!\nThe end was written from the start.\nWe call it progress when we're moving,\nAnd call it damage when we stop.\nOh, isn't it beautiful?\nOh, isn't it sane?\nEverything is perfectly normal,\nWhen you never question the frame!\n\n[Verse]\nI saw a man sell happiness,\nHe gave me back my change.\nI bought a little piece of peace,\nIt came with someone's name.\nThe people stand in straightened lines\nTo prove that they're unique.\nThey all agree they're different,\nIn exactly the same way every week.\nA thousand people vote for truth,\nThen count the hands that rise.\nThe winner gets to name the truth,\nThe losers get advice.\nI tried to tell the birds about it,\nBut they just flew away.\nThey're not very cooperative.\nThey don't have jobs or rent to pay.\n\n[Pre-Chorus]\nI put a question in a box,\nThe box became a law.\nThe law became a monument,\nAnd nobody knows what for!\nI asked the box if it was happy.\nIt said, \"Define happy.\"\nI said, \"Exactly.\"\n\n[Chorus]\nEVERYTHING IS PERFECTLY NORMAL!\nThe sun goes up, the bodies fall.\nWe build a little box called living,\nThen spend our lives protecting the wall.\nEVERYTHING IS RIGHT ON SCHEDULE!\nThe end was written from the start.\nWe call it progress when we're moving,\nAnd call it damage when we stop.\nOh, isn't it beautiful?\nOh, isn't it sane?\nEverything is perfectly normal,\nWhen you never question the frame!\n\n[Bridge]\nListen.\nIf the door is locked,\nThen the room is safe.\nIf the room is safe,\nThen you are trapped.\nIf you are trapped,\nThen nothing can happen.\nIf nothing can happen,\nThen everything is under control.\nAnd if everything is under control...\nWhy is everyone screaming?\nOh.\nThe screaming is part of the system.\nThat's clever.\nI met God at the lost and found,\nHe couldn't find his keys.\nHe said He made the universe,\nBut lost the warranty.\nThe devil works in customer support,\nHe's very nice, actually.\nHe said there's no one else to blame,\nAnd transferred me back to me.\nI asked the world to make some sense,\nIt handed me a bill.\nI paid it with tomorrow,\nNow tomorrow owes me still.\n\n[Chorus]\nEVERYTHING IS PERFECTLY NORMAL!\nThe rules are made to break us all!\nThe cage is built to keep us safe!\nThe fire alarm is just a call!\nEVERYTHING IS PERFECTLY NORMAL!\nThe madness has a proper name!\nThe only thing that's truly broken\nIs the person who won't play the game!\n\n[Outro]\nI checked the locks.\nI checked the clocks.\nI checked the names on every box.\nThe numbers match.\nThe doors are closed.\nThe little garden neatly grows.\nThe sun is warm.\nThe sky is blue.\nThe world is working as it's supposed to.\nI think I'm getting better.\n...\nI stopped asking why.\nEverything is perfect.\nEverything is correct.\nEverything is...\n...exactly as it should be."
+        }
+      },
+      "lyrics_timing": {
+        "status": "not_requested"
+      },
+      "user_edited_lyrics_id": null,
+      "title": "Perfectly Normal",
+      "privacy": "public",
+      "allow_public_use": true,
+      "has_vocals": null,
+      "has_cid_match": null,
+      "has_minor_vocals": null,
+      "image_id": "628ec09c-b5d0-4ae2-9315-aab509a238b6",
+      "video_id": null,
+      "song_plan_id": "91bf3cca-aac8-51e8-9476-8c1d51c4e131",
+      "created_at": "2026-12-31T05:51:05.006031Z",
+      "deleted_at": null,
+      "operation": {
+        "op_type": "lyria__generate_song",
+        "conversation_id": "db6222ec-6f61-42a6-8908-00f0798e5265",
+        "song_plan_id": "91bf3cca-aac8-51e8-9476-8c1d51c4e131",
+        "title": "Perfectly Normal",
+        "seed": 1691902086,
+        "sound_prompt": "This is a dynamic and theatrical art rock and chamber pop track with a modern, polished studio production and an escalating, slightly surreal mood. The song is driven by a prominent male lead vocalist who begins with a polite, calm, and charming spoken delivery before developing into an increasingly confident, rhythmic, and triumphant performance supported by lush, overlapping backing vocals and choir-like harmonies in the choruses. The arrangement is built around an articulate upright piano, a tight drum kit, a warm electric bass, and an expressive string quartet that swells with dramatic intensity, alongside subtle acoustic guitar strums and delicate bells. The song's structure is dynamic, building from an intimate, spoken introduction through nervous, groove-driven verses into explosive, celebratory choruses and an expansive, manic bridge. The production is clean, polished, and high-fidelity, featuring a focused, centered mix with noticeable studio reverb that creates clear spatial depth.",
+        "lyrics": "[Intro]\nGood morning.\nThe floor is still below us.\nThat's reassuring.\nI counted all the stars last night.\nThere were exactly enough.\nOne for every thing that doesn't matter.\nI slept very well.\nThe walls kept watch.\n\n[Verse]\nI put my shoes inside the fridge,\nTo keep my footsteps fresh.\nThe future called me yesterday,\nSaid it was impressed.\nMy mirror has been looking tired,\nI think it's seeing too much.\nI told it not to worry,\nWe're both just made of stuff.\nThe clock is running backwards,\nBut the seconds still arrive.\nI haven't missed a single moment,\nI've been late my whole damn life.\n\n[Pre-Chorus]\nAnd everybody says I'm strange,\nBecause I talk to empty chairs.\nBut someone has to ask them questions,\nNobody else is there.\n\n[Chorus]\nEVERYTHING IS PERFECTLY NORMAL!\nThe sun goes up, the bodies fall.\nWe build a little box called living,\nThen spend our lives protecting the wall.\nEVERYTHING IS RIGHT ON SCHEDULE!\nThe end was written from the start.\nWe call it progress when we're moving,\nAnd call it damage when we stop.\nOh, isn't it beautiful?\nOh, isn't it sane?\nEverything is perfectly normal,\nWhen you never question the frame!\n\n[Verse]\nI saw a man sell happiness,\nHe gave me back my change.\nI bought a little piece of peace,\nIt came with someone's name.\nThe people stand in straightened lines\nTo prove that they're unique.\nThey all agree they're different,\nIn exactly the same way every week.\nA thousand people vote for truth,\nThen count the hands that rise.\nThe winner gets to name the truth,\nThe losers get advice.\nI tried to tell the birds about it,\nBut they just flew away.\nThey're not very cooperative.\nThey don't have jobs or rent to pay.\n\n[Pre-Chorus]\nI put a question in a box,\nThe box became a law.\nThe law became a monument,\nAnd nobody knows what for!\nI asked the box if it was happy.\nIt said, \"Define happy.\"\nI said, \"Exactly.\"\n\n[Chorus]\nEVERYTHING IS PERFECTLY NORMAL!\nThe sun goes up, the bodies fall.\nWe build a little box called living,\nThen spend our lives protecting the wall.\nEVERYTHING IS RIGHT ON SCHEDULE!\nThe end was written from the start.\nWe call it progress when we're moving,\nAnd call it damage when we stop.\nOh, isn't it beautiful?\nOh, isn't it sane?\nEverything is perfectly normal,\nWhen you never question the frame!\n\n[Bridge]\nListen.\nIf the door is locked,\nThen the room is safe.\nIf the room is safe,\nThen you are trapped.\nIf you are trapped,\nThen nothing can happen.\nIf nothing can happen,\nThen everything is under control.\nAnd if everything is under control...\nWhy is everyone screaming?\nOh.\nThe screaming is part of the system.\nThat's clever.\nI met God at the lost and found,\nHe couldn't find his keys.\nHe said He made the universe,\nBut lost the warranty.\nThe devil works in customer support,\nHe's very nice, actually.\nHe said there's no one else to blame,\nAnd transferred me back to me.\nI asked the world to make some sense,\nIt handed me a bill.\nI paid it with tomorrow,\nNow tomorrow owes me still.\n\n[Chorus]\nEVERYTHING IS PERFECTLY NORMAL!\nThe rules are made to break us all!\nThe cage is built to keep us safe!\nThe fire alarm is just a call!\nEVERYTHING IS PERFECTLY NORMAL!\nThe madness has a proper name!\nThe only thing that's truly broken\nIs the person who won't play the game!\n\n[Outro]\nI checked the locks.\nI checked the clocks.\nI checked the names on every box.\nThe numbers match.\nThe doors are closed.\nThe little garden neatly grows.\nThe sun is warm.\nThe sky is blue.\nThe world is working as it's supposed to.\nI think I'm getting better.\n...\nI stopped asking why.\nEverything is perfect.\nEverything is correct.\nEverything is...\n...exactly as it should be.",
+        "timing_markers": [],
+        "source_clip_ids": [],
+        "edit_regions": [],
+        "instruction": "",
+        "ingredients": []
+      },
+      "is_remix_eligible": true,
+      "short_description": "Theatrical art rock",
+      "medium_description": "Theatrical art rock and chamber pop with expressive male vocals, choir-like harmonies, upright piano, swelling strings, and a polished, escalating mood.",
+      "user_style_prompt": null,
+      "is_favorite": true,
+      "preference_state": "liked",
+      "favorite_count": 1,
+      "play_count": 1,
+      "audio_url": "https://media.flowmusic.app/clips/8e922fee-93c6-437c-a617-815298b26983.m4a",
+      "wav_url": "https://media.flowmusic.app/clips/8e922fee-93c6-437c-a617-815298b26983.wav",
+      "image_url": "https://media.flowmusic.app/assets/628ec09c-b5d0-4ae2-9315-aab509a238b6.jpg",
+      "video_url": null
     }
   ],
   "next_offset": 100,
